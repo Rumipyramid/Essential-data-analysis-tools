@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayni, prototipo especulativo</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ECEEFC; --paper:#FFFFFF; --ink:#0D1520; --ink2:#3A4150; --grey:#6B7080; --line:#D9DCEB;
+  --red:#E4002B; --redsoft:#FDE7EB; --green:#0F7B4F; --greensoft:#E3F4EC; --amber:#9A5B00; --ambersoft:#FFF1DB;
+  --lav:#DDE1F8;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Figtree',Arial,sans-serif;font-size:16px;line-height:1.45}
+p{margin:0}
+h1,h2,h3{font-family:'Poppins',Arial,sans-serif;margin:0;letter-spacing:-.5px}
+.wrap{max-width:1360px;margin:0 auto;padding:40px 32px 64px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--red)}
+header h1{font-size:44px;line-height:1.05;margin:8px 0 12px}
+.lead{font-size:19px;color:var(--ink2);max-width:880px}
+.tabs{display:flex;gap:8px;margin:28px 0 24px;flex-wrap:wrap}
+.tab{border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 15px 'Figtree';padding:10px 18px;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.view{display:none}.view.on{display:block}
+/* marco */
+.frame{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.fcard{background:var(--paper);border-radius:16px;padding:20px}
+.fcard h3{font-size:17px;margin-bottom:8px}
+.fcard p,.fcard li{font-size:15px;color:var(--ink2)}
+.fcard ul{margin:0;padding-left:18px}
+.persona{display:flex;gap:14px;align-items:flex-start}
+.av{flex:0 0 48px;height:48px;border-radius:50%;background:var(--lav);display:flex;align-items:center;justify-content:center;font:700 18px 'Poppins';color:var(--ink)}
+.principles{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:16px}
+.pr{background:var(--paper);border-radius:12px;padding:14px;border-top:4px solid var(--ink)}
+.pr b{display:block;color:var(--red);font-size:13px;margin-bottom:4px}
+.pr p{font-size:14px}
+/* prototipo */
+.proto{display:grid;grid-template-columns:220px 390px 1fr;gap:28px;align-items:start}
+.screens{display:flex;flex-direction:column;gap:6px;position:sticky;top:16px}
+.sbtn{text-align:left;border:0;background:transparent;font:500 15px 'Figtree';color:var(--ink2);padding:9px 12px;border-radius:10px;cursor:pointer}
+.sbtn span{display:inline-block;width:26px;color:var(--grey);font-weight:700}
+.sbtn[aria-current="true"]{background:var(--paper);color:var(--ink);font-weight:700}
+.phone{width:390px;height:800px;background:#0D1520;border-radius:48px;padding:12px;box-shadow:0 20px 50px rgba(13,21,32,.18);position:sticky;top:16px}
+.scr{display:none;width:100%;height:100%;background:#F6F7FC;border-radius:38px;overflow:hidden;position:relative;flex-direction:column}
+.scr.on{display:flex}
+.sb{height:40px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font:600 13px 'Figtree';color:var(--ink)}
+.appbar{padding:6px 20px 10px;display:flex;align-items:center;justify-content:space-between}
+.appbar .back{border:0;background:none;font:600 15px 'Figtree';color:var(--ink);cursor:pointer;padding:6px 0}
+.brand{font:700 20px 'Poppins';letter-spacing:-.5px}
+.brand i{font-style:normal;color:var(--red)}
+.body{flex:1;overflow:auto;padding:4px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.hi{font:700 24px 'Poppins';letter-spacing:-.6px;line-height:1.15}
+.sub{font-size:14px;color:var(--grey)}
+.card{background:#fff;border-radius:18px;padding:14px 16px}
+.card h4{margin:0 0 6px;font:700 15px 'Figtree'}
+.small{font-size:13px;color:var(--grey)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 12px 'Figtree';padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ok{background:var(--greensoft);color:var(--green)}
+.warn{background:var(--ambersoft);color:var(--amber)}
+.urg{background:var(--redsoft);color:var(--red)}
+.neutral{background:var(--lav);color:var(--ink)}
+.list{display:flex;flex-direction:column;gap:10px}
+.li{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding-bottom:10px;border-bottom:1px solid #EEF0F7}
+.li:last-child{border-bottom:0;padding-bottom:0}
+.big{font:700 26px 'Poppins';letter-spacing:-.6px}
+.help{border:0;width:100%;background:var(--red);color:#fff;font:700 18px 'Figtree';padding:18px;border-radius:18px;cursor:pointer;text-align:left}
+.help small{display:block;font:500 13px 'Figtree';opacity:.9;margin-top:2px}
+.btn{border:0;background:var(--ink);color:#fff;font:600 14px 'Figtree';padding:12px 14px;border-radius:12px;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.wa{background:#1F8A55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:#fff;border-radius:16px;padding:14px;font:600 15px 'Figtree';border:2px solid transparent;cursor:pointer;text-align:left}
+.tile:hover,.tile.sel{border-color:var(--red)}
+.tile small{display:block;font:500 12px 'Figtree';color:var(--grey);margin-top:2px}
+.steps{display:flex;flex-direction:column;gap:0}
+.st{display:grid;grid-template-columns:22px 1fr;gap:10px;position:relative;padding-bottom:14px}
+.st:not(:last-child)::after{content:"";position:absolute;left:10px;top:22px;bottom:0;width:2px;background:var(--line)}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;font-weight:700}
+.st.done .dot{background:var(--green);border-color:var(--green)}
+.st.now .dot{background:var(--red);border-color:var(--red)}
+.st b{font-size:14px}.st p{font-size:13px;color:var(--grey)}
+.bubble{max-width:85%;padding:10px 12px;border-radius:16px;font-size:14px}
+.me{align-self:flex-end;background:var(--ink);color:#fff;border-bottom-right-radius:4px}
+.bot{align-self:flex-start;background:#fff;border-bottom-left-radius:4px}
+.cite{display:block;margin-top:6px;font-size:12px;color:var(--grey)}
+.bnav{display:flex;justify-content:space-around;background:#fff;padding:10px 6px 18px;border-top:1px solid #EEF0F7}
+.bnav button{border:0;background:none;font:600 12px 'Figtree';color:var(--grey);display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
+.bnav button.on{color:var(--ink)}
+.ico{width:22px;height:22px}
+.fict{position:absolute;left:50%;transform:translateX(-50%);top:13px;font:600 10px 'Figtree';letter-spacing:.6px;text-transform:uppercase;color:var(--grey)}
+.toggle{width:44px;height:26px;border-radius:999px;background:var(--green);position:relative;flex:0 0 44px}
+.toggle::after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.qr{width:88px;height:88px;background:
+ linear-gradient(90deg,var(--ink) 50%,transparent 0) 0 0/16px 16px,
+ linear-gradient(var(--ink) 50%,transparent 0) 0 0/16px 16px;border:6px solid #fff;outline:2px solid var(--ink);border-radius:6px;flex:0 0 88px;opacity:.85}
+/* panel */
+.panel{background:var(--paper);border-radius:20px;padding:28px}
+.panel .q{font:700 26px 'Poppins';letter-spacing:-.6px;line-height:1.2;margin:6px 0 18px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pbox{border-top:3px solid var(--ink);padding-top:10px}
+.pbox.red{border-color:var(--red)}
+.pbox h4{margin:0 0 6px;font:700 13px 'Figtree';letter-spacing:1.2px;text-transform:uppercase}
+.pbox p{font-size:15px;color:var(--ink2)}
+.ins{display:inline-flex;gap:6px;flex-wrap:wrap}
+.ins span{background:var(--ink);color:#fff;font:700 12px 'Figtree';padding:3px 9px;border-radius:999px}
+.howto{margin-top:18px;font-size:14px;color:var(--grey)}
+/* galería */
+.gallery{display:none}
+body.gal .proto{display:none}
+body.gal .gallery{display:grid;grid-template-columns:repeat(3,390px);gap:28px;justify-content:center}
+.gitem p{font:600 15px 'Figtree';margin:10px 4px 0}
+.gitem .phone{position:static}
+.gitem .scr{display:flex}
+/* blueprint */
+.bpwrap{overflow-x:auto;background:var(--paper);border-radius:20px;padding:24px}
+.bp{display:grid;grid-template-columns:190px repeat(8,minmax(190px,1fr));min-width:1760px;font-size:14px}
+.bp .lab{font:700 12px 'Figtree';letter-spacing:1px;text-transform:uppercase;padding:10px 12px 10px 0;color:var(--ink);border-top:1px solid var(--line)}
+.bp .lab small{display:block;text-transform:none;letter-spacing:0;font-weight:500;color:var(--grey);font-size:12px;margin-top:2px}
+.bp .c{padding:10px 10px;border-top:1px solid var(--line);border-left:1px solid #F0F1F8;color:var(--ink2)}
+.bp .stage{background:var(--ink);color:#fff;font:700 14px 'Figtree';padding:12px;border-left:2px solid #fff}
+.bp .stage small{display:block;font:500 12px 'Figtree';opacity:.8;margin-top:2px}
+.bp .corner{background:var(--ink);border-radius:12px 0 0 0}
+.bp .stage:last-child{border-radius:0 12px 0 0}
+.bp .lineh{grid-column:1/-1;border-top:2px dashed var(--red);margin:2px 0;position:relative;height:0}
+.bp .lineh span{position:absolute;right:0;top:-11px;background:var(--paper);padding:0 8px;font:700 11px 'Figtree';letter-spacing:1px;text-transform:uppercase;color:var(--red)}
+.tag{display:inline-block;font:700 11px 'Figtree';padding:2px 7px;border-radius:999px;background:var(--ink);color:#fff;margin:0 3px 3px 0}
+.pain{background:var(--redsoft)}
+.kpi{background:var(--greensoft)}
+.chan{font-weight:600;color:var(--ink)}
+.emo{grid-column:2/-1;border-top:1px solid var(--line);padding:6px 0}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--grey);margin:4px 0 0 190px}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink);vertical-align:middle;margin-right:6px}
+.legend i.d{border-top:3px dashed var(--grey)}
+.note{font-size:13px;color:var(--grey);margin-top:14px}
+.refs{font-size:13px;color:var(--grey);margin-top:32px;columns:2;column-gap:32px}
+.refs p{margin-bottom:6px;break-inside:avoid}
+.risk{margin-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.risk .fcard{border-left:5px solid var(--red)}
+@media (max-width:1100px){
+  .proto{grid-template-columns:1fr}.screens{position:static;flex-direction:row;flex-wrap:wrap}
+  .phone{position:static;margin:0 auto}
+  .frame,.risk{grid-template-columns:1fr}.principles{grid-template-columns:repeat(2,1fr)}
+  .pgrid{grid-template-columns:1fr}
+  body.gal .gallery{grid-template-columns:390px}
+}
+@media (max-width:480px){
+  .wrap{padding:24px 16px 48px} header h1{font-size:32px}
+  .phone{width:100%;max-width:390px;height:760px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Diseño especulativo · Concepto para RIMAC · Lima, 2028 · Uso interno</p>
+  <h1>Ayni: un seguro que vive donde ya vive la gente</h1>
+  <p class="lead">Prototipo de una app de seguros y blueprint del usuario en el ecosistema digital. No es un diseño para lanzar mañana: es una pregunta hecha objeto, armada con lo que aprendimos de los 82 casos, el Global Findex, la radiografía digital y las entrevistas. Cada pantalla dice qué supone, en qué se apoya y qué riesgo trae.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-view="v-marco" aria-selected="true">1 · Escenario</button>
+    <button class="tab" role="tab" data-view="v-proto" aria-selected="false">2 · Prototipo</button>
+    <button class="tab" role="tab" data-view="v-bp" aria-selected="false">3 · Blueprint</button>
+  </div>
+</header>
+
+<!-- ============ ESCENARIO ============ -->
+<section id="v-marco" class="view on">
+  <div class="frame">
+    <div class="fcard">
+      <h3>El escenario (2028)</h3>
+      <ul>
+        <li>TAPP opera desde 2027: cobrar una prima autorizada toma un paso.</li>
+        <li>La SBS aprobó productos «más ágiles y menos costosos» y pólizas paramétricas.</li>
+        <li>La IA ya hace el trabajo repetido en la operación: fotos, documentos, triaje.</li>
+        <li>WhatsApp sigue siendo el canal donde se resuelve lo urgente.</li>
+      </ul>
+      <p class="small" style="margin-top:8px">Supuestos de escenario a partir de señales de 2026; no son pronósticos.</p>
+    </div>
+    <div class="fcard">
+      <h3>Por qué «Ayni»</h3>
+      <p>Ayni es la ayuda recíproca andina: hoy te ayudo, mañana me ayudas. El insight más sólido sobre el peruano es que, ante una emergencia, 39,4% acude primero a su familia y solo 10,2% paga un seguro. Ayni no compite con esa red: la formaliza.</p>
+      <p class="small" style="margin-top:8px">Nombre de trabajo para el concepto, no una propuesta de marca.</p>
+    </div>
+    <div class="fcard">
+      <h3>Dos personas (ficticias)</h3>
+      <div class="persona" style="margin-bottom:12px"><div class="av">R</div><p><b>Rosa, 44.</b> Bodega en San Juan de Lurigancho, NSE C. Cobra y paga con Yape, está en la junta de las vecinas del mercado, su hijo tiene moto y su mamá, diabetes.</p></div>
+      <div class="persona"><div class="av">J</div><p><b>Jorge, 52.</b> Profesor. Su universidad cambió de aseguradora y llega con un seguro de salud colectivo. No quiere autogestionarse: quiere saber que está cubierto desde el día uno.</p></div>
+    </div>
+  </div>
+  <h2 style="font-size:24px;margin:32px 0 0">Siete principios, uno por insight</h2>
+  <div class="principles">
+    <div class="pr"><b>01 · Cobro</b><p>La prima se paga sola, siempre bajo control del cliente.</p></div>
+    <div class="pr"><b>02 · Siniestro</b><p>Lo urgente en tres toques, con una persona detrás.</p></div>
+    <div class="pr"><b>03 · IA</b><p>La IA trabaja atrás y se nota en la velocidad, no en la interfaz.</p></div>
+    <div class="pr"><b>04 · Embebido</b><p>Lo comprado en otras apps vive aquí, con dueño visible.</p></div>
+    <div class="pr"><b>05 · Canal</b><p>La misma información en app, WhatsApp, banco y corredor.</p></div>
+    <div class="pr"><b>06 · App</b><p>Se abre por lo propio y lo urgente; sin sorteos.</p></div>
+    <div class="pr"><b>07 · Grupo</b><p>El seguro se contrata entre los tuyos.</p></div>
+  </div>
+  <div class="risk">
+    <div class="fcard"><h3>Lo que este futuro no resuelve</h3><p>Una pantalla no arregla la emisión: si el alta tarda una semana, la app solo lo hace visible.</p></div>
+    <div class="fcard"><h3>Riesgo de vigilancia</h3><p>Ubicación, salud y pagos en un solo lugar exigen pedir permiso en el momento, no por defecto.</p></div>
+    <div class="fcard"><h3>Riesgo social</h3><p>En un grupo, quien no paga queda expuesto. La aseguradora responde, no el círculo.</p></div>
+    <div class="fcard"><h3>Riesgo comercial</h3><p>Una app sin ofertas vende menos en la app; la venta se mueve al socio, al círculo y al corredor.</p></div>
+  </div>
+</section>
+
+<!-- ============ PROTOTIPO ============ -->
+<section id="v-proto" class="view">
+  <div class="proto">
+    <nav class="screens" aria-label="Pantallas">
+      <button class="sbtn" data-go="s-inicio"><span>01</span>Inicio: lo tuyo</button>
+      <button class="sbtn" data-go="s-ayuda"><span>02</span>Ayuda ahora</button>
+      <button class="sbtn" data-go="s-caso"><span>03</span>Tu caso, en vivo</button>
+      <button class="sbtn" data-go="s-circulo"><span>04</span>Mi círculo</button>
+      <button class="sbtn" data-go="s-pagos"><span>05</span>Pagar sin acordarte</button>
+      <button class="sbtn" data-go="s-otras"><span>06</span>Protegido en otras apps</button>
+      <button class="sbtn" data-go="s-pregunta"><span>07</span>Pregúntale</button>
+      <button class="sbtn" data-go="s-bienvenida"><span>08</span>Llegaste con tu empresa</button>
+      <button class="sbtn" data-go="s-cuentas"><span>09</span>Cuentas claras</button>
+      <p class="small" style="margin-top:10px;padding:0 12px">Toca los botones dentro del teléfono para navegar. Todas las cifras dentro de la app son ficticias.</p>
+    </nav>
+    <div class="phone" id="phone"></div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- ============ BLUEPRINT ============ -->
+<section id="v-bp" class="view">
+  <h2 style="font-size:26px;margin-bottom:6px">Blueprint: Rosa en el ecosistema digital</h2>
+  <p class="lead" style="font-size:16px;margin-bottom:16px">Ocho momentos, de descubrir el seguro a recomendarlo. Arriba, lo que Rosa ve y hace; abajo de cada línea, lo que la hace posible. Las filas rojas muestran el dolor de hoy que el diseño quiere eliminar; las verdes, cómo se mediría.</p>
+  <div class="bpwrap">
+    <div class="bp" id="bp"></div>
+    <div class="legend"><span><i></i>Ayni (especulativo)</span><span><i class="d"></i>Hoy</span><span>Emoción: lectura nuestra a partir de entrevistas y casos, no medida.</span></div>
+  </div>
+  <p class="note">Línea de interacción: lo que Rosa toca. Línea de visibilidad: lo que ve de la aseguradora. Línea de interacción interna: dónde la operación se pasa el trabajo. Chips: insight de la lámina 30 que aplica.</p>
+</section>
+
+<div class="refs">
+  <p><b>Fuentes de las señales</b></p>
+  <p>Bain & Company. (2022). Canais digitais melhoram avaliação de seguradoras [NPS Prism, Brasil].</p>
+  <p>Banco Mundial. (2025). The Global Findex Database 2025 [Datos de Perú, 2024].</p>
+  <p>Capgemini y LIMRA. (2026). World Life Insurance Report 2027.</p>
+  <p>Gestión. (2026b). Yape y el seguro de salud con Pacífico.</p>
+  <p>Let's Money. (2026b). Pix Automático: 1 ano, R$ 1 bilhão por mês.</p>
+  <p>Madrian, B. C. y Shea, D. F. (2001). The power of suggestion. The Quarterly Journal of Economics, 116(4), 1149–1187.</p>
+  <p>Quálitas. (2025). Integrated annual report 2024.</p>
+  <p>RIMAC. (2026a). Benchmark de seguros digitales [82 casos].</p>
+  <p>RIMAC. (2026b). Radiografía del cliente digital [Uso interno].</p>
+  <p>RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de apps de aseguradoras.</p>
+  <p>RIMAC. (2026d). Entrevista a la subgerencia comercial de salud corporativa, 23 de noviembre [Uso interno].</p>
+  <p>Seguros Bolívar. (2025). Café Seguro [Presentación].</p>
+  <p>Semana. (2026). Seguros Mundial creció 21% en seguros generales.</p>
+  <p>Vodanovic, L. (2026). Nace TAPP para modernizar los pagos digitales en el Perú. Gestión.</p>
+</div>
+</div>
+
+<template id="tpl-screens">
+<!-- 01 INICIO -->
+<div class="scr" id="s-inicio">
+  <div class="sb"><span>9:41</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><span class="brand">ayni<i>.</i></span><span class="chip neutral">Rosa</span></div>
+  <div class="body">
+    <div><p class="hi">Hola, Rosa. Hoy estás protegida.</p><p class="sub">Esto es lo tuyo; no hay nada que comprar aquí.</p></div>
+    <div class="card">
+      <div class="list">
+        <div class="li"><span>Salud · Círculo Las Flores</span><span class="chip ok">Activo</span></div>
+        <div class="li"><span>SOAT · moto de Diego</span><span class="chip warn">Se renueva solo el 12 dic</span></div>
+        <div class="li"><span>Vida con ahorro</span><span class="chip ok">Al día</span></div>
+        <div class="li"><button class="back" data-go="s-otras" style="padding:0;font-size:14px">+ 4 protecciones de otras apps →</button></div>
+      </div>
+    </div>
+    <div class="card"><div class="row"><div><h4>Tu ahorro</h4><p class="big">S/ 2.340</p><p class="small">+S/ 46 este mes · es tuyo y crece</p></div><span class="chip ok">↑ 2%</span></div></div>
+    <div class="card"><h4>Clínica más cerca, ahora</h4><div class="row"><p style="font-size:14px">Clínica Los Jardines · 1,2 km</p><span class="chip neutral">espera ~25 min</span></div><p class="small" style="margin-top:4px">Control de tu mamá: jueves 14, 10:00</p></div>
+    <button class="help" data-go="s-ayuda">Necesito ayuda ahora<small>Una persona te escribe en menos de 2 minutos</small></button>
+  </div>
+  <div class="bnav">
+    <button class="on" data-go="s-inicio"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+    <button data-go="s-circulo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5 3 0 6 2 6 5"/></svg>Círculo</button>
+    <button data-go="s-pagos"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Pagos</button>
+    <button data-go="s-pregunta"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Pregúntale</button>
+  </div>
+</div>
+
+<!-- 02 AYUDA -->
+<div class="scr" id="s-ayuda">
+  <div class="sb"><span>18:01</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Volver</button><span class="chip urg">Ayuda ahora</span></div>
+  <div class="body">
+    <p class="hi">¿Qué pasó?</p>
+    <div class="grid2">
+      <button class="tile" data-go="s-caso">Me siento mal<small>Consulta por video ya</small></button>
+      <button class="tile sel" data-go="s-caso">Médico a casa<small>Para ti o tu mamá</small></button>
+      <button class="tile" data-go="s-caso">Choqué<small>Manda 3 fotos</small></button>
+      <button class="tile" data-go="s-caso">Me robaron<small>Celular, moto, tienda</small></button>
+    </div>
+    <div class="card">
+      <h4>Ya sabemos quién eres</h4>
+      <p style="font-size:14px">Rosa Huamán · DNI •••• 4821<br>Para: <b>Elena (mamá)</b> · diabetes tipo 2</p>
+      <div class="row" style="margin-top:8px"><p class="small">Ubicación: solo para este pedido</p><span class="toggle" aria-label="Compartir ubicación activado"></span></div>
+    </div>
+    <div class="card"><p style="font-size:14px"><b>Una persona te escribe en menos de 2 minutos.</b> No tienes que llamar ni repetir tus datos.</p></div>
+    <div class="grid2"><button class="btn" data-go="s-caso">Seguir aquí</button><button class="btn wa" data-go="s-caso">Seguir por WhatsApp</button></div>
+  </div>
+</div>
+
+<!-- 03 CASO -->
+<div class="scr" id="s-caso">
+  <div class="sb"><span>18:12</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip neutral">Caso 4471</span></div>
+  <div class="body">
+    <div><p class="hi">El médico llega a las 18:40</p><p class="sub">Médico a casa para Elena · lo seguimos contigo</p></div>
+    <div class="card">
+      <div class="steps">
+        <div class="st done"><div class="dot">✓</div><div><b>Pedido recibido</b><p>18:01 · sin llamadas</p></div></div>
+        <div class="st done"><div class="dot">✓</div><div><b>Dra. Paredes asignada</b><p>18:04 · ya leyó la historia de Elena</p></div></div>
+        <div class="st now"><div class="dot"></div><div><b>En camino</b><p>A 3,4 km · llega 18:40</p></div></div>
+        <div class="st"><div class="dot"></div><div><b>Receta y medicinas a tu casa</b><p>Antes de las 21:00 · cubierto al 100%</p></div></div>
+        <div class="st"><div class="dot"></div><div><b>Caso cerrado</b><p>Te preguntamos cómo te fue</p></div></div>
+      </div>
+    </div>
+    <div class="card"><div class="row"><div><h4>Lucía sigue tu caso</h4><p class="small">Asesora · responde en minutos</p></div><button class="btn ghost">Escribirle</button></div></div>
+    <p class="small">Todo esto también te llega por WhatsApp, con el mismo número de caso.</p>
+  </div>
+</div>
+
+<!-- 04 CÍRCULO -->
+<div class="scr" id="s-circulo">
+  <div class="sb"><span>9:41</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip neutral">Organizas tú</span></div>
+  <div class="body">
+    <div><p class="hi">Círculo Las Flores</p><p class="sub">9 vecinas del mercado · Salud ambulatoria + accidentes</p></div>
+    <div class="card"><div class="row"><div><p class="small">Cada una aporta</p><p class="big">S/ 15 <span style="font-size:15px;font-weight:500">al mes</span></p></div><span class="chip ok">8 de 9 al día</span></div></div>
+    <div class="card">
+      <h4>Quiénes están cubiertas</h4>
+      <div class="list">
+        <div class="li"><span>Rosa (tú)</span><span class="chip ok">Al día</span></div>
+        <div class="li"><span>Marisol</span><span class="chip ok">Al día</span></div>
+        <div class="li"><span>Carmen</span><span class="chip warn">Le recordamos nosotros</span></div>
+      </div>
+      <p class="small" style="margin-top:8px">Nadie pierde la cobertura por un atraso: tiene 15 días y el recordatorio lo enviamos nosotros, no tú.</p>
+    </div>
+    <div class="card"><h4>Lo que el seguro hizo por el círculo</h4><p style="font-size:14px">3 atenciones este año, todas pagadas en menos de 3 días.</p><button class="back" data-go="s-cuentas" style="padding:6px 0 0;font-size:14px">Ver cómo pagamos a todos →</button></div>
+    <button class="btn wa">Invitar a alguien por WhatsApp</button>
+  </div>
+  <div class="bnav">
+    <button data-go="s-inicio"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+    <button class="on" data-go="s-circulo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5 3 0 6 2 6 5"/></svg>Círculo</button>
+    <button data-go="s-pagos"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Pagos</button>
+    <button data-go="s-pregunta"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Pregúntale</button>
+  </div>
+</div>
+
+<!-- 05 PAGOS -->
+<div class="scr" id="s-pagos">
+  <div class="sb"><span>9:41</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip ok">Débito activo</span></div>
+  <div class="body">
+    <div><p class="hi">Se paga solo. Tú decides.</p><p class="sub">Débito con TAPP desde tu cuenta ••41</p></div>
+    <div class="card"><p class="small">Próximo cobro</p><p class="big">S/ 49 · 5 de enero</p><p class="small">Te avisamos el 2 de enero por WhatsApp</p></div>
+    <div class="grid2"><button class="btn ghost">Pausar un mes</button><button class="btn ghost">Cambiar cuenta o billetera</button></div>
+    <div class="card"><p style="font-size:14px">Si pausas, tu cobertura sigue 15 días y te recordamos antes de que se acabe.</p></div>
+    <div class="card">
+      <h4>Lo que pagaste</h4>
+      <div class="list">
+        <div class="li"><span>Diciembre</span><span class="chip ok">S/ 49 ✓</span></div>
+        <div class="li"><span>Noviembre</span><span class="chip ok">S/ 49 ✓</span></div>
+        <div class="li"><span>Octubre</span><span class="chip ok">S/ 49 ✓</span></div>
+      </div>
+    </div>
+    <p class="small">Lo autorizaste con un clic el 1 de agosto de 2027. Puedes revocarlo cuando quieras.</p>
+  </div>
+  <div class="bnav">
+    <button data-go="s-inicio"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+    <button data-go="s-circulo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5 3 0 6 2 6 5"/></svg>Círculo</button>
+    <button class="on" data-go="s-pagos"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Pagos</button>
+    <button data-go="s-pregunta"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Pregúntale</button>
+  </div>
+</div>
+
+<!-- 06 OTRAS APPS -->
+<div class="scr" id="s-otras">
+  <div class="sb"><span>9:41</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip neutral">4 protecciones</span></div>
+  <div class="body">
+    <div><p class="hi">Lo que protegiste al comprar</p><p class="sub">Lo compraste en otro lugar; respondemos nosotros.</p></div>
+    <div class="card"><div class="row"><div><h4>Pasaje Lima–Huancayo</h4><p class="small">Comprado en una app de buses · hasta el 20 dic</p></div><span class="chip ok">Activo</span></div><button class="btn ghost" style="margin-top:10px;width:100%" data-go="s-ayuda">Reportar algo</button></div>
+    <div class="card"><div class="row"><div><h4>Celular de la tienda</h4><p class="small">Robo y daño · hasta nov 2028</p></div><span class="chip ok">Activo</span></div></div>
+    <div class="card"><div class="row"><div><h4>Préstamo de la caja</h4><p class="small">Si algo te pasa, la deuda no queda a tu familia</p></div><span class="chip ok">Activo</span></div></div>
+    <div class="card"><div class="row"><div><h4>Mercadería de la bodega</h4><p class="small">Incendio y robo · vía tu proveedor</p></div><span class="chip warn">Vence en 9 días</span></div></div>
+  </div>
+</div>
+
+<!-- 07 PREGÚNTALE -->
+<div class="scr" id="s-pregunta">
+  <div class="sb"><span>21:15</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip neutral">Pregúntale</span></div>
+  <div class="body" style="gap:10px">
+    <div class="bubble me">¿A mi mamá le cubren una resonancia con el seguro del círculo?</div>
+    <div class="bubble bot">Sí, si un médico de la red la indica. Cubre el 80%: pagarías unos S/ 90 en Clínica Los Jardines.<span class="cite">Fuente: Plan Círculo, cláusula 4.2 · ver texto</span></div>
+    <div class="bubble me">¿Y si es urgente?</div>
+    <div class="bubble bot">Si es una emergencia, cubre el 100% y no necesitas orden. ¿Quieres que una persona lo confirme con la clínica?<span class="cite">Fuente: Plan Círculo, cláusula 2.1</span></div>
+    <div class="grid2" style="margin-top:6px"><button class="btn">Hablar con una persona</button><button class="btn wa">Seguir por WhatsApp</button></div>
+    <p class="small">Mismo historial en la app, en WhatsApp y con tu corredor.</p>
+  </div>
+  <div class="bnav">
+    <button data-go="s-inicio"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+    <button data-go="s-circulo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M12 20c0-3 2-5 4-5 3 0 6 2 6 5"/></svg>Círculo</button>
+    <button data-go="s-pagos"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Pagos</button>
+    <button class="on" data-go="s-pregunta"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Pregúntale</button>
+  </div>
+</div>
+
+<!-- 08 BIENVENIDA -->
+<div class="scr" id="s-bienvenida">
+  <div class="sb"><span>8:30</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><span class="brand">ayni<i>.</i></span><span class="chip neutral">Jorge</span></div>
+  <div class="body">
+    <div><p class="hi">Bienvenido, Jorge. Llegaste con tu universidad.</p></div>
+    <div class="card"><div class="row"><div><h4>Estás cubierto desde el 1 de diciembre</h4><p class="small">Alta emitida el 28 de noviembre</p></div><span class="chip ok">✓ Listo</span></div></div>
+    <div class="card"><div class="row" style="align-items:center"><div><h4>Tu pase de atención</h4><p class="small">Si algo no aparece en el sistema, la clínica te atiende igual con este código.</p></div><div class="qr" aria-label="Código de atención"></div></div></div>
+    <div class="card"><h4>¿Tienes un tratamiento en curso?</h4><p style="font-size:14px">Te llama Carmen, enfermera, en 3 días hábiles para que no lo interrumpas.</p></div>
+    <div class="card"><h4>Tu clínica de siempre</h4><div class="row"><p style="font-size:14px">Clínica San Felipe Norte</p><span class="chip ok">Está en tu red</span></div></div>
+    <button class="btn">Ver tu kit en 3 minutos</button>
+    <p class="small">También en WhatsApp y en PDF para imprimir.</p>
+  </div>
+</div>
+
+<!-- 09 CUENTAS CLARAS -->
+<div class="scr" id="s-cuentas">
+  <div class="sb"><span>9:41</span><span>4G ▮▮▮</span></div>
+  <div class="appbar"><button class="back" data-go="s-inicio">← Inicio</button><span class="chip neutral">Cuentas claras</span></div>
+  <div class="body">
+    <div><p class="hi">Así pagamos esta semana</p><p class="sub">Publicado cada lunes, para todos</p></div>
+    <div class="card"><p class="small">Atenciones pagadas</p><p class="big">12.480</p><p class="small">94% sin papeles</p></div>
+    <div class="card"><p class="small">Tiempo hasta el pago (mediana)</p><p class="big">2,3 días</p><p class="small">Choques con fotos: el mismo día</p></div>
+    <div class="card"><h4>En tu distrito</h4><p style="font-size:14px">312 vecinos se atendieron este mes. 8 de cada 10 usos fueron chequeos y consultas.</p></div>
+    <div class="card"><p style="font-size:14px"><b>Cuidarte no llama a nada malo.</b> La mayoría usa su seguro para estar bien, no por una desgracia.</p></div>
+  </div>
+</div>
+</template>
+
+<script>
+var PANEL={
+ "s-inicio":{t:"Inicio: lo tuyo",q:"¿Y si la app abriera con lo que es tuyo y no con lo que te quieren vender?",ins:["06","05"],
+  sen:"Las entrevistadas vuelven a la app que muestra algo suyo (el ahorro en Mapfre, las clínicas en RIMAC); los sorteos solo «obligan» a entrar (RIMAC, 2026c). La consulta de póliza ya es 95,8% digital (RIMAC, 2026b, uso interno).",
+  rie:"Una home sin ofertas vende menos dentro de la app. La venta se mueve al socio, al círculo y al corredor.",
+  hip:"¿Qué información propia hace volver sin un incentivo? Validar con usuarios de NSE C y D."},
+ "s-ayuda":{t:"Ayuda ahora",q:"¿Y si pedir ayuda tomara tres toques y ninguna llamada?",ins:["02","05"],
+  sen:"El choque reportado por WhatsApp, con fotos y aprobado esa tarde, fue la mejor experiencia; el médico a domicilio por teléfono, con filtros de identidad y seis horas hasta las medicinas, la peor (RIMAC, 2026c). Hoy el médico a domicilio es 0% digital: 7.706 pedidos por teléfono (RIMAC, 2026b, uso interno).",
+  rie:"Compartir la ubicación siempre es vigilancia: se pide solo para este pedido. Prometer «menos de 2 minutos» obliga a la operación a cumplirlo.",
+  hip:"¿Qué es lo urgente para Rosa y para su mamá? ¿Prefiere seguir aquí o en WhatsApp?"},
+ "s-caso":{t:"Tu caso, en vivo",q:"¿Y si un siniestro se siguiera como un delivery?",ins:["02","03"],
+  sen:"Un siniestro 100% digital tiene NPS de 42, frente a 27 cuando es solo humano (Bain & Company, 2022, Brasil). Quálitas resolvió 28% de sus siniestros de 2024 con fotos, con 94,1% de satisfacción (Quálitas, 2025).",
+  rie:"Si la operación sigue lenta, el seguimiento hace visible la demora. Digitalizar solo el aviso no basta: hay que medir los días hasta el pago.",
+  hip:"¿Qué pasos necesita ver Rosa para quedarse tranquila? ¿Le basta un nombre propio, como «Lucía», o necesita a la persona en el teléfono?"},
+ "s-circulo":{t:"Mi círculo",q:"¿Y si el seguro se contratara entre los tuyos, como una junta?",ins:["07","01"],
+  sen:"Ante una emergencia, 39,4% acude primero a la familia y solo 10,2% paga un seguro (Banco Mundial, 2025). Café Seguro es una póliza colectiva que contratan cooperativas: 39.589 productores en Colombia (Seguros Bolívar, 2025).",
+  rie:"La presión social puede excluir a quien no paga; por eso el recordatorio lo manda la aseguradora y hay 15 días de gracia. Responde la aseguradora, no el grupo: la lección de las AFOCAT.",
+  hip:"¿En qué grupos ya confía y paga una cuota? ¿Quién aceptaría ser la organizadora?"},
+ "s-pagos":{t:"Pagar sin acordarte",q:"¿Y si la prima se pagara sola, pero siempre bajo tu control?",ins:["01"],
+  sen:"Con inscripción por defecto participa 86%, frente a 37% cuando hay que inscribirse (Madrian y Shea, 2001). Pix Automático cobra R$ 1.200 millones al mes a un año de su lanzamiento (Let's Money, 2026b). TAPP opera en Perú desde 2027 (Vodanovic, 2026).",
+  rie:"Cobrar solo a quien no valora el seguro genera reclamos. Indecopi exige consentimiento expreso: autorización en un clic, aviso previo y pausa visible.",
+  hip:"¿Aceptaría el cobro automático? ¿Qué condiciones lo harían aceptable: aviso, pausa, elegir el día?"},
+ "s-otras":{t:"Protegido en otras apps",q:"¿Y si todo lo que aseguraste al comprar viviera en un solo lugar, con su dueño visible?",ins:["04","05"],
+  sen:"El SOAT y la compra protegida escalan dentro de las apps de otros: Seguros Mundial suma 1,8 millones de pólizas con aliados (Semana, 2026). Pero la salud vendida en Yape pesa menos de 1% de la cartera de Pacífico (Gestión, 2026b), y en los paquetes la marca de la aseguradora se pierde (RIMAC, 2026c).",
+  rie:"El socio controla la relación. Esto exige acuerdos de datos y de marca con cada socio, y pactar quién atiende el siniestro.",
+  hip:"¿Por qué pagar con la billetera no lleva a asegurarse? ¿Recuerda Rosa qué compró protegido y con quién?"},
+ "s-pregunta":{t:"Pregúntale",q:"¿Y si pudieras preguntarle a tu póliza como le preguntas a una persona?",ins:["03","05"],
+  sen:"51% de los consumidores usará la IA para comparar seguros, pero dos de cada tres prefieren un asesor para cerrar (Capgemini y LIMRA, 2026). Dato global, no peruano.",
+  rie:"La IA puede equivocarse con una cobertura. Cada respuesta cita la cláusula y ofrece a una persona; el historial es el mismo en todos los canales.",
+  hip:"¿Usa una IA para informarse o comparar antes de comprar? ¿En qué paso confía en ella y en cuál no?"},
+ "s-bienvenida":{t:"Llegaste con tu empresa",q:"¿Y si llegar con tu empresa se sintiera como mudarte con todo ya instalado?",ins:["05","06"],
+  sen:"En salud corporativa, la emisión pasa por cinco o seis estaciones y puede tardar una semana; hay usuarios sin cobertura el día uno y no existe un onboarding estandarizado. La población asegurada tiene entre 40 y 55 años y no busca autogestionarse (RIMAC, 2026d, entrevista interna).",
+  rie:"La pantalla no arregla la emisión. Si el alta no está lista el día uno, hay que mostrar el estado real y dar un pase de atención garantizado, no maquillarlo.",
+  hip:"¿Qué necesita saber Jorge el primer día? ¿Y qué necesita ver recursos humanos, el segundo usuario de la cuenta?"},
+ "s-cuentas":{t:"Cuentas claras",q:"¿Y si la aseguradora publicara cuánto y qué tan rápido paga, como un marcador?",ins:["H"],
+  sen:"Solo 2 de los 82 casos del benchmark trabajan la confianza (RIMAC, 2026a). 17,5% de los peruanos menciona la desconfianza en las entidades financieras como razón para no tener cuenta (Banco Mundial, 2025).",
+  rie:"Publicar tiempos obliga a cumplirlos. Y el encuadre importa: hablar de cuidado y no de desgracia, por la creencia de que el seguro «llama la desgracia» (medida en Colombia, no en Perú).",
+  hip:"¿Qué le daría confianza para comprar sin asesor? ¿Qué costumbres o creencias frenan el seguro?"}
+};
+var ORDER=["s-inicio","s-ayuda","s-caso","s-circulo","s-pagos","s-otras","s-pregunta","s-bienvenida","s-cuentas"];
+var tpl=document.getElementById('tpl-screens').content;
+var phone=document.getElementById('phone');
+phone.appendChild(tpl.cloneNode(true));
+// galería
+var gal=document.getElementById('gallery');
+ORDER.forEach(function(id,i){
+  var g=document.createElement('div');g.className='gitem';
+  var ph=document.createElement('div');ph.className='phone';
+  var s=tpl.querySelector('#'+id).cloneNode(true);s.removeAttribute('id');ph.appendChild(s);
+  var f=document.createElement('span');f.className='fict';f.textContent='Cifras ficticias';s.appendChild(f);
+  g.appendChild(ph);var p=document.createElement('p');p.textContent=String(i+1).padStart(2,'0')+' · '+PANEL[id].q;g.appendChild(p);gal.appendChild(g);
+});
+phone.querySelectorAll('.scr').forEach(function(s){var f=document.createElement('span');f.className='fict';f.textContent='Cifras ficticias';s.appendChild(f);});
+function show(id){
+  phone.querySelectorAll('.scr').forEach(function(s){s.classList.toggle('on',s.id===id)});
+  document.querySelectorAll('.sbtn').forEach(function(b){b.setAttribute('aria-current',b.dataset.go===id?'true':'false')});
+  var d=PANEL[id],n=ORDER.indexOf(id)+1;
+  var ins=d.ins.map(function(x){return '<span>'+(x==='H'?'Hipótesis de campo':'Insight '+x)+'</span>'}).join('');
+  document.getElementById('panel').innerHTML='<p class="eyebrow">Pantalla '+String(n).padStart(2,'0')+' · '+d.t+'</p><p class="q">'+d.q+'</p>'+
+   '<div class="pgrid"><div class="pbox"><h4>Insight que activa</h4><div class="ins">'+ins+'</div></div>'+
+   '<div class="pbox"><h4>Señal del presente</h4><p>'+d.sen+'</p></div>'+
+   '<div class="pbox red"><h4>Riesgo a vigilar</h4><p>'+d.rie+'</p></div>'+
+   '<div class="pbox"><h4>Qué poner a prueba en campo</h4><p>'+d.hip+'</p></div></div>'+
+   '<p class="howto">Las señales son datos reales con su fuente; todo lo que aparece dentro del teléfono es ficticio.</p>';
+}
+document.addEventListener('click',function(e){
+  var go=e.target.closest('[data-go]');
+  if(go&&!go.closest('.gallery')){show(go.dataset.go);}
+  var tab=e.target.closest('.tab');
+  if(tab){document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',t===tab?'true':'false')});
+    document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id===tab.dataset.view)});}
+});
+show('s-inicio');
+
+// ---------- BLUEPRINT ----------
+var ST=[
+ ["Descubre","Ve el seguro donde ya está"],["Contrata","Dice que sí"],["Se activa","Primer día"],["Paga","Cada mes"],
+ ["Usa","Sin siniestro"],["Urgencia","Algo pasa"],["Resuelve","Hasta el pago"],["Renueva y recomienda","Un año después"]];
+var ROWS=[
+ {l:"Canal principal",s:"El mejor canal para este momento",cls:"chan",v:["Socio (compra), círculo o una IA","WhatsApp o corredor","App y WhatsApp, más PDF","Banco o billetera con TAPP","App","App o WhatsApp, con persona","App y WhatsApp","Corredor o círculo"]},
+ {l:"Evidencia física",s:"Lo que Rosa ve",v:["Oferta al comprar un pasaje; invitación de una vecina; respuesta de una IA","Resumen de una pantalla con precio y qué cubre","Bienvenida, pase de atención, clínica cercana","Aviso 3 días antes; comprobante","Inicio con lo suyo: coberturas, ahorro, clínica","Botón «Necesito ayuda ahora»","Seguimiento tipo delivery; receta en casa","Resumen «lo que tu seguro hizo este año»"]},
+ {l:"Acciones de Rosa",s:"",v:["Pregunta a sus vecinas; compara precios en la app de buses","Acepta y autoriza el débito con un clic","Ve que está cubierta; guarda el contacto en WhatsApp","No hace nada; puede pausar si lo necesita","Revisa el ahorro; agenda el control de su mamá","Toca «Médico a casa» para su mamá","Sigue el caso; califica la atención","Renueva sola; invita a otra vecina"]},
+ {line:"Línea de interacción"},
+ {l:"Front stage",s:"Lo que la aseguradora hace a la vista",v:["Socio muestra la oferta con la marca visible","Asistente responde dudas citando la póliza; corredor si prefiere","Mensaje de bienvenida en WhatsApp con el mismo dato que la app","Recordatorio previo; confirmación de pago","Inicio sin sorteos ni ofertas","Asesora escribe en menos de 2 minutos","Asesora asignada; médico con la historia leída","Asesora o corredor proponen ajustes"]},
+ {line:"Línea de visibilidad"},
+ {l:"Back stage",s:"Personas que no ve",v:["Equipo de alianzas; organizadora del círculo","Corredor; suscripción automática para productos simples","Equipo de bienvenida; enfermera para crónicos","Cobranza con reglas de gracia","Equipo de salud preventiva","Central médica asigna médico; IA ordena el caso","Médico, farmacia a domicilio, liquidación","Retención; organizadora del círculo"]},
+ {line:"Línea de interacción interna"},
+ {l:"Procesos y sistemas",s:"Lo que lo hace posible",v:["APIs con socios; póliza colectiva con tomador","Firma y consentimiento digital; registro en el CRM","Emisión automática antes del día 1; pase garantizado","TAPP o débito; reglas de pausa","Un solo dato del cliente para todos los canales","Identidad y ubicación precargadas; triaje con IA","IA en documentos y fraude; pago en días","Analítica de uso; invitaciones con referido"]},
+ {l:"Insight",s:"Lámina 30",tags:[["04","07"],["01","05"],["05","06"],["01"],["06"],["02","05"],["02","03"],["07"]]},
+ {l:"Dolor de hoy",s:"Lo que el diseño elimina",cls:"pain",v:["El seguro llega en un paquete del banco o la tienda y no recuerda de quién es","67% cotiza en digital, pero solo 21% compra en línea","La emisión puede tardar una semana: hay usuarios sin cobertura el día uno","Paga a mano desde su banco; la app se borra si no la necesita","Entra por un sorteo y sale","El médico a domicilio solo por teléfono, con filtros de identidad","Seis horas hasta las medicinas; nadie le dice en qué va","Renovación sin recordar qué hizo el seguro por ella"]},
+ {l:"Cómo medirlo",s:"Indicador",cls:"kpi",v:["Pólizas por socio y por círculo que se renuevan","Contratación sin asesor y con asesor","Altas emitidas antes del día 1","Persistencia a 12 meses; caída por impago","Momentos resueltos por mes (no descargas)","Minutos hasta el primer contacto humano","Días hasta el pago","Renovación e invitaciones aceptadas"]}
+];
+var hoy=[-1,-1,-2,-1,0,-2,-1,-1], ayni=[0,1,1,1,1,0,2,1];
+var bp=document.getElementById('bp'),h='<div class="stage corner"></div>';
+ST.forEach(function(s,i){h+='<div class="stage">'+String(i+1).padStart(2,'0')+' · '+s[0]+'<small>'+s[1]+'</small></div>';});
+h+='<div class="lab">Emoción<small>De −2 a +2</small></div><div class="emo">'+emo()+'</div>';
+ROWS.forEach(function(r){
+  if(r.line){h+='<div class="lineh"><span>'+r.line+'</span></div>';return;}
+  h+='<div class="lab">'+r.l+(r.s?'<small>'+r.s+'</small>':'')+'</div>';
+  for(var i=0;i<8;i++){
+    if(r.tags){h+='<div class="c">'+r.tags[i].map(function(t){return '<span class="tag">'+t+'</span>'}).join('')+'</div>';}
+    else{h+='<div class="c '+(r.cls||'')+'">'+r.v[i]+'</div>';}
+  }
+});
+bp.innerHTML=h;
+function emo(){
+  var W=8*200,H=90,y=function(v){return 45-v*18},x=function(i){return i*200+100};
+  var pa=ayni.map(function(v,i){return (i?'L':'M')+x(i)+' '+y(v)}).join(' ');
+  var ph=hoy.map(function(v,i){return (i?'L':'M')+x(i)+' '+y(v)}).join(' ');
+  var dots=ayni.map(function(v,i){return '<circle cx="'+x(i)+'" cy="'+y(v)+'" r="5" fill="#0D1520"/>'}).join('')+hoy.map(function(v,i){return '<circle cx="'+x(i)+'" cy="'+y(v)+'" r="4" fill="#fff" stroke="#6B7080" stroke-width="2"/>'}).join('');
+  return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" height="90" preserveAspectRatio="none" role="img" aria-label="Curva de emoción de hoy frente a Ayni"><line x1="0" x2="'+W+'" y1="45" y2="45" stroke="#D9DCEB"/><path d="'+ph+'" fill="none" stroke="#6B7080" stroke-width="2.5" stroke-dasharray="7 6"/><path d="'+pa+'" fill="none" stroke="#0D1520" stroke-width="3"/>'+dots+'</svg>';
+}
+if(location.hash==='#galeria'){document.body.classList.add('gal');document.querySelector('[data-view="v-proto"]').click();}
+if(location.hash==='#blueprint'){document.querySelector('[data-view="v-bp"]').click();}
+if(location.hash==='#prototipo'){document.querySelector('[data-view="v-proto"]').click();}
+</script>
+</body>
+</html>
