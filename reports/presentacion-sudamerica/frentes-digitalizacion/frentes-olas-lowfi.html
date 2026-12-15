@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frentes y olas</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--grey:#666;--line:#111;--soft:#F2F2F0;--bg:#FFFFFF}
+html,body{margin:0;height:100%;background:#d8d8d6;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+.slide{position:absolute;inset:0;background:var(--bg);color:var(--ink);font-family:'Space Mono','Courier New',monospace;padding:56px 72px 0;box-sizing:border-box}
+p{margin:0}
+.tag{font-size:16px;letter-spacing:2px;text-transform:uppercase;color:var(--grey)}
+h1{font-family:'Archivo Black',Arial,sans-serif;font-weight:400;font-size:52px;line-height:1.05;text-transform:uppercase;margin:8px 0 10px}
+.sub{font-size:20px;line-height:1.4;max-width:1500px}
+.grid{display:grid;grid-template-columns:260px repeat(3,1fr);border-top:4px solid var(--line);border-left:4px solid var(--line);margin-top:22px}
+.grid>div{border-right:4px solid var(--line);border-bottom:4px solid var(--line);padding:13px 18px;box-sizing:border-box}
+.hd{background:var(--ink);color:#fff;font-weight:700;font-size:17px;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center}
+.hd span{font-weight:400;opacity:.8;letter-spacing:0;text-transform:none;margin-left:10px}
+.corner{background:var(--ink)}
+.fr{background:var(--soft);display:flex;flex-direction:column;justify-content:center}
+.fr b{font-family:'Archivo Black',Arial,sans-serif;font-weight:400;font-size:24px;line-height:1.05;text-transform:uppercase}
+.fr small{font-size:15px;color:var(--grey);margin-top:6px;line-height:1.3}
+.c h3{font-size:20px;line-height:1.3;margin:0 0 6px;font-weight:700}
+.c ul{margin:0;padding-left:20px;font-size:17px;line-height:1.36}
+.c li{margin-bottom:2px}
+.c .d{font-size:15px;line-height:1.35;color:var(--grey);margin-top:6px;border-top:1px dashed #999;padding-top:5px}
+.foot{position:absolute;left:72px;right:72px;bottom:22px;display:flex;justify-content:space-between;font-size:14px;color:var(--grey)}
+.wire{position:absolute;right:72px;top:56px;border:2px dashed var(--grey);padding:4px 10px;font-size:14px;color:var(--grey);letter-spacing:1px;text-transform:uppercase}
+aside{display:none}
+</style>
+</head>
+<body>
+<div id="stage"><div class="slide">
+<p class="tag">Digitalización · Hoja de ruta</p>
+<p class="wire">Borrador low-fi</p>
+<h1>Tres frentes de digitalización, en tres olas</h1>
+<p class="sub">Cada frente arranca por lo que el negocio ya prioriza y avanza hacia lo que todavía hay que investigar o probar.</p>
+
+<div class="grid">
+  <div class="hd corner"></div>
+  <div class="hd">Ola 1<span>Ahora: potenciar</span></div>
+  <div class="hd">Ola 2<span>Siguiente: ampliar</span></div>
+  <div class="hd">Ola 3<span>Explorar</span></div>
+
+  <!-- VENTA -->
+  <div class="fr"><b>01<br>Venta</b><small>Nueva adquisición, venta autoasistida</small></div>
+  <div class="c">
+    <h3>Potenciar la venta digital de los productos que prioriza el negocio</h3>
+    <ul><li>Quitar fricción en los flujos priorizados (SOAT, viaje, vehicular, salud)</li><li>Pasar al asesor con un botón, no con una llamada temprana</li></ul>
+    <p class="d">Conversión digital: SOAT 21,2%, viaje 19,2%, vehicular 1,3%</p>
+  </div>
+  <div class="c">
+    <h3>Abrir el ecosistema: embebidos y plataforma para socios</h3>
+    <ul><li>Investigar el seguro dentro de compras con riesgo</li><li>Que los socios vendan con nuestra plataforma, con marca visible</li></ul>
+    <p class="d">Seguros Mundial: 1,8 M de pólizas con aliados. Aseguradora Solidaria: +300 APIs</p>
+  </div>
+  <div class="c">
+    <h3>Abrir territorios nuevos: vender a través de IA</h3>
+    <ul><li>Aparecer en la respuesta y cotizar dentro de los asistentes de IA</li><li>Agentes de venta por WhatsApp; pólizas colectivas con cooperativas</li></ul>
+    <p class="d">51% usará IA para comparar; 2 de 3 prefieren un asesor para cerrar</p>
+  </div>
+
+  <!-- PAGOS -->
+  <div class="fr"><b>02<br>Pagos y renovaciones</b><small>Que la prima no dependa de la memoria</small></div>
+  <div class="c">
+    <h3>Arreglar lo que hoy expulsa al cliente</h3>
+    <ul><li>Reparar la afiliación de tarjeta y el pago de cuotas</li><li>Renovar en digital, con aviso previo y sin pasar por el teléfono</li></ul>
+    <p class="d">49 de 3.830 afiliaciones de tarjeta terminan bien. Renovar vehicular en la app: 2,9%</p>
+  </div>
+  <div class="c">
+    <h3>La prima se paga sola, bajo control del cliente</h3>
+    <ul><li>Débito con elección activa al contratar, listo para TAPP (2027)</li><li>Aviso antes de cobrar, pausa y reintento de cobros fallidos</li></ul>
+    <p class="d">Por defecto participa 86% frente a 37%. Pix Automático: R$ 1.000 M al mes</p>
+  </div>
+  <div class="c">
+    <h3>Cobrar al ritmo de la vida del cliente</h3>
+    <ul><li>Cuotas flexibles para ingresos irregulares (por semana, con la gratificación)</li><li>Cobro dentro del flujo del socio y con finanzas abiertas</li></ul>
+    <p class="d">El ingreso irregular explica el impago en informales (Indonesia, Ghana)</p>
+  </div>
+
+  <!-- AUTOGESTIÓN -->
+  <div class="fr"><b>03<br>Autogestión</b><small>Resolver sin llamar, con una persona detrás</small></div>
+  <div class="c">
+    <h3>Llevar lo urgente al digital</h3>
+    <ul><li>Médico a domicilio, choque y grúa por app y WhatsApp</li><li>Estado del reembolso visible, sin llamar</li></ul>
+    <p class="d">Médico a domicilio: 0% digital, 7.706 pedidos al mes por teléfono. Choque: 2%</p>
+  </div>
+  <div class="c">
+    <h3>Bienvenida y primer uso para todos</h3>
+    <ul><li>Cobertura, clínicas y alta confirmadas desde el primer día</li><li>Registrar a dependientes y asegurados de colectivos</li></ul>
+    <p class="d">528 mil dependientes sin registro. 70,7% se registra recién tras un siniestro</p>
+  </div>
+  <div class="c">
+    <h3>Resolver antes de que el cliente lo pida</h3>
+    <ul><li>IA que resuelve de punta a punta gestiones acotadas</li><li>Paramétricos que pagan sin reclamo; alertas por El Niño</li></ul>
+    <p class="d">SBS reglamentó los paramétricos en 2026. Mapfre Brasil ya cerró un siniestro solo con IA</p>
+  </div>
+</div>
+
+<div class="foot"><span>Lectura nuestra a partir del benchmark de 82 casos, la radiografía digital (uso interno) y el plan de UX Research</span><span>CoE de Experiencia</span></div>
+
+<aside>Qué decir: la lámina ordena la digitalización en tres frentes y tres olas. Los frentes son venta, pagos y renovaciones, y autogestión. Las olas van de potenciar lo que el negocio ya prioriza a ampliar el alcance y a explorar territorios nuevos. Venta: la ola 1 potencia la venta digital de los productos priorizados; hoy SOAT convierte 21,2% y vehicular 1,3% (radiografía digital, uso interno). La ola 2 investiga embebidos y abre la plataforma para que socios vendan con ella; referencias: Seguros Mundial, 1,8 millones de pólizas con aliados (Semana, 2026) y Aseguradora Solidaria, más de 300 APIs (ABC Economía, 2026). La ola 3 explora la venta a través de IA; 51% usará IA para comparar seguros, pero dos de cada tres prefieren un asesor para cerrar (Capgemini y LIMRA, 2026). Pagos y renovaciones: la ola 1 repara lo que hoy expulsa; solo 49 de 3.830 intentos de afiliar una tarjeta terminan bien (uso interno). La ola 2 lleva el cobro por defecto, con consentimiento expreso, a TAPP; 86% frente a 37% de participación (Madrian y Shea, 2001) y Pix Automático (Let's Money, 2026b). La ola 3 ajusta el cobro a ingresos irregulares (PLOS ONE, Indonesia; Ghana). Autogestión: la ola 1 lleva lo urgente al digital, con una persona detrás; el médico a domicilio es 0% digital (uso interno). La ola 2 asegura la bienvenida y el primer uso, incluidos dependientes y colectivos. La ola 3 anticipa: IA de punta a punta y paramétricos que pagan sin reclamo (SBS, 2026).</aside>
+</div></div>
+<script>
+function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+s+')';}
+addEventListener('resize',fit);fit();
+</script>
+</body>
+</html>
