@@ -41,7 +41,8 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Banco Central de Reserva del Perú. (2022). Recuadro 9: Caracterización de los no bancarizados en Perú: microdata de la ENAHO. En Reporte de Estabilidad Financiera, noviembre 2022 (p. 86).
   Banco Mundial. (2025). The Global Findex Database 2025 [Base de datos].
   Banerjee, A., Duflo, E. y Hornbeck, R. (2014). Bundling health insurance and microfinance in India: There cannot be adverse selection if there is no demand. American Economic Review, 104(5), 291–297.
-  BBVA. (2026, 24 de febrero). BBVA Seguros pagó más de 519 mil siniestros por más de 44,913 millones de pesos en 2025.
+  BBVA. (2026a, 26 de agosto). BBVA México lanza Club Seguro para ampliar el acceso al seguro de autos y motocicletas.
+  BBVA. (2026b, 24 de febrero). BBVA Seguros pagó más de 519 mil siniestros por más de 44,913 millones de pesos en 2025.
   BCP. (2026). Asesor BCP en ChatGPT [Canal piloto de asesoría en tarjetas de crédito, observado en diciembre de 2026].
   Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior? Experimental evidence from Afghanistan. American Economic Review, 108(10), 2868–2901.
   BNP Paribas Cardif Perú. (2026). Memoria anual 2025.
@@ -81,7 +82,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Índice24. (2026). [Cobertura de la meta de BBVA Seguros].  [VERIFICAR]
   Infobae. (2025, 26 de marzo). Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones.
   Infobae. (2026, 25 de junio). BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800.
-  Infomercado. (2025, 17 de noviembre). RIMAC Seguros: IA reduce a un minuto el análisis de siniestros y agiliza la atención al cliente.
   Instituto Nacional de Estadística e Informática. (2025a). Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024 (Informe técnico).
   Instituto Nacional de Estadística e Informática. (2025b). [Empleo informal 2024: 70,9%].  [VERIFICAR]
   Instituto Nacional de Estadística e Informática. (2026). Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2026 (Informe técnico N.° 03).
@@ -102,7 +102,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), The service encounter (pp. 113–123). Lexington Books.
   Mapfre Perú. (2026). App Mapfre Perú [Aplicación móvil, observada en diciembre de 2026].
   Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. Brazil Journal.
-  McKinsey & Company. (2025). Informe global de seguros 2025 [Reseñado por Diario Financiero].
   Mercado Pago. (2026, 13 de julio). Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil. Legismap.
   Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insurance, and risk taking in developing countries. American Economic Review, 103(3), 375–380.
   Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysman, J., Lefevere, E. y Verhoeven, V. (2021). Triaging and referring in adjacent general and emergency departments (the TRIAGE trial): A cluster randomised controlled trial. PLoS ONE, 16(11), e0258561.  [VERIFICAR]
@@ -147,6 +146,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - Gestión (2026b, 2026c, 2026d) → Gestión (2026a, 2026b, 2026c).
   - El Peruano (2026b) → El Peruano (2026a); El Peruano (2026), sobre AFOCAT → El Peruano (2026b).
   - Perú Retail (2026a) → Perú Retail (2026).
+  - BBVA (2026) → BBVA (2026b).
   - KPMG y ZhongAn → Fintech News Hong Kong (s. f.).
   - KFF y Bloomberg Law → AAPC (2025).
   - «Medical Mutual: case study de su proveedor» → «Conduit Health Partners (s. f.), case study del proveedor, sin auditoría».
@@ -158,7 +158,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)

@@ -34,7 +34,9 @@ Banco Mundial. (2025). *The Global Findex Database 2025* [Base de datos]. https:
 
 Banerjee, A., Duflo, E. y Hornbeck, R. (2014). Bundling health insurance and microfinance in India: There cannot be adverse selection if there is no demand. *American Economic Review, 104*(5), 291–297. https://doi.org/10.1257/aer.104.5.291
 
-BBVA. (2026, 24 de febrero). *BBVA Seguros pagó más de 519 mil siniestros por más de 44,913 millones de pesos en 2025*. https://www.bbva.com/es/mx/bbva-seguros-pago-mas-de-519-mil-siniestros-por-mas-de-44913-millones-de-pesos-en-2025/
+BBVA. (2026a, 26 de agosto). *BBVA México lanza Club Seguro para ampliar el acceso al seguro de autos y motocicletas*. https://www.bbva.com/es/innovacion/bbva-mexico-lanza-club-seguro-para-ampliar-el-acceso-al-seguro-de-auto/ **[NUEVA: lámina 5 y conclusión 01]**
+
+BBVA. (2026b, 24 de febrero). *BBVA Seguros pagó más de 519 mil siniestros por más de 44,913 millones de pesos en 2025*. https://www.bbva.com/es/mx/bbva-seguros-pago-mas-de-519-mil-siniestros-por-mas-de-44913-millones-de-pesos-en-2025/ **[Antes «BBVA (2026)»]**
 
 BCP. (2026). *Asesor BCP en ChatGPT* [Canal piloto de asesoría en tarjetas de crédito, observado en diciembre de 2026].
 
@@ -114,8 +116,6 @@ Infobae. (2025, 26 de marzo). *Indecopi abre proceso de sanción a conocida empr
 
 Infobae. (2026, 25 de junio). *BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800*. https://www.infobae.com/peru/2026/06/25/bbva-realizo-llamada-spam-a-cliente-sin-su-consentimiento-e-indecopi-lo-multo-con-s63800/
 
-Infomercado. (2025, 17 de noviembre). *RIMAC Seguros: IA reduce a un minuto el análisis de siniestros y agiliza la atención al cliente*. https://infomercado.pe/rimac-seguros-ia-reduce-a-un-minuto-el-analisis-de-siniestros-y-agiliza-la-atencion-al-cliente/ **[REPUESTA: conclusión 06]**
-
 Instituto Nacional de Estadística e Informática. (2025a). *Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tics_oct-nov-dic24.pdf
 
 Instituto Nacional de Estadística e Informática. (2025b). [Empleo informal 2024: 70,9%]. **[VERIFICAR: informe técnico y URL; el dato se confirmó vía Andina y Gestión]**
@@ -157,8 +157,6 @@ Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. 
 Mapfre Perú. (2026). *App Mapfre Perú* [Aplicación móvil, observada en diciembre de 2026].
 
 Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. *Brazil Journal*. https://braziljournal.com/on-business/no-mercado-de-seguros-o-corretor-escolhe-quem-o-ajuda-a-crescer/
-
-McKinsey & Company. (2025). *Informe global de seguros 2025* [Reseñado por Diario Financiero]. https://www.df.cl/mercados/seguros/america-latina-lidera-crecimiento-global-en-seguros-y-abre-espacio-para **[REPUESTA: conclusión 03]**
 
 Mercado Pago. (2026, 13 de julio). *Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil*. Legismap. https://legismap.com.br/conteudos/artigos-e-noticias/mercado-pago-expande-oferta-de-seguros-com-ia-e-chega-a-11-milhoes-de-clientes-no-brasil **[NUEVA: conclusión 04]**
 
@@ -271,10 +269,12 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Descubre.vc (2025)
 - El Peruano (2026a), *¿Choque o robo?*
 - Gestión (2026a), *Ganancias bajan*
+- Infomercado (2025)
 - InfoMoney (2024)
 - Infonegocios (2018)
 - Mapfre (2026)
 - MAPFRE Economics (2025)
+- McKinsey & Company (2025)
 - OIT, ILOSTAT (2026)
 - Perú Retail (2026b)
 - RPP (2026)
@@ -291,3 +291,4 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 6. **Papaya (8–15%) y Medical Mutual:** son cifras de la empresa o de su proveedor. El pie ya lo dice para Medical Mutual; falta decirlo para Papaya.
 7. **Quálitas, 53% de recuperación con GPS:** no se encontró en el informe anual ni en la AMIS.
 8. **Desconfianza en la banca (4,3% y 14,8%):** no se pudo verificar porque el sitio del BCRP está bloqueado desde este entorno. El 91,1% sí está verificado (BCRP, 2022).
+9. **«31% no lo necesita (Ola 2021)»** (pie de la lámina «Conclusiones» original): no coincide con la SBS (2023). Ahí, entre quienes no tienen seguro, 15% dice que no lo necesita y 16% que no se ajusta a sus necesidades; 31% parece la suma de ambas. Las nuevas conclusiones usan las cifras separadas.
