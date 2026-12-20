@@ -12,6 +12,7 @@ REGLAS
   · «En Perú, el hábito digital está aún en construcción»
   · «Digitalización no es formalización de la economía»
   · Las dos láminas de «Conclusiones»: se rehicieron aparte con ocho conclusiones y se reemplazan completas.
+  · «Crear funcionalidades que generen frecuencia» y «Funcionalidades ad hoc para poblaciones específicas»: se rehicieron aparte con tres casos cada una, un recuadro «Lo que dice la evidencia» y una nota sobre el Perú; se reemplazan completas.
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
 - Respeta el sistema visual del deck (tipografías, colores, grilla, pie de fuentes, footer).
@@ -32,6 +33,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
 
   AAPC. (2025). Taking a stand against AI denials.
   ABC Economía. (2026). Aseguradora Solidaria y sus más de 300 APIs.
+  Agraria.pe. (2025, 10 de diciembre). Lanzan proyecto Café Seguro Perú.
   Allianz Türkiye. (2026, 14 de agosto). Allianz Türkiye yapay zekâyı iş modelinin merkezine taşıyor [Comunicado de prensa].
   American Medical Association. (2025). AMA survey indicates prior authorization wreaks havoc on patient care [Comunicado de prensa].
   APESEG. (2023). Construyamos confianza: la apuesta del Insurance Day 2023 [Resultados del estudio de BCG sobre el consumidor de seguros].
@@ -46,6 +48,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   BCP. (2026). Asesor BCP en ChatGPT [Canal piloto de asesoría en tarjetas de crédito, observado en diciembre de 2026].
   Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior? Experimental evidence from Afghanistan. American Economic Review, 108(10), 2868–2901.
   BNP Paribas Cardif Perú. (2026). Memoria anual 2025.
+  Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. Journal of the American Geriatrics Society, 71(4), 1177–1187.
   Capgemini y LIMRA. (2026, 10 de septiembre). World Life Insurance Report 2027 [Comunicado de prensa].
   Conduit Health Partners. (s. f.). Medical Mutual nurse triage case study.
   Congreso de la República del Perú. (2024). [Informe o dictamen sobre las AFOCAT: 41 asociaciones].  [VERIFICAR]
@@ -75,6 +78,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
   Grand View Research. (2026). Insurance brokerage market report.
+  Hafner, M., Pollard, J. y Van Stolk, C. (2018). Incentives and physical activity: An assessment of the association between Vitality's Active Rewards with Apple Watch benefit and sustained physical activity improvements (RR-2870). RAND Corporation.
   Impacto TIC. (2026, 28 de mayo). Transformación de Seguros Bolívar mediante la arquitectura de datos e IA.
   INDECOPI. (2025). Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento [Nota de prensa].
   INDECOPI. (2026). Resolución N.° 2727-2026/SPC-INDECOPI [Sanción a Pacífico Seguros por S/ 118.195].  [VERIFICAR]
@@ -90,6 +94,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Interseguro. (2026). Memoria anual 2025.
   IT Sitio. (2026). Sofía apuesta por la salud digital como inversión estratégica para las empresas.
   Justos. (2026, 25 de agosto). Justos adota Pix Automático no seguro auto para evitar cancelamento por esquecimento [Comunicado de prensa]. Legismap.
+  Karlan, D., Osei, R., Osei-Akoto, I. y Udry, C. (2014). Agricultural decisions after relaxing credit and risk constraints. The Quarterly Journal of Economics, 129(2), 597–652.
   KCH FM. (2026, 25 de febrero). Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7.
   Latino Insurance y AMIS. (2026). [IA en siniestros de gastos médicos en México].  [VERIFICAR]
   Lemonade. (2026). Lemonade announces first quarter 2026 financial results.
@@ -99,14 +104,17 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   LoJack México. (2026). [Recuperación de vehículos robados, con datos de la AMIS].  [VERIFICAR]
   Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) participation and savings behavior. The Quarterly Journal of Economics, 116(4), 1149–1187.
   Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), The service encounter (pp. 113–123). Lexington Books.
+  Mapfre. (2026, 23 de abril). Mapfre promotes protection for small entrepreneurs in Peru with new microinsurance products.
   Mapfre Perú. (2026). App Mapfre Perú [Aplicación móvil, observada en diciembre de 2026].
   Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. Brazil Journal.
   Mercado Pago. (2026, 13 de julio). Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil. Legismap.
   Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insurance, and risk taking in developing countries. American Economic Review, 103(3), 375–380.
   Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysman, J., Lefevere, E. y Verhoeven, V. (2021). Triaging and referring in adjacent general and emergency departments (the TRIAGE trial): A cluster randomised controlled trial. PLoS ONE, 16(11), e0258561.  [VERIFICAR]
+  Multibagg. (2026). [Presentación a inversionistas de Aditya Birla Health Insurance].
   NPR. (2018, 23 de mayo). Anthem policy discouraging «avoidable» emergency room visits faces criticism.
   Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025 [Resultados reseñados por Gestión, 20 de mayo de 2026].
   Orozco, S. y Morales, N. (2022). Social finance brief: Segurísimo. Organización Internacional del Trabajo.
+  Outlook Money. (2026). PMJJBY enrolments cross 27.8 crore, PMSBY reaches 58.8 crore as insurance coverage expands.  [VERIFICAR]
   Pacífico Seguros. (2026). App Pacífico [Aplicación móvil, observada en diciembre de 2026].
   Perú Retail. (2026, 3 de julio). BCRP lanzará TAPP: cómo funcionará la nueva plataforma de pagos inmediatos.
   Perú21. (2026). [Nota sobre las AFOCAT].  [VERIFICAR]
@@ -122,16 +130,19 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   RIMAC. (2026b). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada].
   RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras [Datos no publicados].
   RIMAC. (2026d). Back to Basics: fuerza de ventas de Vida Individual [Documento de proyecto no publicado].
+  Romanelli, R. J., Parkinson, S., Phillips, W., Stockwell, S. y Van Stolk, C. (2023). The Vitality Active Rewards with Apple Watch benefit: A follow-up study (RR-A2623-1). RAND Corporation.
   S&P Global. (2026). Insurify CEO flags overreaction to new AI app as brokers take a hit.
   Saurit Román, N. (2021, 17 de febrero). Mercado Libre, una amenaza que nos debe unir. Revista Seguros.
   Seguros Bolívar. (2025). Café Seguro [Presentación].
   Semana. (2026, 4 de agosto). Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá.
+  Soleymanian, M., Weinberg, C. B. y Zhu, T. (2019). Sensor data and behavioral tracking: Does usage-based auto insurance benefit drivers? Marketing Science, 38(1), 21–43.
   Startups.com.br. (2023, 12 de enero). Insurtech Pier demite cerca de 39% da força de trabalho.
   Sunstein, C. R. (2021). Sludge: What stops us from getting things done and what to do about it. MIT Press.
   Superintendencia de Banca, Seguros y AFP. (2023). Encuesta de servicios de seguros: informe de resultados.
   Superintendencia de Banca, Seguros y AFP. (2026). Resolución SBS N.° 02260-2026: Reglamento de seguros paramétricos. Reseñada por El Peruano.
   Superintendencia de Banca, Seguros y AFP y CAF. (2026). Encuesta de medición de capacidades financieras: Perú 2026.
   Swiss Re Institute. (2024). World insurance: Strengthening global resilience with a new lease of life (sigma 3/2024).  [VERIFICAR]
+  TechCabal. (2025, 18 de marzo). Turaco's bet on M-KOPA's smartphones expands insurance reach to over 1 million customers.
   Thaler, R. H. (2018). Nudge, not sludge. Science, 361(6401), 431.
   The Korea Times. (2025, 6 de febrero). Life insurers still favor face-to-face sales in digital era.
   Todo Riesgo. (2026). Ranking de mayor producción: 50 compañías patrimoniales y mixtas, diciembre 2025 [Con datos de la SSN].
@@ -157,7 +168,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)
