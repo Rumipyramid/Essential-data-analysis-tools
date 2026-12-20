@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 6 y 7 rehechas con datos del INEI.
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas y las dos láminas de Conclusiones (ocho conclusiones).
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -9,6 +9,8 @@ Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie 
 ---
 
 ## Lista completa
+
+---
 
 AAPC. (2025). *Taking a stand against AI denials*. https://www.aapc.com/blog/93960-taking-a-stand-against-ai-denials/
 
@@ -74,6 +76,8 @@ El Peruano. (2026a). *SBS anuncia que publicará en julio el reglamento del BaaS
 
 El Peruano. (2026b). [Nota sobre las AFOCAT]. **[VERIFICAR: título, fecha y URL]**
 
+El Peruano. (2026c, 12 de octubre). *Inteligencia artificial en Perú alcanza adopción de 17,3% y Microsoft ve potencial de crecimiento*. https://elperuano.pe/noticia/306651-inteligencia-artificial-en-peru-alcanza-adopcion-de-173-y-microsoft-ve-potencial-de-crecimiento **[NUEVA: conclusión 06. Dato de Microsoft, población de 15 a 64 años, 2.º trimestre de 2026]**
+
 FID Seguros. (2026). *Memoria anual integrada 2025*. https://www.fidseguros.cl/content/uploads/2026/04/vf.subir-memoria-integrada-fid-2025-ver-02.04.26.pdf
 
 Fintech News Hong Kong. (s. f.). *Digital insurance grown 20 times but traditional channels still dominant in China* [Reseña del informe de KPMG y ZhongAn]. https://fintechnews.hk/9834/insurtech/insurtech-china-report-kpmg-zhongan/
@@ -85,6 +89,8 @@ Forbes México. (2026). [Siniestralidad de gastos médicos: 72% en 2024 y 77% en
 Forbes Perú. (2022, 21 de abril). *Interseguro proyecta crecimiento de doble dígito en 2022 y mayores ventas en su canal digital*. https://forbes.pe/negocios/2022-04-21/interseguro-proyecta-crecimiento-de-doble-digito-en-2022-y-mayores-ventas-en-su-canal-digital/
 
 Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)]. **[VERIFICAR: título, fecha y URL]**
+
+Gan@Más. (2026). *Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero*. https://revistaganamas.com.pe/credicorp-redefine-su-estrategia-para-rentabilizar-la-escala-de-su-ecosistema-financiero/ **[REPUESTA: conclusión 04]**
 
 Gestión. (2026a, 22 de abril). *Lanzan seguros desde S/ 3 para protección en viajes*. https://gestion.pe/tu-dinero/viajes-lanzan-seguros-desde-s3-para-proteccion-que-peligros-cubren-noticia/
 
@@ -105,6 +111,8 @@ INDECOPI. (2026). *Resolución N.° 2727-2026/SPC-INDECOPI* [Sanción a Pacífic
 Infobae. (2025, 26 de marzo). *Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones*. https://www.infobae.com/peru/2025/03/26/indecopi-abre-proceso-de-sancion-a-conocida-empresa-por-llamadas-spam-enfrentaria-multa-de-mas-de-s-2-millones/
 
 Infobae. (2026, 25 de junio). *BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800*. https://www.infobae.com/peru/2026/06/25/bbva-realizo-llamada-spam-a-cliente-sin-su-consentimiento-e-indecopi-lo-multo-con-s63800/
+
+Infomercado. (2025, 17 de noviembre). *RIMAC Seguros: IA reduce a un minuto el análisis de siniestros y agiliza la atención al cliente*. https://infomercado.pe/rimac-seguros-ia-reduce-a-un-minuto-el-analisis-de-siniestros-y-agiliza-la-atencion-al-cliente/ **[REPUESTA: conclusión 06]**
 
 Instituto Nacional de Estadística e Informática. (2025a). *Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tics_oct-nov-dic24.pdf
 
@@ -148,21 +156,27 @@ Mapfre Perú. (2026). *App Mapfre Perú* [Aplicación móvil, observada en dicie
 
 Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. *Brazil Journal*. https://braziljournal.com/on-business/no-mercado-de-seguros-o-corretor-escolhe-quem-o-ajuda-a-crescer/
 
+McKinsey & Company. (2025). *Informe global de seguros 2025* [Reseñado por Diario Financiero]. https://www.df.cl/mercados/seguros/america-latina-lidera-crecimiento-global-en-seguros-y-abre-espacio-para **[REPUESTA: conclusión 03]**
+
+Mercado Pago. (2026, 13 de julio). *Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil*. Legismap. https://legismap.com.br/conteudos/artigos-e-noticias/mercado-pago-expande-oferta-de-seguros-com-ia-e-chega-a-11-milhoes-de-clientes-no-brasil **[NUEVA: conclusión 04]**
+
 Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insurance, and risk taking in developing countries. *American Economic Review, 103*(3), 375–380. https://doi.org/10.1257/aer.103.3.375
 
 Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysman, J., Lefevere, E. y Verhoeven, V. (2021). Triaging and referring in adjacent general and emergency departments (the TRIAGE trial): A cluster randomised controlled trial. *PLoS ONE, 16*(11), e0258561. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8565772/ **[VERIFICAR: lista completa de autores. El ensayo es de Bélgica (Amberes), no de Países Bajos]**
 
 NPR. (2018, 23 de mayo). *Anthem policy discouraging «avoidable» emergency room visits faces criticism*. https://www.npr.org/2018/05/23/613649094/anthem-policy-discouraging-avoidable-emergency-room-visits-faces-criticism
 
+Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). *Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025* [Resultados reseñados por Gestión, 20 de mayo de 2026]. https://gestion.pe/economia/empresas/ia-mas-usados-chatgpt-es-la-ia-mas-usada-en-peru-le-sigue-gemini-noticia/ **[NUEVA: conclusión 06. En la lámina se cita «Osiptel (2026)»; falta el informe original de Osiptel]**
+
 Orozco, S. y Morales, N. (2022). *Social finance brief: Segurísimo*. Organización Internacional del Trabajo. https://www.ilo.org/publications/social-finance-brief-segurisimo
 
 Pacífico Seguros. (2026). *App Pacífico* [Aplicación móvil, observada en diciembre de 2026].
 
-Ping An. (2026). *Results report for the first quarter of 2026*. https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-1q26-results-report-.pdf
-
 Perú Retail. (2026, 3 de julio). *BCRP lanzará TAPP: cómo funcionará la nueva plataforma de pagos inmediatos*. https://www.peru-retail.com/bcrp-lanzara-tapp-como-funcionara-la-nueva-plataforma-de-pagos-inmediatos/
 
 Perú21. (2026). [Nota sobre las AFOCAT]. **[VERIFICAR: título, fecha y URL]**
+
+Ping An. (2026). *Results report for the first quarter of 2026*. https://group.pingan.com/resource/pingan/IR-Docs/2026/pingan-1q26-results-report-.pdf
 
 Portafolio. (2024). *Más de 12.000 mujeres rurales cuentan con protección ante los efectos del cambio climático*. https://www.portafolio.co/economia/finanzas/mas-de-12-000-mujeres-rurales-cuentan-con-proteccion-ante-los-efectos-del-cambio-climatico-613521 **[VERIFICAR: fecha]**
 
@@ -200,9 +214,9 @@ Sunstein, C. R. (2021). *Sludge: What stops us from getting things done and what
 
 Superintendencia de Banca, Seguros y AFP. (2023). *Encuesta de servicios de seguros: informe de resultados*. https://www.sbs.gob.pe/Portals/4/jer/CIFRAS-ENCUESTA/2023/328-0922%20-%20Servicios%20de%20seguros%20-%20Informe%20de%20resultados.pdf
 
-Superintendencia de Banca, Seguros y AFP y CAF. (2026). *Encuesta de medición de capacidades financieras: Perú 2026*. https://www.sbs.gob.pe/Portals/0/ENCF-PERU-2026.pdf **[NUEVA: lámina 5. Ipsos, 1.200 adultos de 18+, cara a cara, 9 de junio al 2 de julio de 2026]**
-
 Superintendencia de Banca, Seguros y AFP. (2026). *Resolución SBS N.° 02260-2026: Reglamento de seguros paramétricos*. Reseñada por El Peruano. https://elperuano.pe/noticia/304690-terremotos-tsunamis-y-lluvias-sbs-regula-seguros-parametricos-que-activan-pagos-automaticamente
+
+Superintendencia de Banca, Seguros y AFP y CAF. (2026). *Encuesta de medición de capacidades financieras: Perú 2026*. https://www.sbs.gob.pe/Portals/0/ENCF-PERU-2026.pdf **[NUEVA: lámina 5. Ipsos, 1.200 adultos de 18+, cara a cara, 9 de junio al 2 de julio de 2026]**
 
 Swiss Re Institute. (2024). *World insurance: Strengthening global resilience with a new lease of life* (sigma 3/2024). https://www.swissre.com/dam/jcr:2d26776f-20e4-4228-8ee0-97cec2ddb3c4/sri-sigma3-2024-worldinsurance.pdf **[VERIFICAR: penetración de Perú 1,9; Chile 4,5; Colombia 3,1]**
 
@@ -221,8 +235,6 @@ Vitality Group. (2024). *Independent actuaries confirm methodology in Vitality's
 Vodanovic, L. (2026). Nace TAPP para modernizar los pagos digitales en el Perú. *Gestión*. https://gestion.pe/opinion/nace-tapp-para-modernizar-los-pagos-digitales-en-el-peru-por-ljubica-vodanovic-noticia/
 
 Yape. (2026). *Mundo Protección* [Aplicación móvil, observada en noviembre de 2026].
-
----
 
 ## Cambios de letra en las citas del deck
 
@@ -256,14 +268,11 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Banco Mundial (2026), WGI
 - Descubre.vc (2025)
 - El Peruano (2026a), *¿Choque o robo?*
-- Gan@Más (2026)
 - Gestión (2026a), *Ganancias bajan*
 - InfoMoney (2024)
-- Infomercado (2025)
 - Infonegocios (2018)
 - Mapfre (2026)
 - MAPFRE Economics (2025)
-- McKinsey & Company (2025)
 - OIT, ILOSTAT (2026)
 - Perú Retail (2026b)
 - RPP (2026)

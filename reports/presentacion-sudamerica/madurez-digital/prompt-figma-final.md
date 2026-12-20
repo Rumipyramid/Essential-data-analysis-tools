@@ -11,6 +11,7 @@ REGLAS
   · «En Perú, la familia pesa más que el sistema»
   · «En Perú, el hábito digital está aún en construcción»
   · «Digitalización no es formalización de la economía»
+  · Las dos láminas de «Conclusiones»: se rehicieron aparte con ocho conclusiones y se reemplazan completas.
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
 - Respeta el sistema visual del deck (tipografías, colores, grilla, pie de fuentes, footer).
@@ -61,12 +62,14 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   El Cronista. (2026, julio). ¿Tu seguro médico tarda en responder? La IA ya procesa el 40% de los siniestros en el país.
   El Peruano. (2026a). SBS anuncia que publicará en julio el reglamento del BaaS y a inicios del 2027 la norma del open finance.
   El Peruano. (2026b). [Nota sobre las AFOCAT].  [VERIFICAR]
+  El Peruano. (2026c, 12 de octubre). Inteligencia artificial en Perú alcanza adopción de 17,3% y Microsoft ve potencial de crecimiento.
   FID Seguros. (2026). Memoria anual integrada 2025.
   Fintech News Hong Kong. (s. f.). Digital insurance grown 20 times but traditional channels still dominant in China [Reseña del informe de KPMG y ZhongAn].
   Forbes Chile. (2025, 17 de marzo). Betterfly cierra en cinco países y despide a 30 empleados por plan de reestructuración.
   Forbes México. (2026). [Siniestralidad de gastos médicos: 72% en 2024 y 77% en 2025, con datos de la AMIS].  [VERIFICAR]
   Forbes Perú. (2022, 21 de abril). Interseguro proyecta crecimiento de doble dígito en 2022 y mayores ventas en su canal digital.
   Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)].  [VERIFICAR]
+  Gan@Más. (2026). Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero.
   Gestión. (2026a, 22 de abril). Lanzan seguros desde S/ 3 para protección en viajes.
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
@@ -77,6 +80,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Índice24. (2026). [Cobertura de la meta de BBVA Seguros].  [VERIFICAR]
   Infobae. (2025, 26 de marzo). Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones.
   Infobae. (2026, 25 de junio). BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800.
+  Infomercado. (2025, 17 de noviembre). RIMAC Seguros: IA reduce a un minuto el análisis de siniestros y agiliza la atención al cliente.
   Instituto Nacional de Estadística e Informática. (2025a). Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024 (Informe técnico).
   Instituto Nacional de Estadística e Informática. (2025b). [Empleo informal 2024: 70,9%].  [VERIFICAR]
   Instituto Nacional de Estadística e Informática. (2026). Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2026 (Informe técnico N.° 03).
@@ -97,9 +101,12 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), The service encounter (pp. 113–123). Lexington Books.
   Mapfre Perú. (2026). App Mapfre Perú [Aplicación móvil, observada en diciembre de 2026].
   Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. Brazil Journal.
+  McKinsey & Company. (2025). Informe global de seguros 2025 [Reseñado por Diario Financiero].
+  Mercado Pago. (2026, 13 de julio). Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil. Legismap.
   Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insurance, and risk taking in developing countries. American Economic Review, 103(3), 375–380.
   Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysman, J., Lefevere, E. y Verhoeven, V. (2021). Triaging and referring in adjacent general and emergency departments (the TRIAGE trial): A cluster randomised controlled trial. PLoS ONE, 16(11), e0258561.  [VERIFICAR]
   NPR. (2018, 23 de mayo). Anthem policy discouraging «avoidable» emergency room visits faces criticism.
+  Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025 [Resultados reseñados por Gestión, 20 de mayo de 2026].
   Orozco, S. y Morales, N. (2022). Social finance brief: Segurísimo. Organización Internacional del Trabajo.
   Pacífico Seguros. (2026). App Pacífico [Aplicación móvil, observada en diciembre de 2026].
   Perú Retail. (2026, 3 de julio). BCRP lanzará TAPP: cómo funcionará la nueva plataforma de pagos inmediatos.
@@ -123,8 +130,8 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Startups.com.br. (2023, 12 de enero). Insurtech Pier demite cerca de 39% da força de trabalho.
   Sunstein, C. R. (2021). Sludge: What stops us from getting things done and what to do about it. MIT Press.
   Superintendencia de Banca, Seguros y AFP. (2023). Encuesta de servicios de seguros: informe de resultados.
-  Superintendencia de Banca, Seguros y AFP y CAF. (2026). Encuesta de medición de capacidades financieras: Perú 2026.
   Superintendencia de Banca, Seguros y AFP. (2026). Resolución SBS N.° 02260-2026: Reglamento de seguros paramétricos. Reseñada por El Peruano.
+  Superintendencia de Banca, Seguros y AFP y CAF. (2026). Encuesta de medición de capacidades financieras: Perú 2026.
   Swiss Re Institute. (2024). World insurance: Strengthening global resilience with a new lease of life (sigma 3/2024).  [VERIFICAR]
   Thaler, R. H. (2018). Nudge, not sludge. Science, 361(6401), 431.
   The Korea Times. (2025, 6 de febrero). Life insurers still favor face-to-face sales in digital era.
@@ -150,7 +157,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gan@Más (2026), Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)
@@ -223,11 +230,10 @@ c. Pasa un corrector ortográfico a todo el deck (tildes, espacios dobles), salv
 Además, en la lámina de Pacífico («Pacífico: primero el consentimiento, después la IA») se muestra su programa de embajadores y referidos. Agrega en esa lámina una línea que conecte las dos: «Captura el CUA primero, pero también crece por referidos: el mismo frente donde fue sancionado.» Solo si el punto 4 quedó verificado.
 
 15) DATOS INTERNOS EN CONCLUSIONES
-Los insights 01 y 03 de «Conclusiones» usan la radiografía interna del cliente digital (80,7% vs. 21,2%; 61% de siniestrados digital). Agrega la etiqueta «USO INTERNO» en esa lámina y en cualquier otra que cite RIMAC (2026b) o Back to Basics.
+Agrega la etiqueta «USO INTERNO» en cualquier lámina que cite datos de RIMAC (2026a, 2026b, 2026c o 2026d). Las nuevas «Conclusiones» ya la traen.
 
 16) TÍTULOS GENÉRICOS → TÍTULOS QUE DICEN EL HALLAZGO
 Como en el resto del deck:
-- «Conclusiones» → «El problema no es llegar, es cerrar: 67% cotiza en digital y 21% de las pólizas se compra en línea» (y el subtítulo pasa a «Ocho lecturas con su nivel de evidencia»). Fuente: APESEG (2023), con datos de BCG; el 21% es de pólizas, no de personas.
 - «Seis clústeres de solución» → «En mercados como Perú, el valor se captura donde ya ocurre el pago y en grupo».
 - «Cinco clústeres en el horizonte» → «Donde la infraestructura está lista, el valor viene del siniestro digital y la IA del back».
 - «Lo que no funcionó» → «Lo que falló forzó el canal en vez de seguir al cliente» (es su subtítulo actual; súbelo a título).
