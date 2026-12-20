@@ -14,6 +14,7 @@ REGLAS
   · Las dos láminas de «Conclusiones»: se rehicieron aparte con ocho conclusiones y se reemplazan completas.
   · «Crear funcionalidades que generen frecuencia» y «Funcionalidades ad hoc para poblaciones específicas»: se fusionaron en una sola lámina, «Crear recurrencia que mueva otros KPIs», que se rehízo aparte y reemplaza a la primera. La segunda va a «Descartes» (ver punto 18).
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
+  · «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» (30/36): se rehízo aparte, con las entrevistadas anonimizadas, datos de RIMAC por columna y casos LATAM citados; se reemplaza completa.
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
 - Respeta el sistema visual del deck (tipografías, colores, grilla, pie de fuentes, footer).
 - Antes de borrar una lámina, ocúltala o muévela a una página «Descartes» en Figma.

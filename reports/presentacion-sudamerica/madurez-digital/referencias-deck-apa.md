@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs».
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha.
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -313,3 +313,7 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 20. **Lámina 14 · Aditya Birla:** +12% de persistencia y más de 6% menos siniestralidad comparan a quienes ganan el premio con el resto; quienes ganan probablemente ya eran más constantes (autoselección). Cifra de la empresa.
 21. **Lámina 14 · SURA con Jooycar:** «predice nueve veces mejor los siniestros» y «72% mejora tras 50 viajes» son cifras del proveedor (OCTO Telematics), sin estudio independiente.
 22. **Lámina 14 · síntesis:** «premiar la constancia se asocia a más renovación» se apoya solo en Aditya Birla (cifra de la empresa, con autoselección). Es una señal, no una medición independiente.
+23. **Lámina 30 · gripe:** decía «entre seis y nueve horas para recibir medicinas». Según las notas, llamó a las 6 a. m. y las medicinas llegaron entre las 2 y las 3 p. m.: son 8 a 9 horas.
+24. **Lámina 30 · citas:** «No creo que sea normal que pasen tantos filtros…» no figura en las notas de las entrevistas y la entrevistada dijo entender que los filtros evitan suplantaciones; se quitó. «Todo lo hago mediante el banco» se cambió por la cita registrada: «No lo pago mediante un aplicativo, lo pago mediante mi banco» (Mujer, 40). VERIFICAR en la transcripción la cita del BCP (Mujer, 45).
+25. **Lámina 30 · plurales:** «en salud entran solas» y «buscan una atención fluida» salían de una sola entrevistada. La versión rehecha habla de una de ellas y suma datos de RIMAC (2026b) para dar escala.
+26. **Lámina 30 · casos LATAM:** no tenían cita. Se citan Semana (2026), IT Sitio (2026), KCH FM (2026) y Quálitas (2025). Porto (Brasil) salió para reducir casos de Brasil.
