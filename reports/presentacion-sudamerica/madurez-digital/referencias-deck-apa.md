@@ -18,7 +18,7 @@ Allianz Türkiye. (2026, 14 de agosto). *Allianz Türkiye yapay zekâyı iş mod
 
 American Medical Association. (2025). *AMA survey indicates prior authorization wreaks havoc on patient care* [Comunicado de prensa]. https://www.ama-assn.org/press-center/ama-press-releases/ama-survey-indicates-prior-authorization-wreaks-havoc-patient-care
 
-APESEG. (2023). *El consumidor de seguros en la región* [Presentación de A. Morales y R. Ortiz, Insurance Day 2023]. https://www.apeseg.org.pe/wp-content/uploads/2023/06/El-consumidor-de-seguros-en-la-regi%C3%B3n-Ana-Morales-y-Romer-Ortiz.pdf
+APESEG. (2023). *Construyamos confianza: la apuesta del Insurance Day 2023* [Resultados del estudio de BCG sobre el consumidor de seguros]. https://www.apeseg.org.pe/2023/06/construyamos-confianza-la-apuesta-del-insurance-day-2023/ **[Fuente del 67% → 21%: «el 21% de las pólizas se adquieren en línea» y «el 67% de los consumidores peruanos prefiere utilizar canales digitales para… obtener cotizaciones». El estudio de BCG es una encuesta en línea a 480 clientes de seguros en Perú con ingresos del hogar desde S/ 3.000, abril 2023; no es representativo de todos los peruanos]**
 
 Artemis. (2026). [Bono o seguro paramétrico citado en la lámina de microseguros]. **[VERIFICAR: título, fecha y URL]**
 
@@ -40,8 +40,6 @@ Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior?
 
 BNP Paribas Cardif Perú. (2026). *Memoria anual 2025*. https://bnpparibascardif.com/peru/wp-content/uploads/sites/20/2026/04/Memoria-Anual-2025.pdf
 
-CAF y Superintendencia de Banca, Seguros y AFP. (2023). *Encuesta Nacional de Capacidades Financieras del Perú 2022*. https://www.sbs.gob.pe/noticia/detallenoticia/idnoticia/2658 **[VERIFICAR: URL del informe; el deck la cita como «CAF y SBS (2022)», año del trabajo de campo]**
-
 Capgemini y LIMRA. (2026, 10 de septiembre). *World Life Insurance Report 2027* [Comunicado de prensa]. https://www.capgemini.com/news/press-releases/life-insurers-under-pressure-42-of-consumers-are-confused-and-unconvinced-by-policies/
 
 Conduit Health Partners. (s. f.). *Medical Mutual nurse triage case study*. https://www.conduithp.com/partnerships/medical-mutual-nurse-triage-case-study/
@@ -55,8 +53,6 @@ CQCS. (2024, 15 de julio). *Tokio Marine encurta prazo de pagamento de sinistros
 CQCS. (2026a, 3 de septiembre). *Bradesco Seguros e Segura lançam modelo que combina inteligência artificial e atendimento humano para apoiar vendas de mais de 1.200 corretores*. https://cqcs.com.br/noticia/bradesco-seguros-e-segura-lancam-modelo-que-combina-inteligencia-artificial-e-atendimento-humano-para-apoiar-vendas-de-mais-de-1-200-corretores/
 
 CQCS. (2026b, 25 de junio). *Porto simplifica jornada de sinistro e investe em novos recursos*. https://cqcs.com.br/noticia/porto-simplifica-jornada-de-sinistro-e-investe-em-novos-recursos/
-
-Credicorp. (2024). *Índice de Inclusión Financiera de Credicorp 2024*. https://grupocredicorp.com/indice-inclusion-financiera/IIF/Credicorp_IIF_2024.pdf
 
 Cummins, J. D. y Doherty, N. A. (2006). The economics of insurance intermediaries. *Journal of Risk and Insurance, 73*(3), 359–396. https://doi.org/10.1111/j.1539-6975.2006.00180.x
 
@@ -204,11 +200,11 @@ Sunstein, C. R. (2021). *Sludge: What stops us from getting things done and what
 
 Superintendencia de Banca, Seguros y AFP. (2023). *Encuesta de servicios de seguros: informe de resultados*. https://www.sbs.gob.pe/Portals/4/jer/CIFRAS-ENCUESTA/2023/328-0922%20-%20Servicios%20de%20seguros%20-%20Informe%20de%20resultados.pdf
 
+Superintendencia de Banca, Seguros y AFP y CAF. (2026). *Encuesta de medición de capacidades financieras: Perú 2026*. https://www.sbs.gob.pe/Portals/0/ENCF-PERU-2026.pdf **[NUEVA: lámina 5. Ipsos, 1.200 adultos de 18+, cara a cara, 9 de junio al 2 de julio de 2026]**
+
 Superintendencia de Banca, Seguros y AFP. (2026). *Resolución SBS N.° 02260-2026: Reglamento de seguros paramétricos*. Reseñada por El Peruano. https://elperuano.pe/noticia/304690-terremotos-tsunamis-y-lluvias-sbs-regula-seguros-parametricos-que-activan-pagos-automaticamente
 
 Swiss Re Institute. (2024). *World insurance: Strengthening global resilience with a new lease of life* (sigma 3/2024). https://www.swissre.com/dam/jcr:2d26776f-20e4-4228-8ee0-97cec2ddb3c4/sri-sigma3-2024-worldinsurance.pdf **[VERIFICAR: penetración de Perú 1,9; Chile 4,5; Colombia 3,1]**
-
-Tambini, J., Paliza, M. y Ramírez, D. (2024). Digitalización e inclusión financiera en Perú. *Moneda, 197*, 10–17. https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-197/moneda-197-02.pdf **[VERIFICAR: que el artículo sea el archivo 02]**
 
 Thaler, R. H. (2018). Nudge, not sludge. *Science, 361*(6401), 431. https://doi.org/10.1126/science.aau9241
 
@@ -217,8 +213,6 @@ The Korea Times. (2025, 6 de febrero). *Life insurers still favor face-to-face s
 Todo Riesgo. (2026). *Ranking de mayor producción: 50 compañías patrimoniales y mixtas, diciembre 2025* [Con datos de la SSN]. https://www.atmseguros.com.ar/descargas/RankingMayorProduccion_50CiasPatrimonialesMixtas_TR_Dic2025.pdf
 
 Tran, L. D., Rose, L., Suzuki, R., Urech, T. y Vashi, A. (2023). [Tele-triaje de enfermería y uso de urgencias en el VA]. *Health Affairs Scholar, 1*(6), qxad079. https://academic.oup.com/healthaffairsscholar/article/1/6/qxad079/7459835 **[VERIFICAR: título del artículo]**
-
-Vega, M. y Aurazo, J. (2017). ¿Por qué no tienes una cuenta? Identificando barreras a la inclusión financiera en el Perú. *Moneda, 170*, 21–25. https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-170/moneda-170-04.pdf
 
 Venanzi, A. (2018, 20 de noviembre). *La Equidad Seguros: estudio de caso* [Presentación]. ICMIF Americas Conference, Cartagena, Colombia. https://www.icmif.org/wp-content/uploads/2020/06/AntonioVenanzi.pdf
 
@@ -243,8 +237,6 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 | El Peruano (2026), AFOCAT | El Peruano (2026b) | Ahora hay dos notas de El Peruano en 2026 |
 | Perú Retail (2026a) | Perú Retail (2026) | Sale la nota de IFS (antes 2026b) |
 | INEI (2025) | INEI (2025a) para TIC; INEI (2025b) para empleo informal | Son dos documentos distintos |
-| CAF y SBS (2022) | CAF y SBS (2023) | Año de publicación (campo 2022) |
-| BCRP, Moneda 197 y Moneda 170 | Tambini et al. (2024) · Vega y Aurazo (2017) · BCRP (2022) | Autores reales; el 91,1% viene del Reporte de Estabilidad Financiera |
 | KPMG y ZhongAn | Fintech News Hong Kong (s. f.) | Es la fuente que se leyó |
 | KFF y Bloomberg Law | AAPC (2025) | Ídem |
 | Medical Mutual: case study de su proveedor | Conduit Health Partners (s. f.) | Autor del caso |
@@ -260,7 +252,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Agraria.pe (2025)
 - Allianz Türkiye (2025)
 - APESEG (2021)
-- APESEG (2023), *Construyamos confianza*: se reemplaza por la presentación de Morales y Ortiz, que es la fuente primaria del dato
+- CAF y SBS (2022/2023), Credicorp (2024), Moneda 170 y 197: los citaba la lámina 6 original, que se reemplaza. El «41% carece de capacidades financieras» era de la edición 2022; la edición 2026 recalcula 2022 con otra metodología (25% limitadas) y es la que usa la nueva lámina 5
 - Banco Mundial (2026), WGI
 - Descubre.vc (2025)
 - El Peruano (2026a), *¿Choque o robo?*

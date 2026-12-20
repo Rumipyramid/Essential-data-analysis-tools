@@ -8,6 +8,7 @@ Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Per�
 REGLAS
 - NO cambies la numeración de páginas: la corregiremos al final.
 - NO toques estas láminas, que se trabajan por otra vía:
+  · «En Perú, la familia pesa más que el sistema»
   · «En Perú, el hábito digital está aún en construcción»
   · «Digitalización no es formalización de la economía»
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
@@ -32,7 +33,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   ABC Economía. (2026). Aseguradora Solidaria y sus más de 300 APIs.
   Allianz Türkiye. (2026, 14 de agosto). Allianz Türkiye yapay zekâyı iş modelinin merkezine taşıyor [Comunicado de prensa].
   American Medical Association. (2025). AMA survey indicates prior authorization wreaks havoc on patient care [Comunicado de prensa].
-  APESEG. (2023). El consumidor de seguros en la región [Presentación de A. Morales y R. Ortiz, Insurance Day 2023].
+  APESEG. (2023). Construyamos confianza: la apuesta del Insurance Day 2023 [Resultados del estudio de BCG sobre el consumidor de seguros].
   Artemis. (2026). [Bono o seguro paramétrico citado en la lámina de microseguros].  [VERIFICAR]
   Asia Insurance Review. (2026, 1 de mayo). [Ping An: ventas con apoyo de IA en el 1T de 2026].  [VERIFICAR]
   Bain & Company. (2022). Canais digitais melhoram avaliação de seguradoras, aponta o NPS Prism da Bain [Comunicado de prensa].
@@ -43,7 +44,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   BCP. (2026). Asesor BCP en ChatGPT [Canal piloto de asesoría en tarjetas de crédito, observado en diciembre de 2026].
   Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior? Experimental evidence from Afghanistan. American Economic Review, 108(10), 2868–2901.
   BNP Paribas Cardif Perú. (2026). Memoria anual 2025.
-  CAF y Superintendencia de Banca, Seguros y AFP. (2023). Encuesta Nacional de Capacidades Financieras del Perú 2022.  [VERIFICAR]
   Capgemini y LIMRA. (2026, 10 de septiembre). World Life Insurance Report 2027 [Comunicado de prensa].
   Conduit Health Partners. (s. f.). Medical Mutual nurse triage case study.
   Congreso de la República del Perú. (2024). [Informe o dictamen sobre las AFOCAT: 41 asociaciones].  [VERIFICAR]
@@ -51,7 +51,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   CQCS. (2024, 15 de julio). Tokio Marine encurta prazo de pagamento de sinistros no seguro auto.
   CQCS. (2026a, 3 de septiembre). Bradesco Seguros e Segura lançam modelo que combina inteligência artificial e atendimento humano para apoiar vendas de mais de 1.200 corretores.
   CQCS. (2026b, 25 de junio). Porto simplifica jornada de sinistro e investe em novos recursos.
-  Credicorp. (2024). Índice de Inclusión Financiera de Credicorp 2024.
   Cummins, J. D. y Doherty, N. A. (2006). The economics of insurance intermediaries. Journal of Risk and Insurance, 73(3), 359–396.
   Darío Celis. (2026, 27 de agosto). Seguros SURA apuesta por la IA para anticipar riesgos y acelerar la atención a clientes.
   DaviPlata. (s. f.). Seguro de Vida DaviPlata.
@@ -124,14 +123,13 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Startups.com.br. (2023, 12 de enero). Insurtech Pier demite cerca de 39% da força de trabalho.
   Sunstein, C. R. (2021). Sludge: What stops us from getting things done and what to do about it. MIT Press.
   Superintendencia de Banca, Seguros y AFP. (2023). Encuesta de servicios de seguros: informe de resultados.
+  Superintendencia de Banca, Seguros y AFP y CAF. (2026). Encuesta de medición de capacidades financieras: Perú 2026.
   Superintendencia de Banca, Seguros y AFP. (2026). Resolución SBS N.° 02260-2026: Reglamento de seguros paramétricos. Reseñada por El Peruano.
   Swiss Re Institute. (2024). World insurance: Strengthening global resilience with a new lease of life (sigma 3/2024).  [VERIFICAR]
-  Tambini, J., Paliza, M. y Ramírez, D. (2024). Digitalización e inclusión financiera en Perú. Moneda, 197, 10–17.  [VERIFICAR]
   Thaler, R. H. (2018). Nudge, not sludge. Science, 361(6401), 431.
   The Korea Times. (2025, 6 de febrero). Life insurers still favor face-to-face sales in digital era.
   Todo Riesgo. (2026). Ranking de mayor producción: 50 compañías patrimoniales y mixtas, diciembre 2025 [Con datos de la SSN].
   Tran, L. D., Rose, L., Suzuki, R., Urech, T. y Vashi, A. (2023). [Tele-triaje de enfermería y uso de urgencias en el VA]. Health Affairs Scholar, 1(6), qxad079.  [VERIFICAR]
-  Vega, M. y Aurazo, J. (2017). ¿Por qué no tienes una cuenta? Identificando barreras a la inclusión financiera en el Perú. Moneda, 170, 21–25.
   Venanzi, A. (2018, 20 de noviembre). La Equidad Seguros: estudio de caso [Presentación]. ICMIF Americas Conference, Cartagena, Colombia.
   Vitality Group. (2024). Independent actuaries confirm methodology in Vitality's impact study [Revisión actuarial de Arbital Health].
   Vodanovic, L. (2026). Nace TAPP para modernizar los pagos digitales en el Perú. Gestión.
@@ -141,9 +139,6 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - Gestión (2026b, 2026c, 2026d) → Gestión (2026a, 2026b, 2026c).
   - El Peruano (2026b) → El Peruano (2026a); El Peruano (2026), sobre AFOCAT → El Peruano (2026b).
   - Perú Retail (2026a) → Perú Retail (2026).
-  - INEI (2025), ENAHO y empleo informal → INEI (2025a, 2025b).
-  - CAF y SBS (2022) → CAF y SBS (2023).
-  - «BCRP, Moneda 197 y Moneda 170» → «Tambini et al. (2024) · Vega y Aurazo (2017) · BCRP (2022)». El 91,1% «falta de ingresos» viene de BCRP (2022), Reporte de Estabilidad Financiera, Recuadro 9; no de Moneda.
   - KPMG y ZhongAn → Fintech News Hong Kong (s. f.).
   - KFF y Bloomberg Law → AAPC (2025).
   - «Medical Mutual: case study de su proveedor» → «Conduit Health Partners (s. f.), case study del proveedor, sin auditoría».
@@ -155,7 +150,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), APESEG (2023) «Construyamos confianza» (la reemplaza la presentación de Morales y Ortiz), Banco Mundial (2026) WGI, Descubre.vc (2025), El Peruano «¿Choque o robo?», Gan@Más (2026), Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gan@Más (2026), Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)
@@ -216,11 +211,7 @@ b. En «Cada momento, una táctica» predominan casos de India (IRCTC, UPI AutoP
 11) PUNTOS ESQUEMÁTICOS EN EL GRÁFICO (lámina «¿Por qué comparar a Perú con Colombia, Ecuador y México?»)
 Argentina, Bolivia y Paraguay están ubicados «sin valor en la fuente». Quítalos del gráfico, o reemplázalos con su valor real de penetración (% del PBI, Swiss Re Sigma 2024) e IDH (PNUD). No dejes puntos colocados a ojo.
 
-12) LÁMINA «En Perú, la familia pesa más que el sistema»
-a. El encabezado «LO COMPRA EN PAQUETE: BANCO O TIENDA» no corresponde al dato «67% → 21% cotiza en digital → compra en línea». Cámbialo a «COTIZA EN DIGITAL, PERO NO COMPRA EN LÍNEA».
-b. Corrige el texto inferior: «La salud tambien termina con prestamos traducidos luego en deuda pero más flexibilidad que la que ofrece el banco» → «La salud también termina en préstamos: deuda, pero más flexible que la del banco.»
-c. El 67%/21% tiene que salir de una sola fuente en todo el deck (esta lámina y el subtítulo de Conclusiones). Otra fuente del equipo reporta 76% cotiza online y ~20% cierra digitalmente. Confirma cuál es la fuente del 67%/21%, cítala con (autor, año) y deja un comentario si hay discrepancia.
-d. «7 de cada 10 peruanos que necesitaron atención de salud no la obtuvieron» se cita como «Banco Mundial, citado en RIMAC (2026a)». Si es posible, cita la fuente original del Banco Mundial.
+12) (La lámina «En Perú, la familia pesa más que el sistema» se rehízo aparte. No hacer nada.)
 
 13) NOTAS DE TRABAJO Y ERRATAS VISIBLES
 a. En «Recortar tiempos y costos operativos con IA», el bloque «VERIFICACIÓN · La aseguradora mexicana que trabaja con Palantir es GNP…» es una nota de trabajo: muévela a las notas del presentador y quítala de la lámina.
@@ -236,7 +227,7 @@ Los insights 01 y 03 de «Conclusiones» usan la radiografía interna del client
 
 16) TÍTULOS GENÉRICOS → TÍTULOS QUE DICEN EL HALLAZGO
 Como en el resto del deck:
-- «Conclusiones» → «El problema no es llegar, es cerrar: 67% cotiza en digital y 21% compra en línea» (y el subtítulo pasa a «Ocho lecturas con su nivel de evidencia»). Usa la cifra que quede confirmada en el punto 12c.
+- «Conclusiones» → «El problema no es llegar, es cerrar: 67% cotiza en digital y 21% de las pólizas se compra en línea» (y el subtítulo pasa a «Ocho lecturas con su nivel de evidencia»). Fuente: APESEG (2023), con datos de BCG; el 21% es de pólizas, no de personas.
 - «Seis clústeres de solución» → «En mercados como Perú, el valor se captura donde ya ocurre el pago y en grupo».
 - «Cinco clústeres en el horizonte» → «Donde la infraestructura está lista, el valor viene del siniestro digital y la IA del back».
 - «Lo que no funcionó» → «Lo que falló forzó el canal en vez de seguir al cliente» (es su subtítulo actual; súbelo a título).
