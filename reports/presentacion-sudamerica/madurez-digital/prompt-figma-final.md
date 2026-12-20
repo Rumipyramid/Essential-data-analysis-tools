@@ -73,6 +73,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Gestión. (2026a, 22 de abril). Lanzan seguros desde S/ 3 para protección en viajes.
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
+  Gestión. (2026d, 1 de julio). La IA le quita espacio a Google: el 82% de peruanos ya la usa para decidir qué comprar [Estudio de Aurum Consultoría y Mercado a compradores en línea frecuentes].
   Grand View Research. (2026). Insurance brokerage market report.
   Impacto TIC. (2026, 28 de mayo). Transformación de Seguros Bolívar mediante la arquitectura de datos e IA.
   INDECOPI. (2025). Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento [Nota de prensa].

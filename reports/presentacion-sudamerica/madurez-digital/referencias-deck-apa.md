@@ -98,6 +98,8 @@ Gestión. (2026b, 31 de julio). *Personas podrán protegerse de terremotos y llu
 
 Gestión. (2026c). *SBS alista plan para seguros baratos y ágiles*. https://gestion.pe/tu-dinero/sbs-alista-plan-para-seguros-baratos-y-agiles-que-peligros-acechan-a-peruanos-noticia/
 
+Gestión. (2026d, 1 de julio). *La IA le quita espacio a Google: el 82% de peruanos ya la usa para decidir qué comprar* [Estudio de Aurum Consultoría y Mercado a compradores en línea frecuentes]. https://gestion.pe/economia/empresas/chatgpt-8-de-cada-10-peruanos-ya-usan-herramientas-de-ia-en-sus-decisiones-de-compra-noticia/ **[NUEVA: conclusión 06. Muestra de compradores en línea, no representativa]**
+
 Grand View Research. (2026). *Insurance brokerage market report*. https://www.grandviewresearch.com/industry-analysis/insurance-brokerage-market-report
 
 Impacto TIC. (2026, 28 de mayo). *Transformación de Seguros Bolívar mediante la arquitectura de datos e IA*. https://impactotic.co/micrositios-tic/inteligencia-artificial/transformacion-de-seguros-bolivar-mediante-la-arquitectura-de-datos-e-ia/

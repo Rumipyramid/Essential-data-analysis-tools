@@ -86,13 +86,13 @@
 <!-- ============ LÁMINA 5 ============ -->
 <section class="slide" id="s5">
   <div class="tagprop">PROPUESTA · REEMPLAZA LÁMINA 5</div>
-  <h1>La familia es el seguro del peruano</h1>
+  <h1>Ante un imprevisto, el peruano recurre a sus vínculos</h1>
   <div class="lab" style="left:128px;top:240px">Ante una emergencia, ¿de dónde sacaría el dinero en 30 días? · Principal fuente, adultos peruanos</div>
 
   <div id="stk5"></div>
-  <div class="note" style="left:128px;top:364px">Igual en Colombia 45,1 · México 43,7 · Ecuador 43,0. En Chile*, el ahorro propio (28,4) casi empata con la familia (33,4); en Perú es 17,8.</div>
+  <div class="note" style="left:128px;top:364px">Igual en Colombia 45,1 · México 43,7 · Ecuador 43,0. En Chile*, el ahorro propio (28,4) casi empata con familia o amigos (33,4); en Perú es 17,8.</div>
 
-  <div class="lab" style="left:498px;top:406px;font-size:16px">Acude a la familia</div>
+  <div class="lab" style="left:498px;top:406px;font-size:16px">Familia o amigos</div>
   <div class="lab" style="left:778px;top:406px;font-size:16px">Paga un seguro</div>
   <div id="tbl5"></div>
   <div class="note" style="left:128px;top:736px">Misma escala en ambas columnas (0-50%).</div>
@@ -110,7 +110,7 @@
   <div class="eb" style="left:1092px;top:732px;color:var(--gray)">Hasta la salud se paga con deuda</div>
   <div class="stat" style="left:1092px;top:762px;width:700px"><div class="n" style="font-size:40px">16,3%</div><div class="d">pidió prestado para gastos médicos en el último año.</div></div>
 
-  <div class="call" style="top:850px;padding:18px 36px"><span style="font-size:15px;font-weight:700;letter-spacing:2px;color:var(--gray)">LECTURA NUESTRA</span>&nbsp; Los grupos que más acuden a la familia son los que menos se aseguran. <b>El seguro tiene que venderse a la familia: quien paga puede no ser el asegurado</b>, como en Salud Senior de BBVA México, para adultos mayores (+151% en 2025).</div>
+  <div class="call" style="top:850px;padding:18px 36px"><span style="font-size:15px;font-weight:700;letter-spacing:2px;color:var(--gray)">LECTURA NUESTRA</span>&nbsp; Los grupos que más acuden a familia o amigos son los que menos se aseguran. <b>El seguro tiene que venderse a la familia: quien paga puede no ser el asegurado</b>, como en Salud Senior de BBVA México, para adultos mayores (+151% en 2025).</div>
 
   <div class="src" style="top:964px">Banco Mundial (2025), Global Findex, datos de 2024, 15+ · SBS y CAF (2026), Encuesta de Capacidades Financieras, 18+; capacidades: índice OCDE · BBVA (2026) · *Chile, 2021</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
@@ -244,7 +244,7 @@
 // Lámina 5: barra apilada y tabla familia / paga seguro
 (function(){
   const fmt=v=>v.toFixed(1).replace('.',',');
-  const segs=[['Familia',39.4,'var(--red)'],['Ahorros',17.8,'var(--ink)'],['Trabajar más',15.5,'#4B5563'],
+  const segs=[['Familia o amigos',39.4,'var(--red)'],['Ahorros',17.8,'var(--ink)'],['Trabajar más',15.5,'#4B5563'],
               ['Préstamo',9.8,'#9CA3AF'],['Vender algo',5.7,'#C7CBD1'],['No podría',9.8,'#E5E7EB']];
   const W=1664; let x=128, h='';
   segs.forEach(([l,v,c])=>{const w=W*v/100; h+=`<div class="abs" style="left:${x}px;top:272px;width:${w-3}px;height:30px;background:${c}"></div>`; x+=w;});
