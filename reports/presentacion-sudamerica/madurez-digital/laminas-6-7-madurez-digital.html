@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madurez digital Perú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1620; --red:#F7052D; --gray:#6B7280; --gray2:#9CA3AF; --track:#ECEEFC;
+    --line:#E5E7EB; --soft:#ECEEF8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#fff;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:#fff;overflow:hidden;border-bottom:2px dashed #ddd}
+  .abs{position:absolute}
+  h1{position:absolute;left:128px;top:146px;font:500 64px/1.05 Lexend,sans-serif;letter-spacing:-.6px;color:var(--ink)}
+  .sub{position:absolute;left:128px;top:228px;font-size:26px;line-height:1.3}
+  .sub b{font-weight:700}
+  .lab{position:absolute;font-size:17px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gray)}
+  .legend{position:absolute;display:flex;gap:34px;font-size:18px;color:var(--gray);align-items:center}
+  .legend span{display:inline-flex;align-items:center;gap:10px}
+  .sw{display:inline-block;width:20px;height:12px}
+  .sw.n{background:var(--ink)} .sw.r{background:var(--red)}
+  .sw.h{background:repeating-linear-gradient(135deg,var(--red) 0 3px,#fff 3px 6px);outline:1px solid var(--red)}
+  .rg{display:inline-block;width:34px;height:0;border-top:3px solid var(--ink)}
+  .rg.v{border-top:3px dashed var(--gray2)}
+  /* filas de barra */
+  .row{position:absolute;left:128px;width:1000px;height:56px}
+  .row .l{position:absolute;left:0;top:-2px;width:290px;font-size:21px;line-height:1.15}
+  .row .t{position:absolute;left:302px;top:0;width:360px;height:22px;background:var(--track)}
+  .row .b{position:absolute;left:0;top:0;height:22px}
+  .row .v{position:absolute;left:676px;top:-3px;font-size:21px;font-weight:700}
+  .row .a{position:absolute;left:760px;top:-3px;width:250px;font-size:16px;line-height:1.25;color:var(--gray)}
+  .row .a b{color:var(--ink);font-weight:600}
+  .rng{position:absolute;height:10px;top:30px}
+  .rng.rh{border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
+  .rng.rh::after{content:"";position:absolute;left:0;right:0;top:4px;border-top:2px solid var(--ink)}
+  .rng.rv{border-left:2px solid var(--gray2);border-right:2px solid var(--gray2)}
+  .rng.rv::after{content:"";position:absolute;left:0;right:0;top:4px;border-top:2px dashed var(--gray2)}
+  .rl{position:absolute;top:27px;font-size:14px;color:var(--gray);white-space:nowrap}
+  /* columna derecha: barras por grupo */
+  .g{position:absolute;left:1152px;width:640px;height:30px}
+  .g .l{position:absolute;left:0;top:0;font-size:20px}
+  .g .t{position:absolute;left:262px;top:5px;width:180px;height:19px;background:var(--track)}
+  .g .b{position:absolute;left:0;top:0;height:19px}
+  .g .v{position:absolute;left:458px;top:0;font-size:20px;font-weight:700}
+  .sep{position:absolute;left:1152px;width:640px;border-top:1px solid var(--line)}
+  .note{position:absolute;font-size:17px;color:var(--gray)}
+  .txt{position:absolute;font-size:19px;line-height:1.38}
+  .txt b{font-weight:700}
+  .call{position:absolute;left:128px;width:1664px;background:var(--soft);padding:18px 36px;font-size:23px;line-height:1.35}
+  .call b{font-weight:700}
+  .stat{position:absolute}
+  .stat .n{font:800 50px/1 Figtree;letter-spacing:-1px}
+  .stat .n.red{color:var(--red);font-size:62px}
+  .stat .d{font-size:18px;line-height:1.3;color:var(--gray);margin-top:8px}
+  .stat .d b{color:var(--ink);font-weight:700}
+  .vr{position:absolute;border-left:1px solid var(--line)}
+  .src{position:absolute;left:128px;width:1664px;font-size:17px;line-height:1.5;color:var(--gray)}
+  .foot{position:absolute;left:128px;top:1004px;display:flex;align-items:center;gap:20px;font-size:17px;color:var(--gray)}
+  .foot img{width:132px;height:auto}
+  .foot .s{width:1px;height:26px;background:var(--line)}
+  .pg{position:absolute;right:128px;top:1006px;font-size:16px;color:var(--gray);font-weight:500}
+  .tagprop{position:absolute;right:128px;top:96px;font-size:14px;letter-spacing:2px;font-weight:700;color:var(--red)}
+</style>
+</head>
+<body>
+
+<!-- ============ LÁMINA 6 ============ -->
+<section class="slide" id="s6">
+  <div class="tagprop">PROPUESTA · REEMPLAZA LÁMINA 6</div>
+  <h1>En Perú, el celular ya es la puerta digital</h1>
+  <div class="sub"><b>96% de hogares tiene celular y 84% de peruanos usa internet;</b> solo 36% de hogares tiene computadora.</div>
+
+  <div class="lab" style="left:128px;top:300px">Acceso en el hogar · % de hogares, II trim. 2026</div>
+  <div class="legend" style="left:128px;top:336px">
+    <span><i class="sw n"></i>Nacional</span>
+    <span><i class="rg"></i>Rango por área: rural → Lima Metropolitana</span>
+  </div>
+
+  <!-- track: left 430px, 3,6 px por punto -->
+  <div class="row" style="top:392px;height:90px">
+    <div class="l">Teléfono celular</div>
+    <div class="t"><div class="b" style="width:345.2px;background:var(--ink)"></div></div>
+    <div class="rng rh" style="left:623px;width:32px"></div>
+    <div class="rl" style="left:540px">Rural 89,2</div>
+    <div class="rl" style="left:668px">Lima 98,1</div>
+    <div class="v">95,9%</div>
+    <div class="a"><b>90,3%</b> de hogares solo tiene celular; 5,9% conserva un teléfono fijo.</div>
+  </div>
+  <div class="row" style="top:484px;height:90px">
+    <div class="l">Internet</div>
+    <div class="t"><div class="b" style="width:232.2px;background:var(--ink)"></div></div>
+    <div class="rng rh" style="left:400px;width:208px"></div>
+    <div class="rl" style="left:318px">Rural 27,1</div>
+    <div class="rl" style="left:620px">Lima 84,7</div>
+    <div class="v">64,5%</div>
+    <div class="a"><b>+3,8 puntos</b> en un año: es el acceso que más crece.</div>
+  </div>
+  <div class="row" style="top:576px;height:90px">
+    <div class="l">Computadora</div>
+    <div class="t"><div class="b" style="width:131px;background:var(--ink)"></div></div>
+    <div class="rng rh" style="left:334px;width:160px"></div>
+    <div class="rl" style="left:252px">Rural 8,9</div>
+    <div class="rl" style="left:506px">Lima 53,3</div>
+    <div class="v">36,4%</div>
+    <div class="a"><b>87,4%</b> la usa solo para estudio o fines personales; 1,3%, solo para trabajar.</div>
+  </div>
+
+  <div class="lab" style="left:1152px;top:300px">Quién se queda fuera · usa internet, %</div>
+  <!-- barras 180px = 100% -->
+  <div class="g" style="top:342px"><div class="l">19 a 24 años</div><div class="t"><div class="b" style="width:175px;background:var(--ink)"></div></div><div class="v">97,3%</div></div>
+  <div class="g" style="top:374px"><div class="l">60 años o más</div><div class="t"><div class="b" style="width:102px;background:var(--gray2)"></div></div><div class="v">56,7%</div></div>
+  <div class="sep" style="top:414px"></div>
+  <div class="g" style="top:426px"><div class="l">Superior universitaria</div><div class="t"><div class="b" style="width:176.4px;background:var(--ink)"></div></div><div class="v">98,0%</div></div>
+  <div class="g" style="top:458px"><div class="l">Primaria o menos</div><div class="t"><div class="b" style="width:91.6px;background:var(--gray2)"></div></div><div class="v">50,9%</div></div>
+  <div class="sep" style="top:498px"></div>
+  <div class="g" style="top:510px"><div class="l">Lima Metropolitana</div><div class="t"><div class="b" style="width:166.3px;background:var(--ink)"></div></div><div class="v">92,4%</div></div>
+  <div class="g" style="top:542px"><div class="l">Área rural</div><div class="t"><div class="b" style="width:114.7px;background:var(--gray2)"></div></div><div class="v">63,7%</div></div>
+  <div class="sep" style="top:582px"></div>
+  <div class="g" style="top:594px"><div class="l">Castellano</div><div class="t"><div class="b" style="width:157.7px;background:var(--ink)"></div></div><div class="v">87,6%</div></div>
+  <div class="g" style="top:626px"><div class="l">Lengua nativa</div><div class="t"><div class="b" style="width:121px;background:var(--gray2)"></div></div><div class="v">67,2%</div></div>
+  <div class="sep" style="top:666px"></div>
+  <div class="g" style="top:678px"><div class="l">Hombres</div><div class="t"><div class="b" style="width:153.7px;background:var(--ink)"></div></div><div class="v">85,4%</div></div>
+  <div class="g" style="top:710px"><div class="l">Mujeres</div><div class="t"><div class="b" style="width:149.2px;background:var(--gray2)"></div></div><div class="v">82,9%</div></div>
+  <div class="note" style="left:1152px;top:752px">6 años o más; educación, 15 años o más. Lengua: la aprendida en la niñez.</div>
+
+  <!-- fila de cifras -->
+  <div class="abs" style="left:128px;top:706px;width:6px;height:96px;background:var(--red)"></div>
+  <div class="stat" style="left:158px;top:700px;width:330px">
+    <div class="n red">84,2%</div>
+    <div class="d">de peruanos de 6 años o más <b>usa internet</b>; eran 59,2% en 2019.</div>
+  </div>
+  <div class="vr" style="left:512px;top:710px;height:92px"></div>
+  <div class="stat" style="left:540px;top:710px;width:300px">
+    <div class="n">90,2%</div>
+    <div class="d">de usuarios <b>se conecta por celular</b>; laptop 18,9% y computadora 14,0%.</div>
+  </div>
+  <div class="vr" style="left:864px;top:710px;height:92px"></div>
+  <div class="stat" style="left:892px;top:710px;width:240px">
+    <div class="n">94,1%</div>
+    <div class="d">de usuarios <b>se conecta todos los días.</b></div>
+  </div>
+
+  <div class="call" style="top:840px;border-left:6px solid var(--red)">El acceso ya no es la barrera: <b>todo lo que diseñemos debe funcionar completo en el celular</b>, con una vía asistida para quien queda fuera: el mayor de 60, el rural, el de primaria o lengua nativa.</div>
+
+  <div class="src" style="top:944px">INEI (2026), Estadísticas de las TIC en los hogares, abril-junio 2026 (ENAHO, cifras preliminares) · INEI (2026), nota de prensa: 59,2% en 2019 = 84,2% − 25,0 puntos · Lectura: elaboración propia</div>
+  <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">06 / 36</div>
+</section>
+
+<!-- ============ LÁMINA 7 ============ -->
+<section class="slide" id="s7">
+  <div class="tagprop">PROPUESTA · REEMPLAZA LÁMINA 7</div>
+  <h1>Conectado no es bancarizado</h1>
+  <div class="sub"><b>84% usa internet, pero 52% paga en digital y 59% tiene cuenta.</b> Con 70,9% del empleo informal, el pago se digitalizó y la economía no.</div>
+
+  <div class="lab" style="left:128px;top:300px">De la conexión a la transacción · Perú, %</div>
+  <div class="legend" style="left:128px;top:332px;gap:30px">
+    <span><i class="sw n"></i>Acceso y tenencia</span>
+    <span><i class="sw r"></i>Uso para pagar</span>
+    <span><i class="sw h"></i>INEI, ≈ % de población</span>
+  </div>
+  <div class="legend" style="left:128px;top:362px;gap:30px">
+    <span><i class="rg v"></i>Vecinos: Colombia, Ecuador</span>
+    <span><i class="rg"></i>Horizonte: Chile, Brasil, Argentina, Uruguay</span>
+  </div>
+
+  <!-- track: x=430 (row left 128 + 302), 3,6 px por punto -->
+  <div class="row" style="top:408px">
+    <div class="l">Usa internet</div>
+    <div class="t"><div class="b" style="width:303.1px;background:var(--ink)"></div></div>
+    <div class="v">84,2%</div>
+    <div class="a">INEI 2026, 6+ años. <b>59,2% en 2019.</b></div>
+  </div>
+  <div class="row" style="top:464px">
+    <div class="l">Tiene alguna cuenta</div>
+    <div class="t"><div class="b" style="width:213.5px;background:var(--ink)"></div></div>
+    <div class="rng rv" style="left:507.6px;width:26.6px"></div>
+    <div class="rng rh" style="left:567.3px;width:45.7px"></div>
+    <div class="v">59,3%</div>
+    <div class="a"><b>4 de cada 10</b> no tiene cuenta de ningún tipo, ni banco ni billetera.</div>
+  </div>
+  <div class="row" style="top:520px">
+    <div class="l">Paga servicios en digital</div>
+    <div class="t"><div class="b" style="width:186.1px;background:var(--red)"></div></div>
+    <div class="rng rv" style="left:458px;width:21.2px"></div>
+    <div class="rng rh" style="left:546.5px;width:57.2px"></div>
+    <div class="v">51,7%</div>
+    <div class="a">El horizonte paga en digital <b>68% o más</b>: dos velocidades.</div>
+  </div>
+  <div class="row" style="top:576px">
+    <div class="l">Tiene billetera digital</div>
+    <div class="t"><div class="b" style="width:153px;background:var(--red)"></div></div>
+    <div class="rng rv" style="left:338.7px;width:104.8px"></div>
+    <div class="rng rh" style="left:506px;width:6px"></div>
+    <div class="v">42,5%</div>
+    <div class="a"><b>3.º en Sudamérica</b>, tras Brasil (58,2) y Argentina (56,7).</div>
+  </div>
+  <div class="row" style="top:632px">
+    <div class="l">Usa banca electrónica</div>
+    <div class="t"><div class="b" style="width:143.6px;background:repeating-linear-gradient(135deg,var(--red) 0 4px,#fff 4px 8px);outline:1px solid var(--red)"></div></div>
+    <div class="v">≈40%</div>
+    <div class="a"><b>47,4% de los usuarios</b> de internet; era 14,3% en 2019.</div>
+  </div>
+  <div class="row" style="top:688px">
+    <div class="l">Paga servicios en línea</div>
+    <div class="t"><div class="b" style="width:100.4px;background:var(--red)"></div></div>
+    <div class="rng rv" style="left:370px;width:3.2px"></div>
+    <div class="rng rh" style="left:418px;width:82px"></div>
+    <div class="v">27,9%</div>
+    <div class="a">Suscripciones como Netflix o aplicaciones.</div>
+  </div>
+  <div class="row" style="top:744px">
+    <div class="l">Compra en línea</div>
+    <div class="t"><div class="b" style="width:67.6px;background:repeating-linear-gradient(135deg,var(--red) 0 4px,#fff 4px 8px);outline:1px solid var(--red)"></div></div>
+    <div class="v">≈19%</div>
+    <div class="a"><b>22,3% de los usuarios</b>; era 12,8% en 2019.</div>
+  </div>
+
+  <div class="lab" style="left:1152px;top:300px">Tiene cuenta, según grupo</div>
+  <div class="g" style="top:342px"><div class="l">Hasta primaria</div><div class="t"><div class="b" style="width:64.6px;background:var(--gray2)"></div></div><div class="v">35,9%</div></div>
+  <div class="g" style="top:372px"><div class="l">Secundaria</div><div class="t"><div class="b" style="width:93.2px;background:var(--gray2)"></div></div><div class="v">51,8%</div></div>
+  <div class="g" style="top:402px"><div class="l">Superior técnica</div><div class="t"><div class="b" style="width:135.2px;background:var(--ink)"></div></div><div class="v">75,1%</div></div>
+  <div class="g" style="top:432px"><div class="l">Universitaria</div><div class="t"><div class="b" style="width:152.5px;background:var(--ink)"></div></div><div class="v">84,7%</div></div>
+  <div class="sep" style="top:470px"></div>
+  <div class="g" style="top:482px"><div class="l">Mujeres</div><div class="t"><div class="b" style="width:101.2px;background:var(--gray2)"></div></div><div class="v">56,2%</div></div>
+  <div class="g" style="top:512px"><div class="l">Hombres</div><div class="t"><div class="b" style="width:112.5px;background:var(--ink)"></div></div><div class="v">62,5%</div></div>
+  <div class="sep" style="top:550px"></div>
+  <div class="g" style="top:562px"><div class="l">40% menor ingreso</div><div class="t"><div class="b" style="width:80.3px;background:var(--gray2)"></div></div><div class="v">44,6%</div></div>
+  <div class="g" style="top:592px"><div class="l">60% mayor ingreso</div><div class="t"><div class="b" style="width:124.4px;background:var(--ink)"></div></div><div class="v">69,1%</div></div>
+  <div class="note" style="left:1152px;top:630px">Educación: INEI, 18+. Sexo e ingreso: Findex, 15+.</div>
+
+  <div class="abs" style="left:1152px;top:676px;width:640px;border-top:5px solid var(--ink)"></div>
+  <div class="lab" style="left:1152px;top:696px;color:var(--ink)">Por qué no tienen cuenta</div>
+  <div class="txt" style="left:1152px;top:728px;width:640px;font-size:18px">
+    <b>91,1%</b>, por falta de ingresos. La desconfianza es la razón principal para 4,3%, sube a 14,8% entre los no bancarizados del sector formal y <b>17,5% la menciona</b> (Brasil: 5,7%). Y 41% carece de capacidades financieras.
+  </div>
+
+  <div class="call" style="top:812px;border-left:6px solid var(--red)">Quien paga con billetera pero no tiene banco <b>no aparece en ningún canal bancario</b>: se le llega por la billetera o por el grupo al que ya pertenece. El hábito que más creció es la banca en el celular: <b>ahí puede apoyarse el cobro.</b></div>
+
+  <div class="src" style="top:920px">INEI (2026), TIC en los hogares, abril-junio 2026 (ENAHO, preliminar), 6+ años · Banco Mundial (2025), Global Findex, datos de 2024 (Chile y Uruguay, 2021), 15+ · INEI (2025), ENAHO oct.-dic. 2024 y empleo informal 2024 · BCRP, Moneda 197 y 170 · Credicorp (2024) · CAF y SBS (2022) · ≈: cálculo propio, % de usuarios × 84,2% · Bases distintas: no leer como embudo exacto</div>
+  <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">07 / 36</div>
+</section>
+
+</body>
+</html>
