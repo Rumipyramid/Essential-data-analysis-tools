@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lámina 14 · Recurrencia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --soft:#F6F7FD; --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280;
+    --line:#DCDFEA; --body:#3F4753;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;margin-bottom:24px}
+
+  /* cabecera del clúster */
+  .eyebrow{position:absolute;left:128px;top:124px;font-size:17px;font-weight:700;letter-spacing:2.6px;color:var(--gray)}
+  .eyebrow::after{content:"";position:absolute;left:0;top:36px;width:120px;height:9px;background:var(--red)}
+  h1{position:absolute;left:128px;top:178px;width:1010px;font:700 66px/1.07 Poppins,sans-serif;letter-spacing:-1.5px}
+  .lbl{font-size:14px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gray)}
+  .sint{position:absolute;left:128px;top:356px;width:960px}
+  .sint p{margin-top:10px;font-size:19.5px;line-height:1.55;color:var(--ink)}
+
+  /* recuadro de evidencia (en lugar de la imagen) */
+  .ev{position:absolute;left:1168px;top:96px;width:624px;height:418px;background:var(--soft);padding:24px 32px}
+  .ev .lbl{color:var(--ink)}
+  .ev .it{margin-top:12px;padding-top:11px;border-top:1px solid var(--line)}
+  .ev .lbl+.it{border-top:0;padding-top:0}
+  .ev.two .it{margin-top:24px;padding-top:24px}
+  .ev.two .lbl+.it{padding-top:0;margin-top:22px}
+  .ev.two h3{font-size:22px;margin-top:6px}
+  .ev.two p{font-size:17.5px;line-height:1.42;margin-top:6px}
+  .ev.two .ref{font-size:14px;margin-top:6px}
+  .tag{font-size:12.5px;font-weight:800;letter-spacing:1.8px}
+  .tag.up{color:var(--navy)} .tag.dn{color:var(--red)}
+  .ev h3{margin-top:3px;font:600 17.5px/1.26 Poppins,sans-serif;letter-spacing:-.1px}
+  .ev p{margin-top:2px;font-size:15px;line-height:1.36;color:var(--body)}
+  .ev p b{color:var(--ink)}
+  .ev .ref{display:block;margin-top:2px;font-size:13px;color:var(--gray)}
+
+  /* casos */
+  .rule{position:absolute;left:128px;top:530px;width:1664px;height:2px;background:var(--ink)}
+  .clbl{position:absolute;left:128px;top:548px}
+  .cases{position:absolute;left:128px;top:580px;width:1664px;display:flex;flex-direction:column;gap:8px}
+  .case{display:grid;grid-template-columns:290px 500px 200px 1fr;column-gap:32px;align-items:center;
+        background:var(--soft);border-left:5px solid var(--red);padding:8px 32px;height:68px}
+  .kpi .k{font-size:11.5px;font-weight:800;letter-spacing:1.6px;color:var(--navy);margin-bottom:4px}
+  .who .n{font:700 13px/1 Poppins,sans-serif;color:var(--red)}
+  .who .nm{margin-top:3px;font-size:21px;font-weight:800;letter-spacing:-.3px;line-height:1.1}
+  .who .ct{margin-top:3px;font-size:11.5px;font-weight:700;letter-spacing:1.6px;color:var(--gray)}
+  .desc{font-size:15.5px;line-height:1.36;color:var(--body)}
+  .big{font:700 30px/1 Poppins,sans-serif;letter-spacing:-1px;white-space:nowrap}
+  .res{font-size:14.5px;line-height:1.34;color:var(--ink)}
+  .res i{font-style:normal;color:var(--gray)}
+
+  .note{position:absolute;left:128px;top:894px;width:1664px;font-size:16.5px;line-height:1.45;color:var(--ink)}
+  .note b{color:var(--red);letter-spacing:1.4px;font-size:14px}
+  .note i{font-style:normal;font-weight:700}
+  .src{position:absolute;left:128px;top:952px;width:1664px;font-size:14.5px;line-height:1.45;color:var(--gray)}
+  .foot{position:absolute;left:128px;top:1004px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
+  .foot img{width:120px;height:auto}
+  .foot .s{width:1px;height:24px;background:var(--line)}
+  .pg{position:absolute;right:128px;top:1008px;font-size:15px;color:var(--gray);font-weight:500}
+</style>
+</head>
+<body>
+
+<section class="slide" id="l14">
+  <div class="eyebrow">CLÚSTER DE SOLUCIÓN · PRODUCTO</div>
+  <h1>Crear recurrencia que mueva otros KPIs</h1>
+  <div class="sint">
+    <div class="lbl">Síntesis</div>
+    <p>Que el cliente vuelva no basta: la funcionalidad vale si además mueve otro KPI. Lo útil sube el uso; devolverle información sobre su conducta baja el riesgo; premiar la constancia se asocia a más renovación, y montarse en una app que ya usa suma clientes nuevos. Los premios solos se apagan.</p>
+  </div>
+
+  <div class="ev">
+    <div class="lbl">Lo que dice la evidencia</div>
+    <div class="it">
+      <div class="tag up">▲ A FAVOR</div>
+      <h3>Devolver información baja el riesgo</h3>
+      <p>Con un seguro de auto que mide cómo se maneja, hubo <b>21% menos frenadas bruscas</b> en seis meses, sin manejar menos.</p>
+      <span class="ref">Soleymanian, Weinberg y Zhu (2019) · EE. UU. · revisado por pares</span>
+    </div>
+    <div class="it">
+      <div class="tag up">▲ A FAVOR</div>
+      <h3>El adulto mayor entra a través de un familiar</h3>
+      <p><b>14%</b> usa su portal de salud solo a través de un cuidador; <b>10%</b>, por su cuenta.</p>
+      <span class="ref">Burgdorf et al. (2023) · muestra nacional de EE. UU.</span>
+    </div>
+    <div class="it">
+      <div class="tag dn">▼ EN CONTRA</div>
+      <h3>El premio solo se apaga</h3>
+      <p>El primer smartwatch de Vitality subió los días activos <b>40%</b>; el segundo, <b>13%</b>; el tercero, <b>11%</b>.</p>
+      <span class="ref">Romanelli et al. (2023) · RAND Europe · observacional</span>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="clbl lbl">4 casos con cifra · 3 en la región · todas declaradas por la empresa o su proveedor</div>
+  <div class="cases">
+    <div class="case">
+      <div class="who"><div class="n">01</div><div class="nm">Sofía</div><div class="ct">MÉXICO</div></div>
+      <div class="desc">Citas, reembolsos y trámites resueltos 100% en la app, en un seguro médico para pymes sin deducible.</div>
+      <div class="kpi"><div class="k">USO</div><div class="big">45%–50%</div></div>
+      <div class="res">de los asegurados usa su seguro, frente a 3%–5% en uno tradicional.</div>
+    </div>
+    <div class="case">
+      <div class="who"><div class="n">02</div><div class="nm">Aditya Birla Health</div><div class="ct">INDIA</div></div>
+      <div class="desc">Devuelve hasta 100% de la prima a quien se mantiene activo físicamente.</div>
+      <div class="kpi"><div class="k">PERSISTENCIA</div><div class="big">+12%</div></div>
+      <div class="res">y más de 6% menos siniestralidad en quienes ganan el premio, pero solo lo gana 12,7%.</div>
+    </div>
+    <div class="case">
+      <div class="who"><div class="n">03</div><div class="nm">SURA con Jooycar</div><div class="ct">CHILE</div></div>
+      <div class="desc">App que da puntos por manejar bien, sin tocar la prima, y avisa sola a la asistencia ante un choque fuerte.</div>
+      <div class="kpi"><div class="k">RIESGO</div><div class="big">9 veces</div></div>
+      <div class="res">mejor predice los siniestros su puntaje; 72% de los usuarios mejora tras 50 viajes.</div>
+    </div>
+    <div class="case">
+      <div class="who"><div class="n">04</div><div class="nm">BBVA Seguros con Koltin</div><div class="ct">MÉXICO</div></div>
+      <div class="desc">Seguro de salud para adultos mayores, co-creado con una healthtech y gestionado en la app del banco.</div>
+      <div class="kpi"><div class="k">ADQUISICIÓN</div><div class="big">+151%</div></div>
+      <div class="res">creció Salud Senior en 2025, hasta 8.280 asegurados.</div>
+    </div>
+  </div>
+
+  <div class="note"><b>EN RIMAC ·</b> 79,4% de los registrados no entró a la app en julio y 70,7% de los clientes digitales con siniestro se registró después de él. El buscador de clínicas ya trae de vuelta («Buscas una clínica y te dice cuánto te cubre», Mujer, 45). <i>Lectura nuestra:</i> medirlo también por registros y por la experiencia del siniestro, no solo por MAU.</div>
+  <div class="src">IT Sitio (2026) · Multibagg (2026) · OCTO Telematics (s. f.) · BBVA (2026b) · Soleymanian, Weinberg y Zhu (2019) · Burgdorf et al. (2023) · Romanelli et al. (2023) · RIMAC (2026b, 2026c)</div>
+  <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">14 / 36</div>
+</section>
+
+</body>
+</html>

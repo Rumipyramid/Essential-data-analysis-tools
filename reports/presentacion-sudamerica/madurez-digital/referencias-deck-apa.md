@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y las láminas 14 y 15 rehechas (frecuencia y poblaciones específicas).
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs».
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -15,8 +15,6 @@ Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie 
 AAPC. (2025). *Taking a stand against AI denials*. https://www.aapc.com/blog/93960-taking-a-stand-against-ai-denials/
 
 ABC Economía. (2026). *Aseguradora Solidaria y sus más de 300 APIs*. https://abceconomia.co/?p=52699
-
-Agraria.pe. (2025, 10 de diciembre). *Lanzan proyecto Café Seguro Perú*. https://agraria.pe/noticias/lanzan-proyecto-cafe-seguro-peru-41290 **[REPUESTA: lámina 15, nota «En el Perú»]**
 
 Allianz Türkiye. (2026, 14 de agosto). *Allianz Türkiye yapay zekâyı iş modelinin merkezine taşıyor* [Comunicado de prensa]. https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/bizden-haberler/allianz-turkiye-yapay-zekayi-is-modelinin-merkezine-tasiyor.html
 
@@ -46,7 +44,7 @@ Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior?
 
 BNP Paribas Cardif Perú. (2026). *Memoria anual 2025*. https://bnpparibascardif.com/peru/wp-content/uploads/sites/20/2026/04/Memoria-Anual-2025.pdf
 
-Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. *Journal of the American Geriatrics Society, 71*(4), 1177–1187. https://pubmed.ncbi.nlm.nih.gov/36573382/ **[NUEVA: láminas 14 y 15] Muestra nacional de EE. UU. (NHATS 2017): 10% usa el portal solo, 3% lo comparte, 14% depende solo del cuidador, 74% no lo usa]**
+Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. *Journal of the American Geriatrics Society, 71*(4), 1177–1187. https://pubmed.ncbi.nlm.nih.gov/36573382/ **[NUEVA: lámina 14] Muestra nacional de EE. UU. (NHATS 2017): 10% usa el portal solo, 3% lo comparte, 14% depende solo del cuidador, 74% no lo usa]**
 
 Capgemini y LIMRA. (2026, 10 de septiembre). *World Life Insurance Report 2027* [Comunicado de prensa]. https://www.capgemini.com/news/press-releases/life-insurers-under-pressure-42-of-consumers-are-confused-and-unconvinced-by-policies/
 
@@ -106,8 +104,6 @@ Gestión. (2026c). *SBS alista plan para seguros baratos y ágiles*. https://ges
 
 Grand View Research. (2026). *Insurance brokerage market report*. https://www.grandviewresearch.com/industry-analysis/insurance-brokerage-market-report
 
-Hafner, M., Pollard, J. y Van Stolk, C. (2018). *Incentives and physical activity: An assessment of the association between Vitality's Active Rewards with Apple Watch benefit and sustained physical activity improvements* (RR-2870). RAND Corporation. https://www.rand.org/pubs/research_reports/RR2870.html **[NUEVA: láminas 14 y 15] Observacional y encargado por Discovery: 422.643 miembros, +34% días activos al mes]**
-
 Impacto TIC. (2026, 28 de mayo). *Transformación de Seguros Bolívar mediante la arquitectura de datos e IA*. https://impactotic.co/micrositios-tic/inteligencia-artificial/transformacion-de-seguros-bolivar-mediante-la-arquitectura-de-datos-e-ia/
 
 INDECOPI. (2025). *Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento* [Nota de prensa]. https://www.gob.pe/institucion/indecopi/noticias/1168482-indecopi-exhorta-a-las-empresas-a-cumplir-con-nueva-ley-que-prohibe-llamadas-spam
@@ -138,8 +134,6 @@ IT Sitio. (2026). *Sofía apuesta por la salud digital como inversión estratég
 
 Justos. (2026, 25 de agosto). *Justos adota Pix Automático no seguro auto para evitar cancelamento por esquecimento* [Comunicado de prensa]. Legismap. https://legismap.com.br/conteudos/artigos-e-noticias/justos-adota-pix-automatico-no-seguro-auto-para-evitar-cancelamento-por-esquecimento-e-ampliar-parcelamento
 
-Karlan, D., Osei, R., Osei-Akoto, I. y Udry, C. (2014). Agricultural decisions after relaxing credit and risk constraints. *The Quarterly Journal of Economics, 129*(2), 597–652. https://doi.org/10.1093/qje/qju002 **[NUEVA: láminas 14 y 15]**
-
 KCH FM. (2026, 25 de febrero). *Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7*. https://kchcomunicacion.com/?p=336186
 
 La República. (2026). *Seguros SURA integra IA para optimizar la atención de 13 millones de clientes*. https://www.larepublica.co/finanzas/seguros-sura-integra-ia-para-optimizar-la-atencion-de-13-millones-de-clientes-4522610 **[VERIFICAR: fecha. Fuente del asistente Otto; el deck no la cita aún]**
@@ -160,8 +154,6 @@ Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) 
 
 Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), *The service encounter* (pp. 113–123). Lexington Books.
 
-Mapfre. (2026, 23 de abril). *Mapfre promotes protection for small entrepreneurs in Peru with new microinsurance products*. https://www.mapfre.com/en/communicate/sustainability-communicate/entrepreneurs-peru-microinsurance/ **[REPUESTA: lámina 15, «A Tu Lado»; meta de 250.000 clientes, no resultado]**
-
 Mapfre Perú. (2026). *App Mapfre Perú* [Aplicación móvil, observada en diciembre de 2026].
 
 Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. *Brazil Journal*. https://braziljournal.com/on-business/no-mercado-de-seguros-o-corretor-escolhe-quem-o-ajuda-a-crescer/
@@ -172,15 +164,15 @@ Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insuranc
 
 Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysman, J., Lefevere, E. y Verhoeven, V. (2021). Triaging and referring in adjacent general and emergency departments (the TRIAGE trial): A cluster randomised controlled trial. *PLoS ONE, 16*(11), e0258561. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8565772/ **[VERIFICAR: lista completa de autores. El ensayo es de Bélgica (Amberes), no de Países Bajos]**
 
-Multibagg. (2026). [Presentación a inversionistas de Aditya Birla Health Insurance]. https://www.multibagg.ai/market-pulse/articles/aditya-birla-health-insurance-outcomes-ppt-cmvuu5klp002u2klze0uqbf7b **[NUEVA: láminas 14 y 15] Cifra de la empresa; quienes ganan el premio probablemente ya eran más constantes]**
+Multibagg. (2026). [Presentación a inversionistas de Aditya Birla Health Insurance]. https://www.multibagg.ai/market-pulse/articles/aditya-birla-health-insurance-outcomes-ppt-cmvuu5klp002u2klze0uqbf7b **[NUEVA: lámina 14] Cifra de la empresa; quienes ganan el premio probablemente ya eran más constantes]**
 
 NPR. (2018, 23 de mayo). *Anthem policy discouraging «avoidable» emergency room visits faces criticism*. https://www.npr.org/2018/05/23/613649094/anthem-policy-discouraging-avoidable-emergency-room-visits-faces-criticism
+
+OCTO Telematics. (s. f.). *Customer story: SURA*. https://www.octotelematics.com/octo-customer-stories/sura/ **[NUEVA: lámina 14. Cifras del proveedor: 72% mejora su puntaje tras 50 viajes; el puntaje predice nueve veces mejor los siniestros]**
 
 Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). *Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025* [Resultados reseñados por Gestión, 20 de mayo de 2026]. https://gestion.pe/economia/empresas/ia-mas-usados-chatgpt-es-la-ia-mas-usada-en-peru-le-sigue-gemini-noticia/ **[NUEVA: conclusión 06. En la lámina se cita «Osiptel (2026)»; falta el informe original de Osiptel]**
 
 Orozco, S. y Morales, N. (2022). *Social finance brief: Segurísimo*. Organización Internacional del Trabajo. https://www.ilo.org/publications/social-finance-brief-segurisimo
-
-Outlook Money. (2026). *PMJJBY enrolments cross 27.8 crore, PMSBY reaches 58.8 crore as insurance coverage expands*. https://www.outlookmoney.com/personal-finance/pmjjby-enrolments-cross-278-crore-pmsby-reaches-588-crore-as-insurance-coverage-expands-finance-ministry **[NUEVA: láminas 14 y 15] 58,78 crore = 587,8 millones de afiliaciones acumuladas, no pólizas vigentes. VERIFICAR: fecha exacta de la nota (julio de 2026)]**
 
 Pacífico Seguros. (2026). *App Pacífico* [Aplicación móvil, observada en diciembre de 2026].
 
@@ -212,7 +204,7 @@ RIMAC. (2026c). *Entrevistas en profundidad a dos usuarias de aplicaciones de as
 
 RIMAC. (2026d). *Back to Basics: fuerza de ventas de Vida Individual* [Documento de proyecto no publicado]. **[Reemplaza «Back to Basics FFVV (fuente interna)»]**
 
-Romanelli, R. J., Parkinson, S., Phillips, W., Stockwell, S. y Van Stolk, C. (2023). *The Vitality Active Rewards with Apple Watch benefit: A follow-up study* (RR-A2623-1). RAND Corporation. https://www.rand.org/pubs/research_reports/RRA2623-1.html **[NUEVA: láminas 14 y 15] +40%, +13% y +11% con el primer, segundo y tercer reloj; el efecto se reduce]**
+Romanelli, R. J., Parkinson, S., Phillips, W., Stockwell, S. y Van Stolk, C. (2023). *The Vitality Active Rewards with Apple Watch benefit: A follow-up study* (RR-A2623-1). RAND Corporation. https://www.rand.org/pubs/research_reports/RRA2623-1.html **[NUEVA: lámina 14] +40%, +13% y +11% con el primer, segundo y tercer reloj; el efecto se reduce]**
 
 S&P Global. (2026). *Insurify CEO flags overreaction to new AI app as brokers take a hit*. https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/insurify-ceo-flags-overreaction-to-new-ai-app-as-brokers-take-a-hit-98554977
 
@@ -222,7 +214,7 @@ Seguros Bolívar. (2025). *Café Seguro* [Presentación]. https://sostenibilidad
 
 Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá*. https://www.semana.com/economia/capsulas/articulo/seguros-mundial-crecio-21-en-seguros-generales-y-abrio-nueva-sede-administrativa-en-bogota/202623/ **[Verificado: «más de 1,8 millones de pólizas mediante aliados tecnológicos»; Nequi, Rappi y Mercado Libre aparecen aparte, como aliados del SOAT]**
 
-Soleymanian, M., Weinberg, C. B. y Zhu, T. (2019). Sensor data and behavioral tracking: Does usage-based auto insurance benefit drivers? *Marketing Science, 38*(1), 21–43. https://doi.org/10.1287/mksc.2018.1126 **[NUEVA: láminas 14 y 15]**
+Soleymanian, M., Weinberg, C. B. y Zhu, T. (2019). Sensor data and behavioral tracking: Does usage-based auto insurance benefit drivers? *Marketing Science, 38*(1), 21–43. https://doi.org/10.1287/mksc.2018.1126 **[NUEVA: lámina 14]**
 
 Startups.com.br. (2023, 12 de enero). *Insurtech Pier demite cerca de 39% da força de trabalho*. https://startups.com.br/negocios/insurtech-pier-demite-cerca-de-39-da-forca-de-trabalho/
 
@@ -235,8 +227,6 @@ Superintendencia de Banca, Seguros y AFP. (2026). *Resolución SBS N.° 02260-20
 Superintendencia de Banca, Seguros y AFP y CAF. (2026). *Encuesta de medición de capacidades financieras: Perú 2026*. https://www.sbs.gob.pe/Portals/0/ENCF-PERU-2026.pdf **[NUEVA: lámina 5. Ipsos, 1.200 adultos de 18+, cara a cara, 9 de junio al 2 de julio de 2026]**
 
 Swiss Re Institute. (2024). *World insurance: Strengthening global resilience with a new lease of life* (sigma 3/2024). https://www.swissre.com/dam/jcr:2d26776f-20e4-4228-8ee0-97cec2ddb3c4/sri-sigma3-2024-worldinsurance.pdf **[VERIFICAR: penetración de Perú 1,9; Chile 4,5; Colombia 3,1]**
-
-TechCabal. (2025, 18 de marzo). *Turaco's bet on M-KOPA's smartphones expands insurance reach to over 1 million customers*. https://techcabal.com/2025/03/18/turaco-m-kopa-insurance-partnersh/ **[NUEVA: láminas 14 y 15] Cifra de la empresa. El seguro es gratis por 12 meses con cada celular financiado]**
 
 Thaler, R. H. (2018). Nudge, not sludge. *Science, 361*(6401), 431. https://doi.org/10.1126/science.aau9241
 
@@ -279,6 +269,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
 
+- Agraria.pe (2025) y Mapfre (2026): las citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Allianz Türkiye (2025)
 - APESEG (2021)
@@ -316,8 +307,9 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 14. **Conclusiones · IA:** Osiptel (2026) no informa el universo del 16,3% en la nota de Gestión. «En el Perú no hay casos públicos de venta por IA» es ausencia de hallazgos en nuestra búsqueda, no una medición.
 15. **Conclusiones · adulto mayor:** INEI (2026) mide la brecha de uso de internet; ninguna fuente mide que el adulto mayor necesite asistencia. Por eso la conclusión es de evidencia media.
 16. **Conclusiones · APESEG (2023):** mide la preferencia por cotizar «en canales digitales», no «en el celular». La conclusión ya no dice «celular».
-17. **Lámina 15 · Koltin:** el pie original citaba «BBVA (2026) · Impacto TIC (2026)». Impacto TIC (2026) es una nota sobre Seguros Bolívar, no sobre Koltin. La lámina rehecha cita solo BBVA (2026b).
-18. **Lámina 15 · Turaco con M-KOPA:** el seguro no se cobra en las cuotas: es gratis por 12 meses con cada celular financiado (TechCabal, 2025). Es un beneficio que paga el socio, no una compra del cliente.
-19. **Lámina 15 · PMSBY:** 587,8 millones son afiliaciones acumuladas desde 2015, no pólizas vigentes; la póliza cae si la cuenta no tiene saldo al momento del débito.
-20. **Lámina 14 · Ping An:** «5 usos por persona» del médico de familia no se pudo verificar (Insurance Business, 2025, solo informa acceso de más de 14 millones). No se usó.
-21. **Lámina 14 · Vitality:** el +34% (Hafner et al., 2018) y el 40% → 13% → 11% (Romanelli et al., 2023) son estudios observacionales encargados por la aseguradora; muestran asociación, no causa.
+17. **Lámina 14 · Koltin:** el pie de la lámina 15 original citaba «BBVA (2026) · Impacto TIC (2026)». Impacto TIC (2026) es una nota sobre Seguros Bolívar, no sobre Koltin. La lámina rehecha cita solo BBVA (2026b).
+18. **Lámina 14 · Ping An:** «5 usos por persona» del médico de familia no se pudo verificar (Insurance Business, 2025, solo informa acceso de más de 14 millones). No se usó.
+19. **Lámina 14 · Vitality:** el 40% → 13% → 11% (Romanelli et al., 2023) es un estudio observacional sobre clientes de la aseguradora; muestra asociación, no causa.
+20. **Lámina 14 · Aditya Birla:** +12% de persistencia y más de 6% menos siniestralidad comparan a quienes ganan el premio con el resto; quienes ganan probablemente ya eran más constantes (autoselección). Cifra de la empresa.
+21. **Lámina 14 · SURA con Jooycar:** «predice nueve veces mejor los siniestros» y «72% mejora tras 50 viajes» son cifras del proveedor (OCTO Telematics), sin estudio independiente.
+22. **Lámina 14 · síntesis:** «premiar la constancia se asocia a más renovación» se apoya solo en Aditya Birla (cifra de la empresa, con autoselección). Es una señal, no una medición independiente.
