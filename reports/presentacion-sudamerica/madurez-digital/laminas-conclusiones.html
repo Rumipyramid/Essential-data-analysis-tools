@@ -39,6 +39,16 @@
 
   .ola{display:block;margin-top:10px;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--red)}
   .hyp{display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#fff;background:var(--ink);padding:3px 8px;border-radius:3px;vertical-align:4px;margin-right:6px}
+  /* señal de nivel de evidencia */
+  .lv-f{--lvc:#15803D} .lv-m{--lvc:#C2410C} .lv-h{--lvc:#9CA3AF}
+  .rw::before{background:var(--lvc,var(--ink))}
+  .ev .lv{color:var(--lvc)} .lv-h .ev .lv{color:#6B7280}
+  .mt{display:flex;gap:4px;margin-bottom:7px}
+  .mt i{display:block;width:26px;height:6px;border-radius:3px;background:var(--line)}
+  .lv-f .mt i,.lv-m .mt i:nth-child(-n+2),.lv-h .mt i:first-child{background:var(--lvc)}
+  .key{display:inline-block;width:22px;height:6px;border-radius:3px;vertical-align:3px;margin:0 6px 0 4px}
+  .k-f{background:#15803D}.k-m{background:#C2410C}.k-h{background:#9CA3AF}
+  .tf{color:#15803D!important}.tm{color:#C2410C!important}.th{color:#6B7280!important}
   .call{position:absolute;left:128px;width:1664px;background:var(--soft);border-left:6px solid var(--red);padding:22px 32px;font-size:23px;line-height:1.4}
   .call b{font-weight:700}
   .note{position:absolute;left:128px;width:1664px;font-size:15px;line-height:1.5;color:var(--gray)}
@@ -55,41 +65,41 @@
 <section class="slide" id="c1">
   <div class="tagprop">PROPUESTA · REEMPLAZA CONCLUSIONES</div>
   <h1>Conclusiones</h1>
-  <div class="sub" style="top:200px">El peruano recurre a sus vínculos, cotiza en el celular y compra con alguien: <b>el seguro entra por la red y se cierra con una persona.</b></div>
+  <div class="sub" style="top:200px">Lo más sólido: el peruano se apoya en sus vínculos y compra con alguien: <b>el seguro entra por la red y lo cierra una persona.</b></div>
 
   <div class="tbl">
     <div class="hd"><div></div><div>Insight</div><div>Qué lo sostiene</div><div>Evidencia</div></div>
 
-    <div class="rw">
+    <div class="rw lv-f">
       <div class="num"><b>01</b></div>
       <div class="ins">Ante un imprevisto, el peruano recurre primero a sus vínculos, sobre todo a la familia. El seguro tiene que entrar por esa red, no competir con ella.</div>
       <div class="fun"><b>39,4%</b> acude primero a familiares o amigos y solo <b>10,2%</b> paga un seguro; 43% elige productos financieros por su consejo. Club Seguro (BBVA México) ya vende a grupos de familiares. En RIMAC, sin siniestro, solo <b>16% a 18%</b> de los dependientes está registrado.</div>
-      <div class="ev"><span class="lv">Fuerte</span>Banco Mundial (2025) · SBS y CAF (2026) · BBVA (2026a) · RIMAC (2026b)</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Fuerte</span>Banco Mundial (2025) · SBS y CAF (2026) · BBVA (2026a) · RIMAC (2026b)</div>
     </div>
 
-    <div class="rw">
+    <div class="rw lv-f">
       <div class="num"><b>02</b></div>
-      <div class="ins">El cliente asegurado cotiza en el celular, pero compra poco en él: el problema no es llegar, es cerrar.</div>
-      <div class="fun"><b>90,2%</b> entra a internet por el celular y 90,9% usa mensajería, como WhatsApp. Entre asegurados, <b>67%</b> prefiere cotizar en digital, pero solo <b>21%</b> de las pólizas se compra en línea. <em>Lectura nuestra:</em> cerrar en el chat, con una persona para la duda final.</div>
-      <div class="ev"><span class="lv">Media</span>INEI (2026) · APESEG (2023), encuesta en línea a asegurados de ingreso medio y alto</div>
+      <div class="ins">Comprar un seguro todavía no es un hábito en el Perú, y lo que se vende llega casi todo por un intermediario: hay que potenciarlo, no reemplazarlo.</div>
+      <div class="fun"><b>9 de cada 10</b> dice necesitar un seguro, pero solo <b>4 de cada 10</b> paga o pagó uno en los últimos dos años; 63% de los asegurados compraría con una persona. En RIMAC, <b>menos de 1 de cada 10</b> registros llega por el canal digital: corredores 29%, bancos y retail 42%.</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Fuerte</span>SBS (2023) · RIMAC (2026b)</div>
     </div>
 
-    <div class="rw">
+    <div class="rw lv-f">
       <div class="num"><b>03</b></div>
-      <div class="ins">El peruano dice necesitar un seguro, pero quiere comprarlo con alguien: lo digital rinde más equipando al intermediario que reemplazándolo.</div>
-      <div class="fun"><b>9 de cada 10</b> dice necesitar un seguro, pero el costo (20%) y la desconfianza (15%) frenan la compra. <b>63%</b> de los asegurados compraría con una persona y 20% por web o app. En RIMAC, <b>42%</b> de los registros llega por bancos y retail.</div>
-      <div class="ev"><span class="lv">Fuerte</span>SBS (2023) · RIMAC (2026b)</div>
+      <div class="ins">La salud es el riesgo que más pesa, y el siniestro es el momento en que el cliente aparece en lo digital.</div>
+      <div class="fun"><b>16,3%</b> pidió prestado para gastos médicos y, para <b>27,2%</b>, una enfermedad grave es su mayor preocupación. En RIMAC, <b>61%</b> de los siniestrados está registrado, frente a 28% del resto. <em>Lectura nuestra:</em> dar una razón para entrar antes, como un buscador de clínicas.</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Fuerte</span>Banco Mundial (2025) · RIMAC (2026b)</div>
     </div>
 
-    <div class="rw">
+    <div class="rw lv-f">
       <div class="num"><b>04</b></div>
-      <div class="ins">Las plataformas mueven muchas pólizas baratas, pero las primas siguen en el banco y el intermediario.</div>
-      <div class="fun">Yape tiene <b>17 millones</b> de usuarios, pero en Pacífico las apps de socios pesan <b>menos de 1%</b> del portafolio; la bancaseguros, 35% de las primas. Afuera hay volumen barato: 1,8 millones de pólizas de Seguros Mundial en apps y 11 millones de clientes de seguros en Mercado Pago.</div>
-      <div class="ev"><span class="lv">Media</span>Cifras declaradas por las empresas · Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</div>
+      <div class="ins">Lo digital ya llega a todos los grupos: hasta el menos conectado supera la mitad. Pero el adulto mayor se rezaga y necesita asistencia para no quedarse atrás.</div>
+      <div class="fun"><b>84,2%</b> usa internet y ningún grupo baja de la mitad: rural 63,7%, lengua nativa 67,2%, primaria 50,9%. Los mayores de 60 llegan a <b>56,7%</b>, frente a 97,3% de los jóvenes de 19 a 24. <em>Lectura nuestra:</em> asistirlos, con una persona o con el familiar que compra por ellos.</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Fuerte</span>INEI (2026)</div>
     </div>
   </div>
 
-  <div class="note" style="top:926px"><b>Evidencia:</b> fuerte = encuesta representativa; media = cifras declaradas por las empresas o muestra no representativa; H = hipótesis con evidencia indirecta o de otro contexto. «Lectura nuestra» = inferencia del equipo.</div>
+  <div class="note" style="top:926px"><b>Evidencia:</b> <span class="key k-f"></span><b class="tf">Fuerte</b> = encuesta representativa · <span class="key k-m"></span><b class="tm">Media</b> = cifras declaradas por las empresas o muestra no representativa · <span class="key k-h"></span><b class="th">Hipótesis</b> = evidencia indirecta o de otro contexto. «Lectura nuestra» = inferencia del equipo.</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>
 </section>
@@ -98,41 +108,41 @@
 <section class="slide" id="c2">
   <div class="tagprop">PROPUESTA · REEMPLAZA CONCLUSIONES</div>
   <h1>Conclusiones</h1>
-  <div class="sub" style="top:200px">La salud abre la puerta, la IA aún no vende y el cobro sostiene la póliza: <b>sin una vía asistida, se deja fuera al más desprotegido.</b></div>
+  <div class="sub" style="top:200px">Con menos evidencia: la IA, el chat y las plataformas abren puertas, <b>pero aún no cierran la venta ni aseguran el cobro.</b></div>
 
   <div class="tbl">
     <div class="hd"><div></div><div>Insight</div><div>Qué lo sostiene</div><div>Evidencia</div></div>
 
-    <div class="rw">
+    <div class="rw lv-m">
       <div class="num"><b>05</b></div>
-      <div class="ins">La salud es el riesgo que más pesa, y el siniestro es el momento en que el cliente aparece en lo digital.</div>
-      <div class="fun"><b>16,3%</b> pidió prestado para gastos médicos y, para <b>27,2%</b>, una enfermedad grave es su mayor preocupación. En RIMAC, <b>61%</b> de los siniestrados está registrado, frente a 28% del resto. <em>Lectura nuestra:</em> dar una razón para entrar antes, como un buscador de clínicas.</div>
-      <div class="ev"><span class="lv">Fuerte</span>Banco Mundial (2025) · RIMAC (2026b)</div>
-    </div>
-
-    <div class="rw">
-      <div class="num"><b>06</b></div>
       <div class="ins">La IA ya es masiva: 16,3% de los peruanos la usa, cerca del promedio mundial. Pero el seguro todavía no se vende ahí.</div>
       <div class="fun">La usa <b>28,4%</b> de los jóvenes de 18 a 29 años, y 82% de quienes compran en línea ya la usó para decidir una compra. Pier (Brasil) y Aviva (Reino Unido) cotizan dentro de ChatGPT; en Perú no hay casos públicos. <em>Lectura nuestra:</em> el riesgo es no aparecer cuando se le pregunta a la IA.</div>
-      <div class="ev"><span class="lv">Fuerte en uso · media en casos</span>Osiptel (2026) · El Peruano (2026c) · Gestión (2026d) · Let's Money (2026c)</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Media · fuerte en uso</span>Osiptel (2026) · El Peruano (2026c) · Gestión (2026d) · Let's Money (2026c)</div>
     </div>
 
-    <div class="rw">
+    <div class="rw lv-m">
+      <div class="num"><b>06</b></div>
+      <div class="ins">El cliente asegurado cotiza en el celular, pero compra poco en él: el problema no es llegar, es cerrar.</div>
+      <div class="fun"><b>90,2%</b> entra a internet por el celular y 90,9% usa mensajería, como WhatsApp. Entre asegurados, <b>67%</b> prefiere cotizar en digital, pero solo <b>21%</b> de las pólizas se compra en línea. <em>Lectura nuestra:</em> cerrar en el chat, con una persona para la duda final.</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Media</span>INEI (2026) · APESEG (2023), encuesta en línea a asegurados de ingreso medio y alto</div>
+    </div>
+
+    <div class="rw lv-m">
       <div class="num"><b>07</b></div>
-      <div class="ins">Lo digital llega a 8 de cada 10, pero no a quienes más dependen de sus vínculos: sin una vía asistida, se queda fuera el más desprotegido.</div>
-      <div class="fun"><b>84,2%</b> usa internet, pero solo 56,7% de los mayores de 60. Con primaria o menos, 44,0% acude a familiares o amigos y apenas <b>3,5%</b> se asegura. En RIMAC, la penetración digital va de 68,3% en el nivel A a 7,6% en el E. <em>Lectura nuestra:</em> la vía asistida es parte del diseño.</div>
-      <div class="ev"><span class="lv">Fuerte</span>INEI (2026) · Banco Mundial (2025) · RIMAC (2026b)</div>
+      <div class="ins">Las plataformas mueven muchas pólizas baratas, pero las primas siguen en el banco y el intermediario.</div>
+      <div class="fun">Yape tiene <b>17 millones</b> de usuarios, pero en Pacífico las apps de socios pesan <b>menos de 1%</b> del portafolio; la bancaseguros, 35% de las primas. Afuera hay volumen barato: 1,8 millones de pólizas de Seguros Mundial en apps y 11 millones de clientes de seguros en Mercado Pago.</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Media</span>Cifras declaradas por las empresas · Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</div>
     </div>
 
-    <div class="rw">
+    <div class="rw lv-h">
       <div class="num"><b>08</b></div>
       <div class="ins">Muchas pólizas no se cancelan: se dejan de pagar. Si es así, el cobro tiene que diseñarse para que la prima se pague sola.</div>
       <div class="fun">Con inscripción automática al ahorro participa <b>86%</b>; si hay que inscribirse, <b>37%</b> (EE. UU.). En Brasil, MAG Seguros y Tokio Marine ya cobran con Pix Automático. <b>Falta el dato clave:</b> qué parte de las bajas en RIMAC es por falta de pago. En Perú, el débito automático depende de TAPP (2027).</div>
-      <div class="ev"><span class="lv">H · evidencia indirecta</span>Madrian y Shea (2001) · Let's Money (2026b) · Vodanovic (2026)</div>
+      <div class="ev"><span class="lv"><i class="mt"><i></i><i></i><i></i></i>Hipótesis</span>Madrian y Shea (2001) · Let's Money (2026b) · Vodanovic (2026)</div>
     </div>
   </div>
 
-  <div class="note" style="top:926px"><b>Evidencia:</b> fuerte = encuesta representativa; media = cifras declaradas por las empresas o muestra no representativa; H = hipótesis con evidencia indirecta o de otro contexto. «Lectura nuestra» = inferencia del equipo.</div>
+  <div class="note" style="top:926px"><b>Evidencia:</b> <span class="key k-f"></span><b class="tf">Fuerte</b> = encuesta representativa · <span class="key k-m"></span><b class="tm">Media</b> = cifras declaradas por las empresas o muestra no representativa · <span class="key k-h"></span><b class="th">Hipótesis</b> = evidencia indirecta o de otro contexto. «Lectura nuestra» = inferencia del equipo.</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>
 </section>
