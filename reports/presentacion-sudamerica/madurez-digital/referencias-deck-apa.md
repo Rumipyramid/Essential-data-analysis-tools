@@ -94,13 +94,11 @@ Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)]. **[VERIF
 
 Gan@Más. (2026). *Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero*. https://revistaganamas.com.pe/credicorp-redefine-su-estrategia-para-rentabilizar-la-escala-de-su-ecosistema-financiero/ **[REPUESTA: conclusión 04]**
 
-Gestión. (2026a, 22 de abril). *Lanzan seguros desde S/ 3 para protección en viajes*. https://gestion.pe/tu-dinero/viajes-lanzan-seguros-desde-s3-para-proteccion-que-peligros-cubren-noticia/
+Gestión. (2026a, 22 de abril). *Lanzan seguros desde S/ 3 para protección en viajes*. https://gestion.pe/tu-dinero/viajes-lanzan-seguros-desde-s3-para-proteccion-que-peligros-cubren-noticia/ **[Verificado: los embebidos de Pacífico «no representan ni el 1% del portafolio» (María José Alfaro, gerente de embebidos). Es portafolio, no primas]**
 
 Gestión. (2026b, 31 de julio). *Personas podrán protegerse de terremotos y lluvias con seguros más fáciles*. https://gestion.pe/tu-dinero/fenomeno-el-nino-personas-podran-protegerse-de-terremotos-y-lluvias-con-seguros-mas-faciles-como-funcionan-noticia/
 
 Gestión. (2026c). *SBS alista plan para seguros baratos y ágiles*. https://gestion.pe/tu-dinero/sbs-alista-plan-para-seguros-baratos-y-agiles-que-peligros-acechan-a-peruanos-noticia/
-
-Gestión. (2026d, 1 de julio). *La IA le quita espacio a Google: el 82% de peruanos ya la usa para decidir qué comprar* [Estudio de Aurum Consultoría y Mercado a compradores en línea frecuentes]. https://gestion.pe/economia/empresas/chatgpt-8-de-cada-10-peruanos-ya-usan-herramientas-de-ia-en-sus-decisiones-de-compra-noticia/ **[NUEVA: conclusión 06. Muestra de compradores en línea, no representativa]**
 
 Grand View Research. (2026). *Insurance brokerage market report*. https://www.grandviewresearch.com/industry-analysis/insurance-brokerage-market-report
 
@@ -144,7 +142,7 @@ Lemonade. (2026). *Lemonade announces first quarter 2026 financial results*. htt
 
 Let's Money. (2026a). [Facturación de R$ 200 millones y punto de equilibrio de Pier]. https://www.letsmoney.com.br/noticias/pier-200-milhoes-faturamento-breakeven/
 
-Let's Money. (2026b). *Pix Automático: 1 ano, R$ 1 bilhão por mês*. https://www.letsmoney.com.br/noticias/pix-automatico-1-ano-1-bilhao-mes/
+Let's Money. (2026b). *Pix Automático: 1 ano, R$ 1 bilhão por mês*. https://www.letsmoney.com.br/noticias/pix-automatico-1-ano-1-bilhao-mes/ **[Verificado: Pix Automático mueve R$ 1.200 millones al mes y el sector seguros lo adopta. No nombra a MAG Seguros ni a Tokio Marine: se quitaron de la conclusión 08]**
 
 Let's Money. (2026c). [Pier y Aviva venden seguros dentro de ChatGPT]. https://www.letsmoney.com.br/ia/pier-integra-seguros-chatgpt-distribuicao/
 
@@ -206,7 +204,7 @@ Saurit Román, N. (2021, 17 de febrero). Mercado Libre, una amenaza que nos debe
 
 Seguros Bolívar. (2025). *Café Seguro* [Presentación]. https://sostenibilidad.segurosbolivar.com/wp-content/uploads/sites/3/2025/05/02210704/Presentacion-Cafe-Seguro-min.pdf
 
-Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá*. https://www.semana.com/economia/capsulas/articulo/seguros-mundial-crecio-21-en-seguros-generales-y-abrio-nueva-sede-administrativa-en-bogota/202623/
+Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá*. https://www.semana.com/economia/capsulas/articulo/seguros-mundial-crecio-21-en-seguros-generales-y-abrio-nueva-sede-administrativa-en-bogota/202623/ **[Verificado: «más de 1,8 millones de pólizas mediante aliados tecnológicos»; Nequi, Rappi y Mercado Libre aparecen aparte, como aliados del SOAT]**
 
 Startups.com.br. (2023, 12 de enero). *Insurtech Pier demite cerca de 39% da força de trabalho*. https://startups.com.br/negocios/insurtech-pier-demite-cerca-de-39-da-forca-de-trabalho/
 
@@ -232,7 +230,7 @@ Venanzi, A. (2018, 20 de noviembre). *La Equidad Seguros: estudio de caso* [Pres
 
 Vitality Group. (2024). *Independent actuaries confirm methodology in Vitality's impact study* [Revisión actuarial de Arbital Health]. https://vitalitygroup.com/insights/independent-actuaries-confirm-methodology-in-vitalitys-impact-study/
 
-Vodanovic, L. (2026). Nace TAPP para modernizar los pagos digitales en el Perú. *Gestión*. https://gestion.pe/opinion/nace-tapp-para-modernizar-los-pagos-digitales-en-el-peru-por-ljubica-vodanovic-noticia/
+Vodanovic, L. (2026). Nace TAPP para modernizar los pagos digitales en el Perú. *Gestión*. https://gestion.pe/opinion/nace-tapp-para-modernizar-los-pagos-digitales-en-el-peru-por-ljubica-vodanovic-noticia/ **[Verificado: TAPP es una infraestructura del BCRP; desde 2027 permitirá débitos programados de recibos, incluidos seguros]**
 
 Yape. (2026). *Mundo Protección* [Aplicación móvil, observada en noviembre de 2026].
 
@@ -261,6 +259,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
 
+- Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Agraria.pe (2025)
 - Allianz Türkiye (2025)
 - APESEG (2021)
@@ -292,3 +291,10 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 7. **Quálitas, 53% de recuperación con GPS:** no se encontró en el informe anual ni en la AMIS.
 8. **Desconfianza en la banca (4,3% y 14,8%):** no se pudo verificar porque el sitio del BCRP está bloqueado desde este entorno. El 91,1% sí está verificado (BCRP, 2022).
 9. **«31% no lo necesita (Ola 2021)»** (pie de la lámina «Conclusiones» original): no coincide con la SBS (2023). Ahí, entre quienes no tienen seguro, 15% dice que no lo necesita y 16% que no se ajusta a sus necesidades; 31% parece la suma de ambas. Las nuevas conclusiones usan las cifras separadas.
+10. **Conclusiones · familia:** el Findex y la encuesta SBS y CAF (2026) miden «familiares o amigos» juntos. Ninguna fuente valida «sobre todo la familia»; la conclusión dice «familiares o amigos».
+11. **Conclusiones · dependientes de RIMAC (16% a 18% registrados):** el dato es correcto, pero no sostiene que el peruano recurra a sus vínculos. Se quitó de la conclusión 01.
+12. **Conclusiones · salud:** «la salud es el riesgo que más pesa» no se sostiene. En el Findex, la salud (27,2%) empata con las cuentas del mes (26,7%). Además, 61% frente a 28% de siniestrados registrados muestra una correlación, no el momento; el dato que sí muestra el momento es 70,7% registrado después del siniestro.
+13. **Conclusiones · canales de RIMAC:** son registros cliente-producto de RIMAC por canal de adquisición. Validan lo que pasa en RIMAC, no en el mercado peruano; la SBS no publica primas por canal. La fuerza de ventas propia se cuenta dentro de «intermediario».
+14. **Conclusiones · IA:** Osiptel (2026) no informa el universo del 16,3% en la nota de Gestión. «En el Perú no hay casos públicos de venta por IA» es ausencia de hallazgos en nuestra búsqueda, no una medición.
+15. **Conclusiones · adulto mayor:** INEI (2026) mide la brecha de uso de internet; ninguna fuente mide que el adulto mayor necesite asistencia. Por eso la conclusión es de evidencia media.
+16. **Conclusiones · APESEG (2023):** mide la preferencia por cotizar «en canales digitales», no «en el celular». La conclusión ya no dice «celular».

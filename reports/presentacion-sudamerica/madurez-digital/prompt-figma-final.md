@@ -74,7 +74,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Gestión. (2026a, 22 de abril). Lanzan seguros desde S/ 3 para protección en viajes.
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
-  Gestión. (2026d, 1 de julio). La IA le quita espacio a Google: el 82% de peruanos ya la usa para decidir qué comprar [Estudio de Aurum Consultoría y Mercado a compradores en línea frecuentes].
   Grand View Research. (2026). Insurance brokerage market report.
   Impacto TIC. (2026, 28 de mayo). Transformación de Seguros Bolívar mediante la arquitectura de datos e IA.
   INDECOPI. (2025). Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento [Nota de prensa].
@@ -158,7 +157,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), Mapfre (2026), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)
