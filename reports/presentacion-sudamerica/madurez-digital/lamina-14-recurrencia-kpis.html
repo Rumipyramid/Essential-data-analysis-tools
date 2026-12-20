@@ -8,57 +8,47 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#FFFFFF; --soft:#F6F7FD; --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280;
+    --bg:#FFFFFF; --out:#EEF0FA; --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280;
     --line:#DCDFEA; --body:#3F4753;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
-  .slide{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;margin-bottom:24px}
+  .slide{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden}
 
-  /* cabecera del clúster */
   .eyebrow{position:absolute;left:128px;top:124px;font-size:17px;font-weight:700;letter-spacing:2.6px;color:var(--gray)}
   .eyebrow::after{content:"";position:absolute;left:0;top:36px;width:120px;height:9px;background:var(--red)}
-  h1{position:absolute;left:128px;top:178px;width:1010px;font:700 66px/1.07 Poppins,sans-serif;letter-spacing:-1.5px}
+  h1{position:absolute;left:128px;top:176px;width:1000px;font:700 70px/1.06 Poppins,sans-serif;letter-spacing:-1.6px}
   .lbl{font-size:14px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gray)}
-  .sint{position:absolute;left:128px;top:356px;width:960px}
-  .sint p{margin-top:10px;font-size:19.5px;line-height:1.55;color:var(--ink)}
+  .sint{position:absolute;left:128px;top:350px;width:990px}
+  .sint p{margin-top:8px;font-size:19px;line-height:1.48;color:var(--ink)}
+  .terc{position:absolute;left:128px;top:490px;width:990px}
+  .terc .lbl{color:var(--body);letter-spacing:.6px;font-size:15px}
+  .terc p{margin-top:5px;font-size:15px;line-height:1.45;color:var(--body)}
+  .terc p b{color:var(--ink);font-weight:700}
 
-  /* recuadro de evidencia (en lugar de la imagen) */
-  .ev{position:absolute;left:1168px;top:96px;width:624px;height:418px;background:var(--soft);padding:24px 32px}
-  .ev .lbl{color:var(--ink)}
-  .ev .it{margin-top:12px;padding-top:11px;border-top:1px solid var(--line)}
-  .ev .lbl+.it{border-top:0;padding-top:0}
-  .ev.two .it{margin-top:24px;padding-top:24px}
-  .ev.two .lbl+.it{padding-top:0;margin-top:22px}
-  .ev.two h3{font-size:22px;margin-top:6px}
-  .ev.two p{font-size:17.5px;line-height:1.42;margin-top:6px}
-  .ev.two .ref{font-size:14px;margin-top:6px}
-  .tag{font-size:12.5px;font-weight:800;letter-spacing:1.8px}
-  .tag.up{color:var(--navy)} .tag.dn{color:var(--red)}
-  .ev h3{margin-top:3px;font:600 17.5px/1.26 Poppins,sans-serif;letter-spacing:-.1px}
-  .ev p{margin-top:2px;font-size:15px;line-height:1.36;color:var(--body)}
-  .ev p b{color:var(--ink)}
-  .ev .ref{display:block;margin-top:2px;font-size:13px;color:var(--gray)}
+  /* espacio para imagen, con esquinas como en el original */
+  .img{position:absolute;left:1148px;top:124px;width:644px;height:446px}
+  .img i{position:absolute;width:40px;height:40px;border:3px solid var(--ink)}
+  .img .a{left:0;top:0;border-right:0;border-bottom:0}
+  .img .b{right:0;top:0;border-left:0;border-bottom:0}
+  .img .c{left:0;bottom:0;border-right:0;border-top:0}
+  .img .d{right:0;bottom:0;border-left:0;border-top:0}
 
-  /* casos */
-  .rule{position:absolute;left:128px;top:530px;width:1664px;height:2px;background:var(--ink)}
-  .clbl{position:absolute;left:128px;top:548px}
-  .cases{position:absolute;left:128px;top:580px;width:1664px;display:flex;flex-direction:column;gap:8px}
-  .case{display:grid;grid-template-columns:290px 500px 200px 1fr;column-gap:32px;align-items:center;
-        background:var(--soft);border-left:5px solid var(--red);padding:8px 32px;height:68px}
-  .kpi .k{font-size:11.5px;font-weight:800;letter-spacing:1.6px;color:var(--navy);margin-bottom:4px}
-  .who .n{font:700 13px/1 Poppins,sans-serif;color:var(--red)}
-  .who .nm{margin-top:3px;font-size:21px;font-weight:800;letter-spacing:-.3px;line-height:1.1}
-  .who .ct{margin-top:3px;font-size:11.5px;font-weight:700;letter-spacing:1.6px;color:var(--gray)}
-  .desc{font-size:15.5px;line-height:1.36;color:var(--body)}
-  .big{font:700 30px/1 Poppins,sans-serif;letter-spacing:-1px;white-space:nowrap}
-  .res{font-size:14.5px;line-height:1.34;color:var(--ink)}
-  .res i{font-style:normal;color:var(--gray)}
+  .rule{position:absolute;left:128px;top:620px;width:1664px;height:2px;background:var(--ink)}
+  .clbl{position:absolute;left:128px;top:638px}
+  .rows{position:absolute;left:128px;top:668px;width:1664px}
+  .row{display:grid;grid-template-columns:44px 254px 224px 700px 1fr;column-gap:0;align-items:center;min-height:60px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .row .n{font:700 19px/1 Poppins,sans-serif;color:var(--red)}
+  .row .nm{font-size:19px;font-weight:700}
+  .row .ct{font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:var(--gray)}
+  .row .ds{font-size:16.5px;line-height:1.38;color:var(--body);padding-right:36px}
+  .row .rs{font-size:16.5px;line-height:1.38;font-weight:700;color:var(--ink)}
+  .row .rs span{font-weight:800;letter-spacing:1.2px;font-size:11.5px;display:block;color:var(--gray);margin-bottom:2px}
+  .row.out{background:var(--out);border-bottom:0}
+  .row.out .n,.row.out .nm,.row.out .rs{color:var(--navy)}
+  .row.out .rs span{color:var(--navy)}
 
-  .note{position:absolute;left:128px;top:894px;width:1664px;font-size:16.5px;line-height:1.45;color:var(--ink)}
-  .note b{color:var(--red);letter-spacing:1.4px;font-size:14px}
-  .note i{font-style:normal;font-weight:700}
-  .src{position:absolute;left:128px;top:952px;width:1664px;font-size:14.5px;line-height:1.45;color:var(--gray)}
+  .src{position:absolute;left:128px;top:948px;width:1664px;font-size:14.5px;line-height:1.45;color:var(--gray)}
   .foot{position:absolute;left:128px;top:1004px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
   .foot img{width:120px;height:auto}
   .foot .s{width:1px;height:24px;background:var(--line)}
@@ -66,71 +56,50 @@
 </style>
 </head>
 <body>
-
 <section class="slide" id="l14">
   <div class="eyebrow">CLÚSTER DE SOLUCIÓN · PRODUCTO</div>
-  <h1>Crear recurrencia que mueva otros KPIs</h1>
+  <h1>Crear recurrencia que<br>mueva otros KPIs</h1>
+
   <div class="sint">
     <div class="lbl">Síntesis</div>
-    <p>Que el cliente vuelva no basta: la funcionalidad vale si además mueve otro KPI. Lo útil sube el uso; devolverle información sobre su conducta baja el riesgo; premiar la constancia se asocia a más renovación, y montarse en una app que ya usa suma clientes nuevos. Los premios solos se apagan.</p>
+    <p>Que el cliente vuelva no basta: la funcionalidad vale si además mueve otro KPI. Lo útil sube el uso, devolverle información sobre su conducta baja el riesgo, premiar la constancia se asocia a más renovación y montarse en una app que ya usa suma clientes nuevos.</p>
   </div>
 
-  <div class="ev">
-    <div class="lbl">Lo que dice la evidencia</div>
-    <div class="it">
-      <div class="tag up">▲ A FAVOR</div>
-      <h3>Devolver información baja el riesgo</h3>
-      <p>Con un seguro de auto que mide cómo se maneja, hubo <b>21% menos frenadas bruscas</b> en seis meses, sin manejar menos.</p>
-      <span class="ref">Soleymanian, Weinberg y Zhu (2019) · EE. UU. · revisado por pares</span>
-    </div>
-    <div class="it">
-      <div class="tag up">▲ A FAVOR</div>
-      <h3>El adulto mayor entra a través de un familiar</h3>
-      <p><b>14%</b> usa su portal de salud solo a través de un cuidador; <b>10%</b>, por su cuenta.</p>
-      <span class="ref">Burgdorf et al. (2023) · muestra nacional de EE. UU.</span>
-    </div>
-    <div class="it">
-      <div class="tag dn">▼ EN CONTRA</div>
-      <h3>El premio solo se apaga</h3>
-      <p>El primer smartwatch de Vitality subió los días activos <b>40%</b>; el segundo, <b>13%</b>; el tercero, <b>11%</b>.</p>
-      <span class="ref">Romanelli et al. (2023) · RAND Europe · observacional</span>
-    </div>
+  <div class="terc">
+    <div class="lbl">Evidencia de terceros</div>
+    <p>En EE. UU., <b>14%</b> de los adultos mayores usa su portal de salud solo a través de un cuidador, frente a <b>10%</b> que lo usa por su cuenta (Burgdorf et al., 2023). En contra: el premio extrínseco se apaga. En Vitality, el primer smartwatch subió los días activos <b>40%</b>; el segundo, <b>13%</b>; el tercero, <b>11%</b> (Romanelli et al., 2023).</p>
   </div>
+
+  <div class="img"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i></div>
 
   <div class="rule"></div>
-  <div class="clbl lbl">4 casos con cifra · 3 en la región · todas declaradas por la empresa o su proveedor</div>
-  <div class="cases">
-    <div class="case">
-      <div class="who"><div class="n">01</div><div class="nm">Sofía</div><div class="ct">MÉXICO</div></div>
-      <div class="desc">Citas, reembolsos y trámites resueltos 100% en la app, en un seguro médico para pymes sin deducible.</div>
-      <div class="kpi"><div class="k">USO</div><div class="big">45%–50%</div></div>
-      <div class="res">de los asegurados usa su seguro, frente a 3%–5% en uno tradicional.</div>
+  <div class="clbl lbl">4 casos con cifra · 3 en la región · 1 referencia de fuera</div>
+  <div class="rows">
+    <div class="row">
+      <div class="n">01</div><div class="nm">Sofía</div><div class="ct">MÉXICO</div>
+      <div class="ds">Citas, reembolsos y trámites resueltos 100% en la app, en un seguro médico para pymes sin deducible.</div>
+      <div class="rs"><span>USO</span>45%–50% usa su seguro, frente a 3%–5%</div>
     </div>
-    <div class="case">
-      <div class="who"><div class="n">02</div><div class="nm">Aditya Birla Health</div><div class="ct">INDIA</div></div>
-      <div class="desc">Devuelve hasta 100% de la prima a quien se mantiene activo físicamente.</div>
-      <div class="kpi"><div class="k">PERSISTENCIA</div><div class="big">+12%</div></div>
-      <div class="res">y más de 6% menos siniestralidad en quienes ganan el premio, pero solo lo gana 12,7%.</div>
+    <div class="row">
+      <div class="n">02</div><div class="nm">SURA con Jooycar</div><div class="ct">CHILE</div>
+      <div class="ds">Puntos por manejar bien, sin tocar la prima, y aviso automático a la asistencia ante un choque fuerte.</div>
+      <div class="rs"><span>RIESGO</span>Su puntaje predice 9 veces mejor los siniestros</div>
     </div>
-    <div class="case">
-      <div class="who"><div class="n">03</div><div class="nm">SURA con Jooycar</div><div class="ct">CHILE</div></div>
-      <div class="desc">App que da puntos por manejar bien, sin tocar la prima, y avisa sola a la asistencia ante un choque fuerte.</div>
-      <div class="kpi"><div class="k">RIESGO</div><div class="big">9 veces</div></div>
-      <div class="res">mejor predice los siniestros su puntaje; 72% de los usuarios mejora tras 50 viajes.</div>
+    <div class="row">
+      <div class="n">03</div><div class="nm">BBVA Seguros con Koltin</div><div class="ct">MÉXICO</div>
+      <div class="ds">Seguro de salud para adultos mayores, co-creado con una healthtech y gestionado en la app del banco.</div>
+      <div class="rs"><span>ADQUISICIÓN</span>+151% en 2025, hasta 8.280 asegurados</div>
     </div>
-    <div class="case">
-      <div class="who"><div class="n">04</div><div class="nm">BBVA Seguros con Koltin</div><div class="ct">MÉXICO</div></div>
-      <div class="desc">Seguro de salud para adultos mayores, co-creado con una healthtech y gestionado en la app del banco.</div>
-      <div class="kpi"><div class="k">ADQUISICIÓN</div><div class="big">+151%</div></div>
-      <div class="res">creció Salud Senior en 2025, hasta 8.280 asegurados.</div>
+    <div class="row out">
+      <div class="n">04</div><div class="nm">Aditya Birla Health</div><div class="ct">INDIA · FUERA DE LA REGIÓN</div>
+      <div class="ds">Devuelve hasta 100% de la prima a quien se mantiene activo físicamente.</div>
+      <div class="rs"><span>PERSISTENCIA Y SINIESTRALIDAD</span>+12% y −6% en quienes ganan; solo gana 12,7%</div>
     </div>
   </div>
 
-  <div class="note"><b>EN RIMAC ·</b> 79,4% de los registrados no entró a la app en julio y 70,7% de los clientes digitales con siniestro se registró después de él. El buscador de clínicas ya trae de vuelta («Buscas una clínica y te dice cuánto te cubre», Mujer, 45). <i>Lectura nuestra:</i> medirlo también por registros y por la experiencia del siniestro, no solo por MAU.</div>
-  <div class="src">IT Sitio (2026) · Multibagg (2026) · OCTO Telematics (s. f.) · BBVA (2026b) · Soleymanian, Weinberg y Zhu (2019) · Burgdorf et al. (2023) · Romanelli et al. (2023) · RIMAC (2026b, 2026c)</div>
+  <div class="src">IT Sitio (2026) · OCTO Telematics (s. f.), cifra del proveedor · BBVA (2026b) · Multibagg (2026) · Burgdorf et al. (2023) · Romanelli et al. (2023) · Cifras declaradas por las empresas</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">14 / 36</div>
 </section>
-
 </body>
 </html>

@@ -12,7 +12,7 @@ REGLAS
   · «En Perú, el hábito digital está aún en construcción»
   · «Digitalización no es formalización de la economía»
   · Las dos láminas de «Conclusiones»: se rehicieron aparte con ocho conclusiones y se reemplazan completas.
-  · «Crear funcionalidades que generen frecuencia» y «Funcionalidades ad hoc para poblaciones específicas»: se fusionaron en una sola lámina, «Crear recurrencia que mueva otros KPIs», que se rehízo aparte y reemplaza a la primera. La segunda va a «Descartes» (ver punto 18).
+  · «Crear funcionalidades que generen frecuencia» y «Funcionalidades ad hoc para poblaciones específicas»: se fusionaron en una sola lámina, «Crear recurrencia que mueva otros KPIs», que se rehízo aparte y reemplaza a la primera. Conserva en el marco de la derecha la imagen de la lámina de frecuencia original. La segunda va a «Descartes» (ver punto 18).
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
   · «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» (30/36): se rehízo aparte, con las entrevistadas anonimizadas, datos de RIMAC por columna y casos LATAM citados; se reemplaza completa.
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
@@ -132,7 +132,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Saurit Román, N. (2021, 17 de febrero). Mercado Libre, una amenaza que nos debe unir. Revista Seguros.
   Seguros Bolívar. (2025). Café Seguro [Presentación].
   Semana. (2026, 4 de agosto). Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá.
-  Soleymanian, M., Weinberg, C. B. y Zhu, T. (2019). Sensor data and behavioral tracking: Does usage-based auto insurance benefit drivers? Marketing Science, 38(1), 21–43.
   Startups.com.br. (2023, 12 de enero). Insurtech Pier demite cerca de 39% da força de trabalho.
   Sunstein, C. R. (2021). Sludge: What stops us from getting things done and what to do about it. MIT Press.
   Superintendencia de Banca, Seguros y AFP y CAF. (2026). Encuesta de medición de capacidades financieras: Perú 2026.
@@ -164,7 +163,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Agraria.pe (2025), Mapfre (2026), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Soleymanian, Weinberg y Zhu (2019), Agraria.pe (2025), Mapfre (2026), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)

@@ -214,8 +214,6 @@ Seguros Bolívar. (2025). *Café Seguro* [Presentación]. https://sostenibilidad
 
 Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá*. https://www.semana.com/economia/capsulas/articulo/seguros-mundial-crecio-21-en-seguros-generales-y-abrio-nueva-sede-administrativa-en-bogota/202623/ **[Verificado: «más de 1,8 millones de pólizas mediante aliados tecnológicos»; Nequi, Rappi y Mercado Libre aparecen aparte, como aliados del SOAT]**
 
-Soleymanian, M., Weinberg, C. B. y Zhu, T. (2019). Sensor data and behavioral tracking: Does usage-based auto insurance benefit drivers? *Marketing Science, 38*(1), 21–43. https://doi.org/10.1287/mksc.2018.1126 **[NUEVA: lámina 14]**
-
 Startups.com.br. (2023, 12 de enero). *Insurtech Pier demite cerca de 39% da força de trabalho*. https://startups.com.br/negocios/insurtech-pier-demite-cerca-de-39-da-forca-de-trabalho/
 
 Sunstein, C. R. (2021). *Sludge: What stops us from getting things done and what to do about it*. MIT Press.
@@ -269,6 +267,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
 
+- Soleymanian, Weinberg y Zhu (2019): estaba en el recuadro de evidencia de la lámina 14; salió al rehacerla con el espacio de imagen
 - Agraria.pe (2025) y Mapfre (2026): las citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Allianz Türkiye (2025)
@@ -317,3 +316,4 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 24. **Lámina 30 · citas:** «No creo que sea normal que pasen tantos filtros…» no figura en las notas de las entrevistas y la entrevistada dijo entender que los filtros evitan suplantaciones; se quitó. «Todo lo hago mediante el banco» se cambió por la cita registrada: «No lo pago mediante un aplicativo, lo pago mediante mi banco» (Mujer, 40). VERIFICAR en la transcripción la cita del BCP (Mujer, 45).
 25. **Lámina 30 · plurales:** «en salud entran solas» y «buscan una atención fluida» salían de una sola entrevistada. La versión rehecha habla de una de ellas y suma datos de RIMAC (2026b) para dar escala.
 26. **Lámina 30 · casos LATAM:** no tenían cita. Se citan Semana (2026), IT Sitio (2026), KCH FM (2026) y Quálitas (2025). Porto (Brasil) salió para reducir casos de Brasil.
+27. **Lámina 14 · versión final:** sale la nota «En RIMAC» y el recuadro de evidencia; Burgdorf et al. (2023) y Romanelli et al. (2023) pasan al bloque «Evidencia de terceros», como en la lámina 13. Los casos se ordenan primero los de la región y al final, en otro color, el de fuera (Aditya Birla).
