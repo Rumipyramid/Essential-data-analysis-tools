@@ -20,21 +20,24 @@
 
   /* tabla como la del deck: n.º | insight | qué lo sostiene | evidencia */
   .tbl{position:absolute;left:128px;top:310px;width:1664px}
-  .hd,.rw{display:grid;grid-template-columns:54px 500px 764px 1fr;column-gap:32px;padding-left:32px}
-  .hd{padding-bottom:12px;border-bottom:2px solid var(--ink)}
+  /* tabla: [rótulo de nivel] [barra] | n.º | insight | qué lo sostiene | evidencia */
+  .hd,.rw{display:grid;grid-template-columns:40px 520px 744px 1fr;column-gap:30px}
+  .hd{padding:0 0 12px 46px;border-bottom:2px solid var(--ink)}
   .hd div{font-size:15px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gray)}
-  .grp{position:relative}
-  .grp::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--gc)}
-  .gl{position:absolute;left:9px;top:0;bottom:0;width:16px;display:flex;align-items:center;justify-content:center}
-  .gl span{transform:rotate(90deg);white-space:nowrap;font-size:10px;font-weight:800;letter-spacing:2px;color:var(--gc)}
+  .grp{position:relative;padding-left:46px;margin-top:12px}
+  .grp::before{content:"";position:absolute;left:24px;top:0;bottom:0;width:4px;border-radius:2px;background:var(--gc)}
+  .gl{position:absolute;left:0;top:0;bottom:0;width:16px;display:flex;align-items:center;justify-content:center}
+  .gl span{transform:rotate(-90deg);white-space:nowrap;font-size:12px;font-weight:800;letter-spacing:2.4px;color:var(--gc)}
   .g-f{--gc:var(--red)} .g-m{--gc:var(--navy)} .g-h{--gc:var(--gray)}
-  .rw{padding-top:15px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+  .rw{padding:18px 0;border-bottom:1px solid var(--line)}
+  .rw:last-child{border-bottom:0}
   .num{font:700 19px/1.4 Poppins,sans-serif;color:var(--gc)}
-  .ins{font:600 19px/1.4 Poppins,sans-serif;letter-spacing:-.1px}
-  .fun{font-size:16px;line-height:1.45;color:var(--body)}
+  .ins{font:600 18.5px/1.4 Poppins,sans-serif;letter-spacing:-.1px}
+  .fun{font-size:16px;line-height:1.45;color:var(--body);padding-top:1px}
   .fun b,.fun em{font-style:normal;font-weight:700;color:var(--ink)}
-  .ev .lv{display:block;font-size:17px;font-weight:500;color:var(--ink);line-height:1.4}
-  .ev .s{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:var(--gray)}
+  .ev{padding-top:1px}
+  .ev .lv{display:block;font-size:16px;font-weight:700;color:var(--gc);line-height:1.4}
+  .ev .s{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--gray)}
 
   .strip{position:absolute;left:128px;top:922px;width:1664px;font-size:16px;font-weight:700;letter-spacing:.6px;color:var(--gray)}
   .src{position:absolute;left:128px;top:954px;width:1664px;font-size:14.5px;line-height:1.5;color:var(--gray)}
@@ -81,7 +84,7 @@
     </div>
   </div>
 
-  <div class="strip">FUERTE = ENCUESTA REPRESENTATIVA · MEDIA = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · HIPÓTESIS = EVIDENCIA INDIRECTA</div>
+  <div class="strip"><span style="color:var(--red)">FUERTE</span> = ENCUESTA REPRESENTATIVA · <span style="color:var(--navy)">MEDIA</span> = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · <span style="color:var(--gray)">HIPÓTESIS</span> = EVIDENCIA INDIRECTA</div>
   <div class="src">Las conclusiones están ordenadas de mayor a menor evidencia. «Lectura nuestra» = inferencia del equipo. Las fuentes de cada fila están en la columna de evidencia; las referencias completas, al final del deck.</div>
   <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>
@@ -105,13 +108,13 @@
         <div class="num">06</div>
         <div class="ins">El cliente asegurado cotiza en el celular, pero compra poco en él: el problema no es llegar, es cerrar.</div>
         <div class="fun"><b>90,2%</b> entra a internet por el celular y 90,9% usa mensajería, como WhatsApp. Entre asegurados, <b>67%</b> prefiere cotizar en digital, pero solo <b>21%</b> de las pólizas se compra en línea. <em>Lectura nuestra:</em> cerrar en el chat, con una persona para la duda final.</div>
-        <div class="ev"><span class="lv">Media</span><span class="s">INEI (2026) · APESEG (2023), encuesta en línea a asegurados de ingreso medio y alto</span></div>
+        <div class="ev"><span class="lv">Media</span><span class="s">INEI (2026) · APESEG (2023), en línea, ingreso medio y alto</span></div>
       </div>
       <div class="rw">
         <div class="num">07</div>
         <div class="ins">Las plataformas mueven muchas pólizas baratas, pero las primas siguen en el banco y el intermediario.</div>
         <div class="fun">Yape tiene <b>17 millones</b> de usuarios, pero en Pacífico las apps de socios pesan <b>menos de 1%</b> del portafolio; la bancaseguros, 35% de las primas. Afuera hay volumen barato: 1,8 millones de pólizas de Seguros Mundial en apps y 11 millones de clientes de seguros en Mercado Pago.</div>
-        <div class="ev"><span class="lv">Media</span><span class="s">Cifras declaradas por las empresas · Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</span></div>
+        <div class="ev"><span class="lv">Media</span><span class="s">Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</span></div>
       </div>
     </div>
     <div class="grp g-h"><div class="gl"><span>HIPÓTESIS</span></div>
@@ -124,7 +127,7 @@
     </div>
   </div>
 
-  <div class="strip">FUERTE = ENCUESTA REPRESENTATIVA · MEDIA = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · HIPÓTESIS = EVIDENCIA INDIRECTA</div>
+  <div class="strip"><span style="color:var(--red)">FUERTE</span> = ENCUESTA REPRESENTATIVA · <span style="color:var(--navy)">MEDIA</span> = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · <span style="color:var(--gray)">HIPÓTESIS</span> = EVIDENCIA INDIRECTA</div>
   <div class="src">Las conclusiones están ordenadas de mayor a menor evidencia. «Lectura nuestra» = inferencia del equipo. Las fuentes de cada fila están en la columna de evidencia; las referencias completas, al final del deck.</div>
   <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>

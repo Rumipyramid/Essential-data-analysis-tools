@@ -20,21 +20,24 @@
 
   /* tabla como la del deck: n.º | insight | qué lo sostiene | evidencia */
   .tbl{position:absolute;left:128px;top:310px;width:1664px}
-  .hd,.rw{display:grid;grid-template-columns:54px 500px 764px 1fr;column-gap:32px;padding-left:32px}
-  .hd{padding-bottom:12px;border-bottom:2px solid var(--ink)}
+  /* tabla: [rótulo de nivel] [barra] | n.º | insight | qué lo sostiene | evidencia */
+  .hd,.rw{display:grid;grid-template-columns:40px 520px 744px 1fr;column-gap:30px}
+  .hd{padding:0 0 12px 46px;border-bottom:2px solid var(--ink)}
   .hd div{font-size:15px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--gray)}
-  .grp{position:relative}
-  .grp::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--gc)}
-  .gl{position:absolute;left:9px;top:0;bottom:0;width:16px;display:flex;align-items:center;justify-content:center}
-  .gl span{transform:rotate(90deg);white-space:nowrap;font-size:10px;font-weight:800;letter-spacing:2px;color:var(--gc)}
+  .grp{position:relative;padding-left:46px;margin-top:12px}
+  .grp::before{content:"";position:absolute;left:24px;top:0;bottom:0;width:4px;border-radius:2px;background:var(--gc)}
+  .gl{position:absolute;left:0;top:0;bottom:0;width:16px;display:flex;align-items:center;justify-content:center}
+  .gl span{transform:rotate(-90deg);white-space:nowrap;font-size:12px;font-weight:800;letter-spacing:2.4px;color:var(--gc)}
   .g-f{--gc:var(--red)} .g-m{--gc:var(--navy)} .g-h{--gc:var(--gray)}
-  .rw{padding-top:15px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+  .rw{padding:18px 0;border-bottom:1px solid var(--line)}
+  .rw:last-child{border-bottom:0}
   .num{font:700 19px/1.4 Poppins,sans-serif;color:var(--gc)}
-  .ins{font:600 19px/1.4 Poppins,sans-serif;letter-spacing:-.1px}
-  .fun{font-size:16px;line-height:1.45;color:var(--body)}
+  .ins{font:600 18.5px/1.4 Poppins,sans-serif;letter-spacing:-.1px}
+  .fun{font-size:16px;line-height:1.45;color:var(--body);padding-top:1px}
   .fun b,.fun em{font-style:normal;font-weight:700;color:var(--ink)}
-  .ev .lv{display:block;font-size:17px;font-weight:500;color:var(--ink);line-height:1.4}
-  .ev .s{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:var(--gray)}
+  .ev{padding-top:1px}
+  .ev .lv{display:block;font-size:16px;font-weight:700;color:var(--gc);line-height:1.4}
+  .ev .s{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--gray)}
 
   .strip{position:absolute;left:128px;top:922px;width:1664px;font-size:16px;font-weight:700;letter-spacing:.6px;color:var(--gray)}
   .src{position:absolute;left:128px;top:954px;width:1664px;font-size:14.5px;line-height:1.5;color:var(--gray)}
@@ -81,7 +84,7 @@
     </div>
   </div>
 
-  <div class="strip">FUERTE = ENCUESTA REPRESENTATIVA · MEDIA = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · HIPÓTESIS = EVIDENCIA INDIRECTA</div>
+  <div class="strip"><span style="color:var(--red)">FUERTE</span> = ENCUESTA REPRESENTATIVA · <span style="color:var(--navy)">MEDIA</span> = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · <span style="color:var(--gray)">HIPÓTESIS</span> = EVIDENCIA INDIRECTA</div>
   <div class="src">Las conclusiones están ordenadas de mayor a menor evidencia. «Lectura nuestra» = inferencia del equipo. Las fuentes de cada fila están en la columna de evidencia; las referencias completas, al final del deck.</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>
@@ -105,13 +108,13 @@
         <div class="num">06</div>
         <div class="ins">El cliente asegurado cotiza en el celular, pero compra poco en él: el problema no es llegar, es cerrar.</div>
         <div class="fun"><b>90,2%</b> entra a internet por el celular y 90,9% usa mensajería, como WhatsApp. Entre asegurados, <b>67%</b> prefiere cotizar en digital, pero solo <b>21%</b> de las pólizas se compra en línea. <em>Lectura nuestra:</em> cerrar en el chat, con una persona para la duda final.</div>
-        <div class="ev"><span class="lv">Media</span><span class="s">INEI (2026) · APESEG (2023), encuesta en línea a asegurados de ingreso medio y alto</span></div>
+        <div class="ev"><span class="lv">Media</span><span class="s">INEI (2026) · APESEG (2023), en línea, ingreso medio y alto</span></div>
       </div>
       <div class="rw">
         <div class="num">07</div>
         <div class="ins">Las plataformas mueven muchas pólizas baratas, pero las primas siguen en el banco y el intermediario.</div>
         <div class="fun">Yape tiene <b>17 millones</b> de usuarios, pero en Pacífico las apps de socios pesan <b>menos de 1%</b> del portafolio; la bancaseguros, 35% de las primas. Afuera hay volumen barato: 1,8 millones de pólizas de Seguros Mundial en apps y 11 millones de clientes de seguros en Mercado Pago.</div>
-        <div class="ev"><span class="lv">Media</span><span class="s">Cifras declaradas por las empresas · Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</span></div>
+        <div class="ev"><span class="lv">Media</span><span class="s">Gan@Más (2026) · Gestión (2026a) · Semana (2026) · Mercado Pago (2026)</span></div>
       </div>
     </div>
     <div class="grp g-h"><div class="gl"><span>HIPÓTESIS</span></div>
@@ -124,7 +127,7 @@
     </div>
   </div>
 
-  <div class="strip">FUERTE = ENCUESTA REPRESENTATIVA · MEDIA = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · HIPÓTESIS = EVIDENCIA INDIRECTA</div>
+  <div class="strip"><span style="color:var(--red)">FUERTE</span> = ENCUESTA REPRESENTATIVA · <span style="color:var(--navy)">MEDIA</span> = CIFRAS DECLARADAS POR LAS EMPRESAS O MUESTRA NO REPRESENTATIVA · <span style="color:var(--gray)">HIPÓTESIS</span> = EVIDENCIA INDIRECTA</div>
   <div class="src">Las conclusiones están ordenadas de mayor a menor evidencia. «Lectura nuestra» = inferencia del equipo. Las fuentes de cada fila están en la columna de evidencia; las referencias completas, al final del deck.</div>
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="s"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">PROPUESTA</div>
