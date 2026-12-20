@@ -192,13 +192,13 @@ Quálitas. (2025). *Integrated annual report 2024*. https://qinversionistas.qual
 
 Revista Apólice. (2026, 1 de octubre). *Porto automatiza 70% dos sinistros de roubo e furto*. https://revistaapolice.com.br/2026/10/porto-automatiza-70-dos-sinistros-de-roubo-e-furto/
 
-RIMAC. (2026a). *Benchmark de seguros digitales* [Matriz no publicada, corte del 11 de noviembre de 2026]. USO INTERNO.
+RIMAC. (2026a). *Benchmark de seguros digitales* [Matriz no publicada, corte del 11 de noviembre de 2026].
 
-RIMAC. (2026b). *Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas* [Presentación interna no publicada]. USO INTERNO.
+RIMAC. (2026b). *Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas* [Presentación interna no publicada].
 
-RIMAC. (2026c). *Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras* [Datos no publicados]. USO INTERNO.
+RIMAC. (2026c). *Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras* [Datos no publicados].
 
-RIMAC. (2026d). *Back to Basics: fuerza de ventas de Vida Individual* [Documento de proyecto no publicado]. USO INTERNO. **[Reemplaza «Back to Basics FFVV (fuente interna)»]**
+RIMAC. (2026d). *Back to Basics: fuerza de ventas de Vida Individual* [Documento de proyecto no publicado]. **[Reemplaza «Back to Basics FFVV (fuente interna)»]**
 
 S&P Global. (2026). *Insurify CEO flags overreaction to new AI app as brokers take a hit*. https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/insurify-ceo-flags-overreaction-to-new-ai-app-as-brokers-take-a-hit-98554977
 

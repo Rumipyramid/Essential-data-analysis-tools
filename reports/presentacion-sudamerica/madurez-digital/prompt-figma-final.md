@@ -119,10 +119,10 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Programa de las Naciones Unidas para el Desarrollo. (2026). Diagnóstico de microseguros en el Perú.
   Quálitas. (2025). Integrated annual report 2024.
   Revista Apólice. (2026, 1 de octubre). Porto automatiza 70% dos sinistros de roubo e furto.
-  RIMAC. (2026a). Benchmark de seguros digitales [Matriz no publicada, corte del 11 de noviembre de 2026]. USO INTERNO.
-  RIMAC. (2026b). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada]. USO INTERNO.
-  RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras [Datos no publicados]. USO INTERNO.
-  RIMAC. (2026d). Back to Basics: fuerza de ventas de Vida Individual [Documento de proyecto no publicado]. USO INTERNO.
+  RIMAC. (2026a). Benchmark de seguros digitales [Matriz no publicada, corte del 11 de noviembre de 2026].
+  RIMAC. (2026b). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada].
+  RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras [Datos no publicados].
+  RIMAC. (2026d). Back to Basics: fuerza de ventas de Vida Individual [Documento de proyecto no publicado].
   S&P Global. (2026). Insurify CEO flags overreaction to new AI app as brokers take a hit.
   Saurit Román, N. (2021, 17 de febrero). Mercado Libre, una amenaza que nos debe unir. Revista Seguros.
   Seguros Bolívar. (2025). Café Seguro [Presentación].
@@ -230,8 +230,8 @@ c. Pasa un corrector ortográfico a todo el deck (tildes, espacios dobles), salv
 «Ninguna base armada con referidos es legal: basta un número que un cliente dicte» es una afirmación legal fuerte sin norma citada. Propuesta: «Un número que dicta un cliente no es consentimiento: llamar a referidos sin autorización previa expone a sanción (Ley 32323 y DS 016-2024-JUS).» Marca un comentario «VALIDAR CON LEGAL».
 Además, en la lámina de Pacífico («Pacífico: primero el consentimiento, después la IA») se muestra su programa de embajadores y referidos. Agrega en esa lámina una línea que conecte las dos: «Captura el CUA primero, pero también crece por referidos: el mismo frente donde fue sancionado.» Solo si el punto 4 quedó verificado.
 
-15) DATOS INTERNOS EN CONCLUSIONES
-Agrega la etiqueta «USO INTERNO» en cualquier lámina que cite datos de RIMAC (2026a, 2026b, 2026c o 2026d). Las nuevas «Conclusiones» ya la traen.
+15) SIN SELLOS INTERNOS NI OLAS
+No pongas sellos «USO INTERNO» ni etiquetas de «Ola» en ninguna lámina; si alguna los trae, quítalos. Los datos de RIMAC se citan como RIMAC (2026a, 2026b, 2026c o 2026d), que en la lámina de referencias ya aparecen como documentos no publicados.
 
 16) TÍTULOS GENÉRICOS → TÍTULOS QUE DICEN EL HALLAZGO
 Como en el resto del deck:
