@@ -16,6 +16,8 @@ AAPC. (2025). *Taking a stand against AI denials*. https://www.aapc.com/blog/939
 
 ABC Economía. (2026). *Aseguradora Solidaria y sus más de 300 APIs*. https://abceconomia.co/?p=52699
 
+Alice. (2025). *Manual do corretor Alice* [Abril de 2025]. https://alice.com.br/blog/wp-content/uploads/2024/03/manual-do-corretor-alice-abril-2025-1.pdf **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Plan para empresas desde tres vidas. VERIFICAR el mínimo de vidas en la edición vigente]**
+
 Allianz Türkiye. (2026, 14 de agosto). *Allianz Türkiye yapay zekâyı iş modelinin merkezine taşıyor* [Comunicado de prensa]. https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/bizden-haberler/allianz-turkiye-yapay-zekayi-is-modelinin-merkezine-tasiyor.html
 
 American Medical Association. (2025). *AMA survey indicates prior authorization wreaks havoc on patient care* [Comunicado de prensa]. https://www.ama-assn.org/press-center/ama-press-releases/ama-survey-indicates-prior-authorization-wreaks-havoc-patient-care
@@ -47,6 +49,10 @@ BCP. (2026). *Asesor BCP en ChatGPT* [Canal piloto de asesoría en tarjetas de c
 Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior? Experimental evidence from Afghanistan. *American Economic Review, 108*(10), 2868–2901. https://doi.org/10.1257/aer.20171676
 
 BNP Paribas Cardif Perú. (2026). *Memoria anual 2025*. https://bnpparibascardif.com/peru/wp-content/uploads/sites/20/2026/04/Memoria-Anual-2025.pdf
+
+Bloomberg Línea. (2024). *Após ano de ajustes, healthtech Sami capta R$ 60 mi e prevê salto maior em 2025*. https://www.bloomberglinea.com.br/saude/apos-ano-de-ajustes-healthtech-sami-capta-r-60-mi-e-preve-salto-maior-em-2025/ **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Sami: 21.000 vidas de más de 10.000 empresas; 65% de los miembros en empresas con uno o dos beneficiarios. Cifras declaradas por la empresa. VERIFICAR la fecha exacta; el sitio no se pudo abrir desde aquí]**
+
+Bloomberg Línea. (2026). *Alice supera R$ 1 bi em receita e quer chegar a 150 mil beneficiários em 2027, diz CEO*. https://www.bloomberglinea.com.br/negocios/alice-supera-r-1-bi-em-receita-e-quer-chegar-a-150-mil-beneficiarios-em-2027-diz-ceo/ **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] 104,9 mil beneficiarios en octubre, +41% en un año, según su CEO. VERIFICAR la fecha: el sitio no se pudo abrir desde aquí; por la meta de 2027 y el ingreso de R$ 1 bi, sería de 2026. La siniestralidad no se usa: la empresa dio 53% en una entrevista anterior y cerca de 70% (cash MLR) en esta]**
 
 Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. *Journal of the American Geriatrics Society, 71*(4), 1177–1187. https://pubmed.ncbi.nlm.nih.gov/36573382/ **[NUEVA: lámina 14] Muestra nacional de EE. UU. (NHATS 2017): 10% usa el portal solo, 3% lo comparte, 14% depende solo del cuidador, 74% no lo usa]**
 
@@ -92,6 +98,10 @@ El Peruano. (2026e, 5 de noviembre). *¿Quieres ahorrar más? Nueva norma permit
 
 El Peruano. (2026f, 30 de noviembre). *Enfen ratifica que Niño costero mantendrá su intensidad extraordinaria hasta febrero de 2027*. https://elperuano.pe/noticia/310031-enfen-ratifica-que-nino-costero-mantendra-su-intensidad-extraordinaria-hasta-febrero-de-2027 **[NUEVA: lámina 32. Verificado: «magnitud extraordinaria hasta febrero», luego fuerte hasta mayo; se extendería hasta julio de 2027]**
 
+ERGO. (2025, 1 de julio). *ERGO successfully finalizes the full acquisition of NEXT Insurance* [Comunicado de prensa]. https://www.ergo.com/en/newsroom/media-information/2025/20250701-ergo-acquisition-next-insurance **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Valoración de USD 2.600 M por el 100% de las acciones; «más de 600.000» dueños de negocio. NEXT luego habló de cerca de 750.000; se usa la cifra del comunicado]**
+
+Expansión. (2026, 27 de octubre). *El seguro médico sube de precio, pero empresas buscan mantener la prestación a sus colaboradores*. https://expansion.mx/economia/2026/10/27/el-seguro-medico-sube-de-precio-pero-empresas-buscan-mantener-la-prestacion-a-sus-colaboradores **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Con datos de la AMIS: al cierre de 2025, 14,37 M de asegurados en gastos médicos mayores, 9,73 M con pólizas colectivas y 4,64 M con individuales. El «70% lo contratan las empresas» del mismo artículo no tiene fuente y no se usa]**
+
 FID Seguros. (2026). *Memoria anual integrada 2025*. https://www.fidseguros.cl/content/uploads/2026/04/vf.subir-memoria-integrada-fid-2025-ver-02.04.26.pdf
 
 Fintech News Hong Kong. (s. f.). *Digital insurance grown 20 times but traditional channels still dominant in China* [Reseña del informe de KPMG y ZhongAn]. https://fintechnews.hk/9834/insurtech/insurtech-china-report-kpmg-zhongan/
@@ -127,6 +137,8 @@ Infobae. (2025, 26 de marzo). *Indecopi abre proceso de sanción a conocida empr
 Infobae. (2026, 25 de junio). *BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800*. https://www.infobae.com/peru/2026/06/25/bbva-realizo-llamada-spam-a-cliente-sin-su-consentimiento-e-indecopi-lo-multo-con-s63800/
 
 InfoMoney. (2024, 15 de octubre). *Open Insurance registra 16,5 milhões de transações no último ano*. https://www.infomoney.com.br/?p=2632217 **[Vuelve: lámina 32. Verificado: «cerca de 3 mil compartilhamentos ativos e 74 empresas cadastradas», según la Susep]**
+
+InfoMoney. (2026, 4 de marzo). *Planos de saúde empresariais avançam 48%, mas média de vidas por contrato cai*. https://www.infomoney.com.br/minhas-financas/planos-de-saude-empresariais-avancam-48-mas-media-de-vidas-por-contrato-cai/ **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Con datos del IESS: los planes empresariales son cerca de 71% de los vínculos de salud privada (unos 37 M); los contratos de empresas con hasta cuatro titulares pasaron de cerca de 1,3 M a algo más de 2 M entre 2020 y 2024 (+55,1%). El 48% es el aumento de empresas contratantes (CNPJ), no de beneficiarios]**
 
 Instituto Nacional de Estadística e Informática. (2025a). *Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tics_oct-nov-dic24.pdf
 
@@ -245,6 +257,8 @@ Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales 
 Startups.com.br. (2023, 12 de enero). *Insurtech Pier demite cerca de 39% da força de trabalho*. https://startups.com.br/negocios/insurtech-pier-demite-cerca-de-39-da-forca-de-trabalho/
 
 Sunstein, C. R. (2021). *Sludge: What stops us from getting things done and what to do about it*. MIT Press.
+
+Superintendencia de Banca, Seguros y AFP. (s. f.). *Seguro Vida Ley*. https://www.sbs.gob.pe/usuarios/informacion-de-seguros/seguros-obligatorios/seguro-vida-ley **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Seguro de vida obligatorio que paga el empleador para los trabajadores del régimen privado (Decreto Legislativo 688)]**
 
 Superintendencia de Banca, Seguros y AFP. (2023). *Encuesta de servicios de seguros: informe de resultados*. https://www.sbs.gob.pe/Portals/4/jer/CIFRAS-ENCUESTA/2023/328-0922%20-%20Servicios%20de%20seguros%20-%20Informe%20de%20resultados.pdf
 
@@ -382,6 +396,7 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 ### Lámina nueva y sus fuentes
 
 - **31 · Siguientes pasos (cono de olas):** sin fuentes; la ola 1 es la prioridad ya definida por el equipo.
+- **Propuesta, sin número aún · «Llegar a la familia por la puerta del empleador» (clúster de canal, horizonte):** IESS, en InfoMoney (2026); AMIS, en Expansión (2026); SBS (s. f.); Bloomberg Línea (2026), Alice; Alice (2025); Bloomberg Línea (2024), Sami; Forbes Chile (2025), Betterfly; ERGO (2025), NEXT Insurance. Forbes Chile (2025) ya estaba en la lista por la conclusión 05. Todavía no entra al prompt de Figma.
 - Las láminas «RIMAC frente al benchmark» y «Los clústeres frente a los KPI de RIMAC» se armaron como propuesta, pero no entran al deck. Sus archivos quedan en el repositorio. Por eso Apple (2026) se cita solo en las franjas «En la tienda» de Mapfre y Pacífico.
 
 ### Discrepancias detectadas en la revisión
@@ -398,3 +413,5 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 46. **Lámina 4 · penetración:** el deck citaba «Swiss Re Sigma 2024», pero cinco de sus siete cifras no coinciden con esa edición. Swiss Re Institute (2024), tabla IX (año 2023), da: Chile 4,0% (no 4,5%), Colombia 3,7% (no 3,1%), Uruguay 2,9% (no 2,4%), Perú 2,1% (no 1,9%) y Ecuador 1,9% (no 2,1%). Brasil (3,9%) y México (2,5%) sí coinciden. Tampoco coinciden con la edición 2023 (año 2022). La lámina rehecha usa la tabla IX y suma a Argentina: 1,5% de penetración e IDH 0,865 (PNUD, 2025). El «9,0%» de los mercados maduros no sale de Swiss Re (2024): VERIFICAR.
 47. **Lámina 4 · IDH 2025:** a pedido del equipo, el eje del IDH pasa al informe 2026 (datos de 2025; PNUD, 2026b). Perú (0,802) sigue apenas arriba de Brasil (0,798): Brasil tiene más ingreso por persona (USD 19.226 frente a 15.395, PPA 2021), y Perú más esperanza de vida (78,1 frente a 76,2 años) y más años de estudio (9,7 frente a 8,7). Los ejes quedan en años distintos: IDH 2025 y penetración 2023 (Swiss Re, 2024). PNUD (2025) sale de la lámina 4; queda en la lista si se usa en otro lugar.
 48. **Lámina 4 · penetración 2024:** para acercar los años de los dos ejes, la penetración pasa a 2024 con MAPFRE Economics (2025), que usa datos de los supervisores de cada país. Swiss Re publica la penetración de 2024 solo en sigma explorer, que no se pudo abrir desde aquí; su informe de 2026 no trae la tabla por país. Swiss Re y MAPFRE miden distinto: Argentina da 1,5% (Swiss Re, 2023) y 3,0% (MAPFRE, 2024). Con MAPFRE, Brasil y Colombia coinciden (3,3%), Argentina deja de ser la más baja y Perú queda en 2,0%. Swiss Re Institute (2024) sale de la lámina 4.
+
+49. **Lámina «Llegar a la familia por la puerta del empleador»:** la cifra de México que circulaba (10,11 M en pólizas colectivas y 4,45 M individuales) no aparece en Expansión (2026); el artículo da 9,73 M y 4,64 M al cierre de 2025, con datos de la AMIS, y esas son las que usa la lámina. En Brasil, el 71% es de vínculos, no de personas. Sofía (México) no entra porque ya está en la lámina 14. Las cifras de Alice, Sami y NEXT son declaradas por las empresas. Betterfly cuenta como evidencia en contra.
