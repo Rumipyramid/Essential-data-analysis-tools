@@ -38,18 +38,7 @@ Va después de «Qué queda por investigar en campo» y antes de Referencias. Es
 - Remate abajo a la izquierda, bajo el vértice: recuadro gris muy claro (#F3F4FA) con borde izquierdo rojo de 4 px, igual a los recuadros de remate del deck. Arriba, en rojo y mayúsculas pequeñas, «PARA CONVERSAR»; debajo: «Qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.»
 - Sin pie de fuentes. Footer y numeración iguales al resto: «31 / 33».
 
-3) PRIVACIDAD (prioridad máxima)
-a. Lámina «Mapfre»: dos capturas muestran «¡Hola! Lyndsay», nombre real de una entrevistada. Tápalo con un rectángulo del color del encabezado o reemplázalo por «¡Hola! July».
-b. Lámina «Pacífico»: las capturas muestran «Hola, Alejandro» y «¡Hola, Alejandro!». Tápalos igual o reemplázalos por «Hola, July».
-c. Lámina «Lo digital ya funciona pero fuera de la app» (hoy 24): reemplaza «Silvi» y «Sil» por «Mujer, 40», y «Lili» por «Mujer, 45», en el texto, las citas y las atribuciones.
-d. Lámina «Resuelven fuera de la app» (hoy 25): en la leyenda, «Lili, 38» → «Mujer, 45»; «Sil, 36» → «Mujer, 40»; «Frank, 47» → «Hombre, 47», con un comentario VERIFICAR: «la lámina dice n = 2 y el análisis registra dos entrevistas; confirmar si hubo una tercera».
-e. Atribuciones de las citas en «Resuelven fuera de la app»:
-   · «Siento que alguien respondiendo…» (choque por WhatsApp) → Mujer, 40.
-   · «Lo pago mediante mi banco…» → Mujer, 40.
-   · «Esa [la de RIMAC] sí entro sin obligación…» (sorteos) → Mujer, 45.
-f. Lámina «La Positiva»: «(Mujer, 38)» → «(Mujer, 40)».
-
-4) DATOS QUE HAY QUE CORREGIR
+3) DATOS QUE HAY QUE CORREGIR
 a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (IDH):
    · Actualiza el IDH a los datos de 2023 (PNUD, 2025) y vuelve a ubicar los puntos en el eje horizontal con estos valores: Ecuador 0,777 · Brasil 0,786 · Colombia 0,788 · México 0,789 · Perú 0,794 · Uruguay 0,862 · Chile 0,878. Perú queda a la derecha de su grupo, y Brasil dentro del rango del grupo.
    · Tabla, fila «Penetración / IDH»: comparables «1,9%–3,1% PBI · IDH 0,78–0,79»; maduros «4,5%–9,0% PBI · IDH 0,88 (Chile)».
@@ -84,18 +73,18 @@ l. «Señales del futuro digital en el Perú»:
    · Comentario VERIFICAR en la referencia El Peruano (2026d): la nota del ENFEN que verificamos es del 30 de noviembre de 2026 (elperuano.pe/noticia/310031), no del 18 de diciembre.
 m. «Qué queda por investigar en campo»: en el pie, «RIMAC (2026)» → «RIMAC (2026a)».
 
-5) CALIFICACIÓN EN TIENDA PARA MAPFRE Y PACÍFICO
+4) CALIFICACIÓN EN TIENDA PARA MAPFRE Y PACÍFICO
 En la franja «OTROS CANALES» de cada una, agrega un bloque con etiqueta «EN LA TIENDA», igual al de La Positiva:
 - Mapfre: «La app tiene una calificación de 4,5 sobre 5 en App Store Perú, con 1.147 opiniones. (Apple, 2026)»
 - Pacífico: «Mi Espacio Pacífico tiene una calificación de 3,0 sobre 5 en App Store Perú, con 479 opiniones. (Apple, 2026)»
 Agrega «Apple (2026)» al pie de ambas láminas.
 
-6) AGENDA Y PORTADA
+5) AGENDA Y PORTADA
 - Portada: «BENCHMARK LATINOAMÉRICA · NOVIEMBRE DE 2026» → «… · DICIEMBRE DE 2026».
 - Agenda 03: «Chile, Brasil, Uruguay y Argentina: escala, corredor, IA y cobro.» → «Chile, Brasil y Argentina, con referencias de fuera de la región: escala, corredor, IA y cobro.» (No hay casos uruguayos; Río Uruguay Seguros es argentina.)
 - Agenda 05: «Siete conclusiones, lo que falta investigar y señales del futuro.» → «Siete conclusiones, señales del futuro, lo que falta investigar y la decisión.» (sigue el nuevo orden del cierre)
 
-7) ERRATAS
+6) ERRATAS
 - «Operaciones complejas con IA en el back»:
   · «Valida automática de características» → «Valida automáticamente características».
   · «(een WhatsApp» → «(en WhatsApp».
@@ -114,16 +103,4 @@ Agrega «Apple (2026)» al pie de ambas láminas.
 - «Resuelven fuera de la app»:
   · «Las aplicaciones se usa» → «Las aplicaciones se usan».
   · «n =2» → «n = 2».
-
-8) REFERENCIAS
-a. Agrega, en orden alfabético:
-   Apple. (2026). App Store Perú [Fichas de App Mapfre Perú y Mi Espacio Pacífico, consultadas el 21 de diciembre de 2026].
-   Axios. (2026, 24 de marzo). Retailers split on AI checkout options amid mixed results.
-   Programa de las Naciones Unidas para el Desarrollo. (2025). Human Development Report 2025: A matter of choice: People and possibilities in the age of AI.
-   RIMAC. (2026b). Back to Basics: fuerza de ventas de Vida Individual [Documento de proyecto no publicado].
-b. Cambia «RIMAC. (2026). Cliente digital RIMAC: radiografía… USO INTERNO.» por «RIMAC. (2026a). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada].» Sin «USO INTERNO».
-c. Quita: Programa de las Naciones Unidas para el Desarrollo (2024), Revista Economía (2023) y Mapfre (2025). Ya ninguna lámina las cita.
-d. Estas entradas tienen un texto provisional entre corchetes. Déjalas, pero con un comentario VERIFICAR para completar el título real: Artemis (2026), Congreso de la República del Perú (2024), El Peruano (2026b), Perú21 (2026), LoJack México (2026), Instituto Nacional de Estadística e Informática (2025b), Tran et al. (2023).
-e. Reparte la lista en partes iguales entre «Referencias (1/2)» y «(2/2)». Hoy la segunda queda casi vacía.
-f. Busca en todo el deck el texto «USO INTERNO» y quítalo.
 ```
