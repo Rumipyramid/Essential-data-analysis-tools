@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 21 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31. Por último, la lámina «Qué queda por investigar en campo» (36) se rehízo con ocho preguntas ancladas en datos del benchmark y de RIMAC. La revisión de diciembre, sobre el deck de 32 láminas, suma tres láminas (RIMAC frente al benchmark, la matriz de clústeres y KPI, y el cono de olas) y lleva el deck a 35; ver la sección «Revisión de diciembre».
+Lista actualizada al 21 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31. Por último, la lámina «Qué queda por investigar en campo» (36) se rehízo con ocho preguntas ancladas en datos del benchmark y de RIMAC. La revisión de diciembre, sobre el deck de 32 láminas, suma una sola lámina (31, Siguientes pasos, con el cono de olas) y lleva el deck a 33; ver la sección «Revisión de diciembre».
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -22,7 +22,7 @@ American Medical Association. (2025). *AMA survey indicates prior authorization 
 
 APESEG. (2023). *Construyamos confianza: la apuesta del Insurance Day 2023* [Resultados del estudio de BCG sobre el consumidor de seguros]. https://www.apeseg.org.pe/2023/06/construyamos-confianza-la-apuesta-del-insurance-day-2023/ **[Fuente del 67% → 21%: «el 21% de las pólizas se adquieren en línea» y «el 67% de los consumidores peruanos prefiere utilizar canales digitales para… obtener cotizaciones». El estudio de BCG es una encuesta en línea a 480 clientes de seguros en Perú con ingresos del hogar desde S/ 3.000, abril 2023; no es representativo de todos los peruanos]**
 
-Apple. (2026). *App Store Perú* [Fichas de App RIMAC, App Mapfre Perú, Mi Espacio Pacífico y La Positiva Seguros, consultadas el 21 de diciembre de 2026]. https://apps.apple.com/pe/ **[NUEVA: lámina RIMAC y franjas «En la tienda». Verificado con la API de búsqueda de iTunes (país PE): RIMAC 4,67 con 29.927 opiniones; Mapfre Perú 4,50 con 1.147; Mi Espacio Pacífico 2,97 con 479; La Positiva 2,21 con 103. Solo App Store; no incluye Google Play]**
+Apple. (2026). *App Store Perú* [Fichas de App RIMAC, App Mapfre Perú, Mi Espacio Pacífico y La Positiva Seguros, consultadas el 21 de diciembre de 2026]. https://apps.apple.com/pe/ **[NUEVA: franjas «En la tienda» de Mapfre y Pacífico. Verificado con la API de búsqueda de iTunes (país PE): RIMAC 4,67 con 29.927 opiniones; Mapfre Perú 4,50 con 1.147; Mi Espacio Pacífico 2,97 con 479; La Positiva 2,21 con 103. Solo App Store; no incluye Google Play]**
 
 Artemis. (2026). [Bono o seguro paramétrico citado en la lámina de microseguros]. **[VERIFICAR: título, fecha y URL]**
 
@@ -357,7 +357,7 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 35. **Lámina 36 · Qué queda por investigar en campo:** se rehízo con ocho preguntas, cada una con una hipótesis, un dato que ya tenemos y lo que decide. Salen cuatro preguntas de la versión anterior: la última emergencia de salud, los grupos donde ya paga una cuota, las creencias que frenan el seguro y por qué pagar con la billetera no lleva a asegurarse. En la revisión posterior salen también la de los mayores (INEI, 2026; Burgdorf et al., 2023) y la de las alertas del Niño (El Peruano, 2026f), que se responden mejor con una prueba que en campo; entran «¿Qué lleva a registrarse a quien nunca tuvo un siniestro?», «¿Por qué revisa la cuota en la app, pero la paga en su banco?» y «¿Qué lo hace abandonar la cotización del seguro vehicular?». Las tres fuentes siguen en la lista porque otras láminas las citan. Con ellas dejan de citarse en esa lámina Banco Mundial (2025), SBS (2023), Gestión (2026b), RIMAC (2026a) y Orozco y Morales (2022); las cuatro primeras siguen porque otras láminas las citan.
 36. **Lámina 36 · «42% de los registros»:** la cifra de bancos y retail viene de la presentación al CEO (RIMAC, 2026b). Con la tabla de canales de la radiografía, 1.297.008 de 2.948.586 registros da 44,0%; la diferencia puede venir de otro corte o de otro total. La lámina 36 usa 44%, a pedido del equipo; la conclusión 02 todavía dice 42%. «1 de cada 4» redondea 24,0% (EPS) y 25,5% (AMI) de dependientes registrados con siniestro. «2 de cada 3 prefiere cerrar con un asesor» es una encuesta en 18 países, no en el Perú (Capgemini y LIMRA, 2026).
 
-## Revisión de diciembre (deck de 32 láminas → 35)
+## Revisión de diciembre (deck de 32 láminas → 33)
 
 ### Letras de RIMAC en el deck
 
@@ -372,11 +372,10 @@ El deck en Figma solo cita dos documentos internos de RIMAC, así que lleva letr
 
 Se quita «USO INTERNO» de todas las láminas y referencias.
 
-### Láminas nuevas y sus fuentes
+### Lámina nueva y sus fuentes
 
-- **21 · RIMAC frente al benchmark:** RIMAC (2026b en esta lista) y Apple (2026).
-- **28 · Los clústeres frente a los KPI de RIMAC:** remite a las fuentes de cada lámina de clúster; no agrega referencias.
-- **33 · Siguientes pasos (cono de olas):** sin fuentes; la ola 1 es la prioridad ya definida por el equipo.
+- **31 · Siguientes pasos (cono de olas):** sin fuentes; la ola 1 es la prioridad ya definida por el equipo.
+- Las láminas «RIMAC frente al benchmark» y «Los clústeres frente a los KPI de RIMAC» se armaron como propuesta, pero no entran al deck. Sus archivos quedan en el repositorio. Por eso Apple (2026) se cita solo en las franjas «En la tienda» de Mapfre y Pacífico.
 
 ### Discrepancias detectadas en la revisión
 

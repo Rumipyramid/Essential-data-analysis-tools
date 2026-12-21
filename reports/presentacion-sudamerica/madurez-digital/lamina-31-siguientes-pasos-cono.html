@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siguientes pasos · cono de olas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280; --line:#DCDFEA; --body:#2E3540;
+    --lav:#EEF0FA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:#fff;overflow:hidden}
+  .eyebrow{position:absolute;left:128px;top:96px;font-size:17px;font-weight:700;letter-spacing:2.6px;color:var(--red)}
+  h1{position:absolute;left:128px;top:120px;font:700 56px/1.12 Poppins,sans-serif;letter-spacing:-1.3px;white-space:nowrap}
+  .sub{position:absolute;left:128px;top:200px;font-size:23px;line-height:1.35;color:var(--body)}
+
+  /* Encabezados de ola */
+  .wh{position:absolute;top:286px;padding-top:14px;border-top:3px solid var(--line)}
+  .wh.on{border-top-color:var(--red)}
+  .wh .n{font-size:14px;font-weight:800;letter-spacing:1.6px;color:var(--gray)}
+  .wh.on .n{color:var(--red)}
+  .wh .row{display:flex;align-items:center;gap:14px;margin-top:4px}
+  .wh .t{font:700 28px/1.1 Poppins,sans-serif;letter-spacing:-.4px}
+  .wh.off .t{color:#4A5170}
+  .pill{font-size:12.5px;font-weight:800;letter-spacing:1.4px;padding:6px 12px 5px;border-radius:999px;white-space:nowrap}
+  .pill.on{background:var(--red);color:#fff}
+  .pill.off{background:var(--lav);color:var(--navy)}
+
+  /* Cono */
+  .cone{position:absolute;left:0;top:0}
+  .cards{position:absolute;left:712px;top:571px;display:flex;flex-direction:column;gap:9px}
+  .card{display:flex;align-items:center;gap:12px;background:#fff;border-radius:10px;padding:10px 18px 10px 14px;
+        font:600 17px/1.2 Poppins,sans-serif;color:var(--ink);box-shadow:0 6px 18px rgba(120,0,20,.18);white-space:nowrap}
+  .card i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--red);position:relative}
+  .card i::after{content:"";position:absolute;left:6px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2.4px 2.4px 0;transform:rotate(45deg)}
+  .q{position:absolute;font:700 150px/1 Poppins,sans-serif;transform:translate(-50%,-50%)}
+
+  /* Remate */
+  .talk{position:absolute;left:128px;top:806px;width:560px;background:#F3F4FA;border-left:4px solid var(--red);
+        padding:16px 22px 17px;font-size:20px;line-height:1.4;color:var(--ink)}
+  .talk b{display:block;font-size:13px;font-weight:800;letter-spacing:1.8px;color:var(--red);margin-bottom:4px}
+
+  .foot{position:absolute;left:128px;top:1002px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
+  .foot img{width:132px;height:auto}
+  .foot .sp{width:1px;height:28px;background:var(--line)}
+  .pg{position:absolute;right:128px;top:1006px;font-size:15px;color:var(--gray);font-weight:500}
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="eyebrow">SIGUIENTES PASOS</div>
+  <h1>La primera ola ya está en marcha; ¿qué viene después?</h1>
+  <div class="sub">Tres olas de trabajo. La primera la conocemos; las otras dos son las que tenemos que decidir.</div>
+
+  <!-- Encabezados alineados con cada ola -->
+  <div class="wh on"  style="left:712px;width:376px"><div class="n">01</div><div class="row"><span class="t">Ola 1</span><span class="pill on">EN MARCHA</span></div></div>
+  <div class="wh off" style="left:1124px;width:344px"><div class="n">02</div><div class="row"><span class="t">Ola 2</span><span class="pill off">POR DECIDIR</span></div></div>
+  <div class="wh off" style="left:1504px;width:288px"><div class="n">03</div><div class="row"><span class="t">Ola 3</span><span class="pill off">POR DECIDIR</span></div></div>
+
+  <svg class="cone" width="1920" height="1080" viewBox="0 0 1920 1080" role="img"
+       aria-label="Cono que nace hoy y se abre en tres olas: la primera encendida, con tres frentes de trabajo; la segunda y la tercera, con un signo de interrogación">
+    <defs>
+      <!-- Silueta del cono: vértice en HOY, boca en arco -->
+      <clipPath id="cone"><path d="M128 640 L1760 392 Q1812 640 1760 888 Z"/></clipPath>
+      <linearGradient id="w1" x1="128" x2="1110" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#C8001F"/><stop offset=".55" stop-color="#F7052D"/><stop offset="1" stop-color="#FF4A67"/>
+      </linearGradient>
+      <linearGradient id="w2" x1="1090" x2="1480" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#DCE0F3"/><stop offset="1" stop-color="#E7E9F6"/>
+      </linearGradient>
+      <linearGradient id="w3" x1="1470" x2="1800" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#EEF0F9"/><stop offset="1" stop-color="#F6F7FB"/>
+      </linearGradient>
+    </defs>
+
+    <g clip-path="url(#cone)">
+      <!-- Ola 3 (fondo) -->
+      <rect x="0" y="300" width="1920" height="700" fill="url(#w3)"/>
+      <!-- Ola 2 -->
+      <path d="M0 300 H1460 Q1520 640 1460 980 H0 Z" fill="url(#w2)"/>
+      <!-- Ola 1 -->
+      <path d="M0 300 H1080 Q1140 640 1080 980 H0 Z" fill="url(#w1)"/>
+
+      <!-- Ondas internas de la ola 1 -->
+      <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2">
+        <path d="M420 300 Q480 640 420 980"/>
+        <path d="M640 300 Q700 640 640 980"/>
+        <path d="M860 300 Q920 640 860 980" stroke-opacity=".12"/>
+      </g>
+      <!-- Ondas punteadas: lo que aún no se define -->
+      <g fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round">
+        <path d="M1270 300 Q1330 640 1270 980" stroke-opacity=".9"/>
+        <path d="M1640 300 Q1700 640 1640 980" stroke-opacity=".9"/>
+      </g>
+
+      <!-- Frentes de ola -->
+      <path d="M1080 300 Q1140 640 1080 980" fill="none" stroke="#fff" stroke-width="7"/>
+      <path d="M1460 300 Q1520 640 1460 980" fill="none" stroke="#fff" stroke-width="7"/>
+    </g>
+
+    <!-- Contorno muy tenue de las olas por decidir -->
+    <path d="M1105 491 L1760 392 Q1812 640 1760 888 L1105 789" fill="none" stroke="#C9CEE6" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+    <!-- Vértice: HOY -->
+    <circle cx="128" cy="640" r="16" fill="#F7052D" fill-opacity=".14"/>
+    <circle cx="128" cy="640" r="7" fill="#0B1620"/>
+    <text x="128" y="690" font-family="Figtree, sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#0B1620">HOY</text>
+  </svg>
+
+  <!-- Ola 1: lo que ya se trabaja -->
+  <div class="cards">
+    <div class="card"><i></i>Registro de dependientes</div>
+    <div class="card"><i></i>Registro de clientes sin siniestro</div>
+    <div class="card"><i></i>Venta en la app y la web</div>
+  </div>
+
+  <!-- Olas 2 y 3: por decidir -->
+  <div class="q" style="left:1296px;top:648px;color:#8C94C4">?</div>
+  <div class="q" style="left:1636px;top:648px;color:#BCC1DC">?</div>
+
+  <div class="talk"><b>PARA CONVERSAR</b>Qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.</div>
+
+  <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">31 / 33</div>
+</section>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siguientes pasos · cono de olas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280; --line:#DCDFEA; --body:#2E3540;
+    --lav:#EEF0FA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:#fff;overflow:hidden}
+  .eyebrow{position:absolute;left:128px;top:96px;font-size:17px;font-weight:700;letter-spacing:2.6px;color:var(--red)}
+  h1{position:absolute;left:128px;top:120px;font:700 56px/1.12 Poppins,sans-serif;letter-spacing:-1.3px;white-space:nowrap}
+  .sub{position:absolute;left:128px;top:200px;font-size:23px;line-height:1.35;color:var(--body)}
+
+  /* Encabezados de ola */
+  .wh{position:absolute;top:286px;padding-top:14px;border-top:3px solid var(--line)}
+  .wh.on{border-top-color:var(--red)}
+  .wh .n{font-size:14px;font-weight:800;letter-spacing:1.6px;color:var(--gray)}
+  .wh.on .n{color:var(--red)}
+  .wh .row{display:flex;align-items:center;gap:14px;margin-top:4px}
+  .wh .t{font:700 28px/1.1 Poppins,sans-serif;letter-spacing:-.4px}
+  .wh.off .t{color:#4A5170}
+  .pill{font-size:12.5px;font-weight:800;letter-spacing:1.4px;padding:6px 12px 5px;border-radius:999px;white-space:nowrap}
+  .pill.on{background:var(--red);color:#fff}
+  .pill.off{background:var(--lav);color:var(--navy)}
+
+  /* Cono */
+  .cone{position:absolute;left:0;top:0}
+  .cards{position:absolute;left:712px;top:571px;display:flex;flex-direction:column;gap:9px}
+  .card{display:flex;align-items:center;gap:12px;background:#fff;border-radius:10px;padding:10px 18px 10px 14px;
+        font:600 17px/1.2 Poppins,sans-serif;color:var(--ink);box-shadow:0 6px 18px rgba(120,0,20,.18);white-space:nowrap}
+  .card i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--red);position:relative}
+  .card i::after{content:"";position:absolute;left:6px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2.4px 2.4px 0;transform:rotate(45deg)}
+  .q{position:absolute;font:700 150px/1 Poppins,sans-serif;transform:translate(-50%,-50%)}
+
+  /* Remate */
+  .talk{position:absolute;left:128px;top:806px;width:560px;background:#F3F4FA;border-left:4px solid var(--red);
+        padding:16px 22px 17px;font-size:20px;line-height:1.4;color:var(--ink)}
+  .talk b{display:block;font-size:13px;font-weight:800;letter-spacing:1.8px;color:var(--red);margin-bottom:4px}
+
+  .foot{position:absolute;left:128px;top:1002px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
+  .foot img{width:132px;height:auto}
+  .foot .sp{width:1px;height:28px;background:var(--line)}
+  .pg{position:absolute;right:128px;top:1006px;font-size:15px;color:var(--gray);font-weight:500}
+</style>
+</head>
+<body>
+<section class="slide">
+  <div class="eyebrow">SIGUIENTES PASOS</div>
+  <h1>La primera ola ya está en marcha; ¿qué viene después?</h1>
+  <div class="sub">Tres olas de trabajo. La primera la conocemos; las otras dos son las que tenemos que decidir.</div>
+
+  <!-- Encabezados alineados con cada ola -->
+  <div class="wh on"  style="left:712px;width:376px"><div class="n">01</div><div class="row"><span class="t">Ola 1</span><span class="pill on">EN MARCHA</span></div></div>
+  <div class="wh off" style="left:1124px;width:344px"><div class="n">02</div><div class="row"><span class="t">Ola 2</span><span class="pill off">POR DECIDIR</span></div></div>
+  <div class="wh off" style="left:1504px;width:288px"><div class="n">03</div><div class="row"><span class="t">Ola 3</span><span class="pill off">POR DECIDIR</span></div></div>
+
+  <svg class="cone" width="1920" height="1080" viewBox="0 0 1920 1080" role="img"
+       aria-label="Cono que nace hoy y se abre en tres olas: la primera encendida, con tres frentes de trabajo; la segunda y la tercera, con un signo de interrogación">
+    <defs>
+      <!-- Silueta del cono: vértice en HOY, boca en arco -->
+      <clipPath id="cone"><path d="M128 640 L1760 392 Q1812 640 1760 888 Z"/></clipPath>
+      <linearGradient id="w1" x1="128" x2="1110" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#C8001F"/><stop offset=".55" stop-color="#F7052D"/><stop offset="1" stop-color="#FF4A67"/>
+      </linearGradient>
+      <linearGradient id="w2" x1="1090" x2="1480" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#DCE0F3"/><stop offset="1" stop-color="#E7E9F6"/>
+      </linearGradient>
+      <linearGradient id="w3" x1="1470" x2="1800" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#EEF0F9"/><stop offset="1" stop-color="#F6F7FB"/>
+      </linearGradient>
+    </defs>
+
+    <g clip-path="url(#cone)">
+      <!-- Ola 3 (fondo) -->
+      <rect x="0" y="300" width="1920" height="700" fill="url(#w3)"/>
+      <!-- Ola 2 -->
+      <path d="M0 300 H1460 Q1520 640 1460 980 H0 Z" fill="url(#w2)"/>
+      <!-- Ola 1 -->
+      <path d="M0 300 H1080 Q1140 640 1080 980 H0 Z" fill="url(#w1)"/>
+
+      <!-- Ondas internas de la ola 1 -->
+      <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2">
+        <path d="M420 300 Q480 640 420 980"/>
+        <path d="M640 300 Q700 640 640 980"/>
+        <path d="M860 300 Q920 640 860 980" stroke-opacity=".12"/>
+      </g>
+      <!-- Ondas punteadas: lo que aún no se define -->
+      <g fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round">
+        <path d="M1270 300 Q1330 640 1270 980" stroke-opacity=".9"/>
+        <path d="M1640 300 Q1700 640 1640 980" stroke-opacity=".9"/>
+      </g>
+
+      <!-- Frentes de ola -->
+      <path d="M1080 300 Q1140 640 1080 980" fill="none" stroke="#fff" stroke-width="7"/>
+      <path d="M1460 300 Q1520 640 1460 980" fill="none" stroke="#fff" stroke-width="7"/>
+    </g>
+
+    <!-- Contorno muy tenue de las olas por decidir -->
+    <path d="M1105 491 L1760 392 Q1812 640 1760 888 L1105 789" fill="none" stroke="#C9CEE6" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+    <!-- Vértice: HOY -->
+    <circle cx="128" cy="640" r="16" fill="#F7052D" fill-opacity=".14"/>
+    <circle cx="128" cy="640" r="7" fill="#0B1620"/>
+    <text x="128" y="690" font-family="Figtree, sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#0B1620">HOY</text>
+  </svg>
+
+  <!-- Ola 1: lo que ya se trabaja -->
+  <div class="cards">
+    <div class="card"><i></i>Registro de dependientes</div>
+    <div class="card"><i></i>Registro de clientes sin siniestro</div>
+    <div class="card"><i></i>Venta en la app y la web</div>
+  </div>
+
+  <!-- Olas 2 y 3: por decidir -->
+  <div class="q" style="left:1296px;top:648px;color:#8C94C4">?</div>
+  <div class="q" style="left:1636px;top:648px;color:#BCC1DC">?</div>
+
+  <div class="talk"><b>PARA CONVERSAR</b>Qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.</div>
+
+  <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">31 / 33</div>
+</section>
+</body>
+</html>
