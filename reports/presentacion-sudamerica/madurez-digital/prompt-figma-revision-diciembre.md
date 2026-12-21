@@ -1,18 +1,19 @@
 # Prompt para Claude con Figma · revisión de diciembre de 2026
 
-Copia el bloque completo y adjunta las dos imágenes de referencia:
+Copia el bloque completo y adjunta las tres imágenes de referencia:
 
 - `lamina-31-siguientes-pasos-cono.png`: la lámina nueva del cono.
 - `lamina-04-idh-revisada.png`: la lámina 4 con el gráfico rehecho.
+- `lamina-02-agenda-objetivos.png`: la agenda con los tres objetivos.
 
 ```text
-Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Perú y LATAM» (benchmark de cómo capturan valor las aseguradoras en ecosistemas digitales de LATAM; CoE de Experiencia – Behavioral Design, RIMAC). Hoy tiene 32 láminas. Una revisión encontró errores, suma una lámina nueva (la del cono de olas) y propone una nueva versión de la lámina 4, que va al final para compararla. Aplica todo lo que sigue.
+Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Perú y LATAM» (benchmark de cómo capturan valor las aseguradoras en ecosistemas digitales de LATAM; CoE de Experiencia – Behavioral Design, RIMAC). Hoy tiene 32 láminas. Una revisión encontró errores, suma una lámina nueva (la del cono de olas) y propone nuevas versiones de la agenda y de la lámina 4, que van al final para compararlas. Aplica todo lo que sigue.
 
 REGLAS
 - No inventes datos. Cada cifra lleva (autor, año). Si algo no se puede verificar, deja un comentario de Figma «VERIFICAR» con el motivo, en vez de inventar.
 - Respeta el sistema visual del deck: tipografías, colores, grilla, pie de fuentes y footer.
 - No cambies los títulos de las láminas existentes, salvo donde lo pido abajo.
-- No crees ninguna lámina nueva fuera de la del cono (punto 2) y la nueva versión de la lámina 4 (punto 3a).
+- No crees ninguna lámina nueva fuera de la del cono (punto 2) y las nuevas versiones de la lámina 4 (punto 3a) y de la agenda (punto 5).
 - Antes de borrar algo, ocúltalo o muévelo a una página «Descartes».
 - Al terminar, dame un registro de cambios: lámina (por título) → qué cambiaste → qué quedó pendiente.
 
@@ -62,8 +63,7 @@ Agrega «Apple (2026)» al pie de ambas láminas.
 
 5) AGENDA Y PORTADA
 - Portada: «BENCHMARK LATINOAMÉRICA · NOVIEMBRE DE 2026» → «… · DICIEMBRE DE 2026».
-- Agenda 03: «Chile, Brasil, Uruguay y Argentina: escala, corredor, IA y cobro.» → «Chile, Brasil y Argentina, con referencias de fuera de la región: escala, corredor, IA y cobro.» (No hay casos uruguayos; Río Uruguay Seguros es argentina.)
-- Agenda 05: «Siete conclusiones, lo que falta investigar y señales del futuro.» → «Siete conclusiones, señales del futuro, lo que falta investigar y la decisión.» (sigue el nuevo orden del cierre)
+- Agenda: NO modifiques la agenda actual. Crea una lámina nueva AL FINAL del deck, junto a la nueva versión de la lámina 4, con la nueva agenda según la imagen de referencia adjunta (lamina-02-agenda-objetivos.png): a la izquierda, las cinco secciones; a la derecha, un panel lavanda con los tres objetivos de la presentación (Señales, Conducta y Decisión) y las secciones que responden a cada uno. Copia la composición y los textos tal como están en la imagen. Dale todo lo que le corresponde como lámina 2 (mismo fondo, título, footer y logo; sin número de página, como la agenda actual). La nueva agenda ya trae dos correcciones: en 03 sale Uruguay (no hay casos uruguayos; Río Uruguay Seguros es argentina) y en 05 sigue el nuevo orden del cierre.
 
 6) ERRATAS
 - «Operaciones complejas con IA en el back»:

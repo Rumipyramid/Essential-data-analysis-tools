@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda y objetivos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0B1620;--red:#F7052D;--navy:#2B3A8C;--gray:#6B7280;--line:#DCDFEA;--body:#2E3540;--lav:#EEF0FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:#fff;overflow:hidden}
+  h1{position:absolute;left:128px;top:132px;font:600 76px/1 Poppins,sans-serif;letter-spacing:-1.5px}
+
+  /* Agenda */
+  .ag{position:absolute;left:128px;top:262px;width:900px}
+  .it{border-top:1.5px solid var(--line);padding:16px 0 22px}
+  .it .n{font-size:15px;font-weight:800;color:var(--red);letter-spacing:.6px}
+  .it h2{margin-top:4px;font:700 34px/1.15 Poppins,sans-serif;letter-spacing:-.6px}
+  .it p{margin-top:8px;font-size:19px;line-height:1.35;color:var(--body)}
+
+  /* Objetivos */
+  .obj{position:absolute;left:1128px;top:132px;width:664px;height:810px;background:var(--lav);padding:48px 52px}
+  .obj .eb{font-size:15px;font-weight:800;letter-spacing:2.4px;color:var(--red)}
+  .obj .lead{margin-top:10px;font:600 30px/1.2 Poppins,sans-serif;letter-spacing:-.5px}
+  .o{margin-top:46px;display:grid;grid-template-columns:58px 1fr;column-gap:8px;padding-top:26px;border-top:1.5px solid #D3D7EA}
+  .o:first-of-type{margin-top:44px}
+  .o .k{font:700 46px/1 Poppins,sans-serif;color:var(--red)}
+  .o h3{font-size:14px;font-weight:800;letter-spacing:1.8px;color:var(--navy)}
+  .o p{margin-top:7px;font-size:20.5px;line-height:1.38;color:var(--ink)}
+  .o .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+  .o .tags span{font-size:13px;font-weight:700;letter-spacing:.6px;color:var(--body);background:#fff;border-radius:999px;padding:5px 12px}
+
+  .foot{position:absolute;left:128px;top:1002px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
+  .foot img{width:132px;height:auto}
+  .foot .sp{width:1px;height:28px;background:var(--line)}
+</style>
+</head>
+<body>
+<section class="slide">
+  <h1>Agenda</h1>
+
+  <div class="ag">
+    <div class="it"><div class="n">01</div><h2>¿Dónde está Perú?</h2><p>Penetración, IDH y hábitos digitales frente a la región.</p></div>
+    <div class="it"><div class="n">02</div><h2>Soluciones en países similares a Perú</h2><p>Cinco clústeres con casos de mercados parecidos a Perú.</p></div>
+    <div class="it"><div class="n">03</div><h2>Lo que sucede en el horizonte</h2><p>Chile, Brasil y Argentina, con referencias de fuera de la región: escala, corredor, IA y cobro.</p></div>
+    <div class="it"><div class="n">04</div><h2>Aseguradoras y asegurados peruanos</h2><p>Mapfre, Pacífico y La Positiva, y la voz de dos usuarias.</p></div>
+    <div class="it"><div class="n">05</div><h2>Síntesis del benchmark</h2><p>Siete conclusiones, señales del futuro, lo que falta investigar y la decisión.</p></div>
+  </div>
+
+  <aside class="obj">
+    <div class="eb">OBJETIVOS DE LA PRESENTACIÓN</div>
+    <div class="lead">Tres cosas que queremos lograr hoy</div>
+
+    <div class="o"><div class="k">1</div><div>
+      <h3>SEÑALES</h3>
+      <p>Mostrar señales y patrones de la región que abren oportunidades para el Perú.</p>
+      <div class="tags"><span>01 Perú</span><span>02 Países similares</span><span>03 Horizonte</span></div>
+    </div></div>
+
+    <div class="o"><div class="k">2</div><div>
+      <h3>CONDUCTA</h3>
+      <p>Contrastar lo que hacen las aseguradoras con cómo se comportan las personas, y perfilar oportunidades para capitalizar esa conducta a través del diseño.</p>
+      <div class="tags"><span>01 Hábitos</span><span>04 Asegurados peruanos</span></div>
+    </div></div>
+
+    <div class="o"><div class="k">3</div><div>
+      <h3>DECISIÓN</h3>
+      <p>Dar insumos para que las áreas tomen decisiones y definan prioridades para 2027 en adelante.</p>
+      <div class="tags"><span>05 Síntesis y siguientes pasos</span></div>
+    </div></div>
+  </aside>
+
+  <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+</section>
+</body>
+</html>
