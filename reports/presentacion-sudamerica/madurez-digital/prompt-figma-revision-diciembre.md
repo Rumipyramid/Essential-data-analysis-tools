@@ -6,13 +6,13 @@ Copia el bloque completo y adjunta las dos imágenes de referencia:
 - `lamina-04-idh-revisada.png`: la lámina 4 con el gráfico rehecho.
 
 ```text
-Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Perú y LATAM» (benchmark de cómo capturan valor las aseguradoras en ecosistemas digitales de LATAM; CoE de Experiencia – Behavioral Design, RIMAC). Hoy tiene 32 láminas. Una revisión encontró errores y suma una sola lámina nueva: la del cono de olas. Aplica todo lo que sigue.
+Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Perú y LATAM» (benchmark de cómo capturan valor las aseguradoras en ecosistemas digitales de LATAM; CoE de Experiencia – Behavioral Design, RIMAC). Hoy tiene 32 láminas. Una revisión encontró errores, suma una lámina nueva (la del cono de olas) y propone una nueva versión de la lámina 4, que va al final para compararla. Aplica todo lo que sigue.
 
 REGLAS
 - No inventes datos. Cada cifra lleva (autor, año). Si algo no se puede verificar, deja un comentario de Figma «VERIFICAR» con el motivo, en vez de inventar.
 - Respeta el sistema visual del deck: tipografías, colores, grilla, pie de fuentes y footer.
 - No cambies los títulos de las láminas existentes, salvo donde lo pido abajo.
-- No crees ninguna lámina nueva fuera de la del cono (punto 2).
+- No crees ninguna lámina nueva fuera de la del cono (punto 2) y la nueva versión de la lámina 4 (punto 3a).
 - Antes de borrar algo, ocúltalo o muévelo a una página «Descartes».
 - Al terminar, dame un registro de cambios: lámina (por título) → qué cambiaste → qué quedó pendiente.
 
@@ -25,7 +25,7 @@ Se mantienen las 32 láminas actuales, con dos cambios:
 Créala de acuerdo con la imagen de referencia adjunta (lamina-31-siguientes-pasos-cono.png). Va después de «Qué queda por investigar en campo» y antes de Referencias. Copia la composición, los colores y los textos tal como están en la imagen, y usa los componentes del deck para el antetítulo, el título, el footer y la numeración («31 / 33»).
 
 3) DATOS QUE HAY QUE CORREGIR
-a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (lámina 4): rehazla de acuerdo con la imagen de referencia adjunta (lamina-04-idh-revisada.png). Copia el gráfico, la tabla, la nota, los textos y el pie tal como están en la imagen; reemplazan a los actuales. Usa los componentes del deck para el título, el footer y la numeración («04 / 33»).
+a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (lámina 4): NO modifiques la lámina 4 actual. Crea una lámina nueva AL FINAL del deck, después de Referencias, con la nueva versión de la lámina 4 según la imagen de referencia adjunta (lamina-04-idh-revisada.png). Copia el gráfico, la tabla, la nota, los textos y el pie tal como están en la imagen. Dale todo lo que le corresponde como lámina 4: el mismo título, el mismo fondo y los mismos componentes del deck (título, footer y logo), y la numeración «04 / 33», no la de su posición al final. Así puedo comparar las dos versiones y reemplazar la actual cuando lo decida.
    · Deja un comentario VERIFICAR en el «9,0%» de la tabla (mercados maduros): ninguna fuente de la lámina lo sostiene.
    · Como ahora hay dos fuentes del PNUD de 2026, en «Entrar en las nuevas dinámicas colectivas» cambia «PNUD (2026)» por «PNUD (2026a)» en el pie (diagnóstico de microseguros).
 b. «Vender en ecosistemas de terceros»: en el pie, «Gestión (2026a, 2026b)» → «Gestión (2026a)». En la síntesis, «En Perú, Yape Pacífico vende y gestiona por Yape» → «En Perú, Pacífico vende y gestiona dentro de Yape».
