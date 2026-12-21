@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31. Por último, la lámina «Qué queda por investigar en campo» (36) se rehízo con ocho preguntas ancladas en datos del benchmark y de RIMAC.
+Lista actualizada al 21 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31. Por último, la lámina «Qué queda por investigar en campo» (36) se rehízo con ocho preguntas ancladas en datos del benchmark y de RIMAC. La revisión de diciembre, sobre el deck de 32 láminas, suma tres láminas (RIMAC frente al benchmark, la matriz de clústeres y KPI, y el cono de olas) y lleva el deck a 35; ver la sección «Revisión de diciembre».
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -22,9 +22,13 @@ American Medical Association. (2025). *AMA survey indicates prior authorization 
 
 APESEG. (2023). *Construyamos confianza: la apuesta del Insurance Day 2023* [Resultados del estudio de BCG sobre el consumidor de seguros]. https://www.apeseg.org.pe/2023/06/construyamos-confianza-la-apuesta-del-insurance-day-2023/ **[Fuente del 67% → 21%: «el 21% de las pólizas se adquieren en línea» y «el 67% de los consumidores peruanos prefiere utilizar canales digitales para… obtener cotizaciones». El estudio de BCG es una encuesta en línea a 480 clientes de seguros en Perú con ingresos del hogar desde S/ 3.000, abril 2023; no es representativo de todos los peruanos]**
 
+Apple. (2026). *App Store Perú* [Fichas de App RIMAC, App Mapfre Perú, Mi Espacio Pacífico y La Positiva Seguros, consultadas el 21 de diciembre de 2026]. https://apps.apple.com/pe/ **[NUEVA: lámina RIMAC y franjas «En la tienda». Verificado con la API de búsqueda de iTunes (país PE): RIMAC 4,67 con 29.927 opiniones; Mapfre Perú 4,50 con 1.147; Mi Espacio Pacífico 2,97 con 479; La Positiva 2,21 con 103. Solo App Store; no incluye Google Play]**
+
 Artemis. (2026). [Bono o seguro paramétrico citado en la lámina de microseguros]. **[VERIFICAR: título, fecha y URL]**
 
 Asia Insurance Review. (2026, 1 de mayo). [Ping An: ventas con apoyo de IA en el 1T de 2026]. https://www.asiainsurancereview.com/News/View-NewsLetter-Article/id/95348/Type/eCin **[VERIFICAR: título exacto]**
+
+Axios. (2026, 24 de marzo). *Retailers split on AI checkout options amid mixed results*. https://www.axios.com/2026/03/24/ai-shopping-walmart-gap-chatgpt-gemini-checkout **[NUEVA: tarjeta de Walmart en «Señales». Verificado: el checkout de Walmart dentro de ChatGPT convertía cerca de un tercio de lo que convierte su propia web (Daniel Danker, de Walmart, a WIRED). Reemplaza a Let's Money (2026c), que no menciona a Walmart]**
 
 Bain & Company. (2022). *Canais digitais melhoram avaliação de seguradoras, aponta o NPS Prism da Bain* [Comunicado de prensa]. https://www.bain.com/pt-br/about/media-center/press-releases/south-america/2022/canais-digitais-melhoram-avaliacao-de-seguradoras-aponta-o-nps-prism-da-bain/
 
@@ -208,15 +212,13 @@ Prensa Aseguradora. (2026, 17 de noviembre). *Cartera digital Río Uruguay Segur
 
 Proactivo. (s. f.). *La Positiva desarrolla seguros para la adaptación al cambio climático*. https://proactivo.com.pe/la-positiva-desarrolla-seguros-para-la-adaptacion-al-cambio-climatico/ **[Pasa a citarse en la nueva lámina de La Positiva]**
 
-Programa de las Naciones Unidas para el Desarrollo. (2024). *Informe sobre Desarrollo Humano 2023/2024*. https://hdr.undp.org/content/human-development-report-2023-24
+Programa de las Naciones Unidas para el Desarrollo. (2025). *Human Development Report 2025: A matter of choice: People and possibilities in the age of AI*. https://hdr.undp.org/content/human-development-report-2025 **[NUEVA: reemplaza al informe 2023/2024. IDH 2023: Ecuador 0,777; Brasil 0,786; Colombia 0,788; México 0,789; Perú 0,794; Uruguay 0,862; Chile 0,878]**
 
 Programa de las Naciones Unidas para el Desarrollo. (2026). *Diagnóstico de microseguros en el Perú*. https://www.undp.org/es/peru/publicaciones/diagnostico-de-microseguros-en-el-peru
 
 Quálitas. (2025). *Integrated annual report 2024*. https://qinversionistas.qualitas.com.mx/uploads/informes/2024/anual/en/IA_Qualitas_2024_FINAL_ING.pdf
 
 Revista Apólice. (2026, 1 de octubre). *Porto automatiza 70% dos sinistros de roubo e furto*. https://revistaapolice.com.br/2026/10/porto-automatiza-70-dos-sinistros-de-roubo-e-furto/
-
-Revista Economía. (2023, 18 de mayo). *Pacífico: ahora puedes pagar tus seguros por Yape*. https://www.revistaeconomia.com/pacifico-ahora-puedes-pagar-tus-seguros-por-yape/ **[NUEVA: complemento de la lámina de Pacífico. Verificado: primas en soles por «Yapear servicios»]**
 
 RIMAC. (2026a). *Benchmark de seguros digitales* [Matriz no publicada, corte del 11 de noviembre de 2026].
 
@@ -295,6 +297,10 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Gestión (2025, 23 de junio), Gestión (2026, 25 de marzo y 12 de noviembre) y Revista Economía (2025): sostenían la inspección vehicular desde el celular, Médico 360° y los 10 consultorios en la primera versión de la lámina de La Positiva. Al usar las capturas de App Store, esas lecturas salieron. Siguen en el documento madre
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Orozco y Morales (2022), Segurísimo (OIT): sostenía la pregunta sobre creencias («el seguro llama la desgracia», Colombia) en «Qué queda por investigar en campo». Al rehacer la lámina, esa pregunta salió
+- Programa de las Naciones Unidas para el Desarrollo (2024): el IDH se actualizó a PNUD (2025)
+- Revista Economía (2023): sostenía el pago por Yape en la lámina de Pacífico; ese bloque ya no está
+- Mapfre (2025): la citaba «Equipar y potenciar corredores», pero «A Tu Lado» es de Mapfre (2026, 23 de abril)
+- Let's Money (2026c) como fuente de Walmart: la nota es sobre Pier y ChatGPT; sigue en la lista si otra lámina la cita por Pier
 - Allianz Türkiye (2025)
 - APESEG (2021)
 - CAF y SBS (2022/2023), Credicorp (2024), Moneda 170 y 197: los citaba la lámina 6 original, que se reemplaza. El «41% carece de capacidades financieras» era de la edición 2022; la edición 2026 recalcula 2022 con otra metodología (25% limitadas) y es la que usa la nueva lámina 5
@@ -350,3 +356,36 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 34. **Lámina 32 · se quitó:** «dos licencias nuevas» y la norma de productos «más ágiles y menos costosos» (Gestión, 2026c): no se halló una norma publicada. Sigue en la lista porque otras láminas la citan.
 35. **Lámina 36 · Qué queda por investigar en campo:** se rehízo con ocho preguntas, cada una con una hipótesis, un dato que ya tenemos y lo que decide. Salen cuatro preguntas de la versión anterior: la última emergencia de salud, los grupos donde ya paga una cuota, las creencias que frenan el seguro y por qué pagar con la billetera no lleva a asegurarse. En la revisión posterior salen también la de los mayores (INEI, 2026; Burgdorf et al., 2023) y la de las alertas del Niño (El Peruano, 2026f), que se responden mejor con una prueba que en campo; entran «¿Qué lleva a registrarse a quien nunca tuvo un siniestro?», «¿Por qué revisa la cuota en la app, pero la paga en su banco?» y «¿Qué lo hace abandonar la cotización del seguro vehicular?». Las tres fuentes siguen en la lista porque otras láminas las citan. Con ellas dejan de citarse en esa lámina Banco Mundial (2025), SBS (2023), Gestión (2026b), RIMAC (2026a) y Orozco y Morales (2022); las cuatro primeras siguen porque otras láminas las citan.
 36. **Lámina 36 · «42% de los registros»:** la cifra de bancos y retail viene de la presentación al CEO (RIMAC, 2026b). Con la tabla de canales de la radiografía, 1.297.008 de 2.948.586 registros da 44,0%; la diferencia puede venir de otro corte o de otro total. La lámina 36 usa 44%, a pedido del equipo; la conclusión 02 todavía dice 42%. «1 de cada 4» redondea 24,0% (EPS) y 25,5% (AMI) de dependientes registrados con siniestro. «2 de cada 3 prefiere cerrar con un asesor» es una encuesta en 18 países, no en el Perú (Capgemini y LIMRA, 2026).
+
+## Revisión de diciembre (deck de 32 láminas → 35)
+
+### Letras de RIMAC en el deck
+
+El deck en Figma solo cita dos documentos internos de RIMAC, así que lleva letras propias. En esta lista se conservan las cuatro letras:
+
+| En esta lista | En el deck | Documento |
+|---|---|---|
+| RIMAC (2026b) | RIMAC (2026a) | Radiografía del cliente digital |
+| RIMAC (2026d) | RIMAC (2026b) | Back to Basics, fuerza de ventas |
+| RIMAC (2026a) | No se cita | Matriz de benchmark |
+| RIMAC (2026c) | No se cita en la lámina Referencias | Entrevistas a dos usuarias (se citan como «Mujer, 40» y «Mujer, 45») |
+
+Se quita «USO INTERNO» de todas las láminas y referencias.
+
+### Láminas nuevas y sus fuentes
+
+- **21 · RIMAC frente al benchmark:** RIMAC (2026b en esta lista) y Apple (2026).
+- **28 · Los clústeres frente a los KPI de RIMAC:** remite a las fuentes de cada lámina de clúster; no agrega referencias.
+- **33 · Siguientes pasos (cono de olas):** sin fuentes; la ola 1 es la prioridad ya definida por el equipo.
+
+### Discrepancias detectadas en la revisión
+
+37. **Walmart («Señales»):** el deck decía «convertía tres veces menos que sus otros canales» y citaba Let's Money (2026c). La fuente correcta es Axios (2026), y la comparación es contra su propia web, no contra «sus otros canales».
+38. **Pix Automático («Procesos + pagos ágiles»):** Let's Money (2026b) confirma R$ 1.200 millones al mes en el primer año, pero no nombra a MAG Seguros ni a Tokio Marine. El texto pasa a «el sector seguros ya lo adopta».
+39. **Justos:** el encabezado decía «todos con cifra de captura de valor», pero Justos no publica cifra. Queda «2 casos · 1 con cifra».
+40. **TAPP:** «opera desde 2027» y la exigencia de Indecopi no se pudieron verificar tal como estaban. Queda: piloto en diciembre de 2026 y débito programado que «llegaría» desde 2027 (Vodanovic, 2026).
+41. **IDH:** el deck usaba el informe 2023/2024 y rangos que ya no calzan (0,76–0,78). Con PNUD (2025), Perú (0,794) queda arriba de su grupo y Brasil (0,786) dentro del rango de Colombia y México; por eso la nota dice que el IDH no explica solo la brecha de penetración. Las penetraciones (% del PBI) usan otra medida que el documento madre: VERIFICAR cuál se usa.
+42. **ENFEN («Señales»):** la nota del comunicado que se verificó es del 30 de noviembre de 2026 (elperuano.pe/noticia/310031), no del 18 de diciembre. VERIFICAR la fecha de El Peruano (2026d).
+43. **Edades de las entrevistadas:** el deck usaba 38 y 36 en una lámina, y 40 y 45 en otra. Se unifica en Mujer, 40 (choque y gripe con La Positiva) y Mujer, 45 (sorteos, seguro vehicular por el BCP). «Frank, 47» no figura en las notas de las dos entrevistas: VERIFICAR si hubo una tercera.
+44. **Conclusión 02:** pasa de 42% / 29% a 44% / 30% (1.297.008 y 883.374 de 2.948.586 registros), igual que la lámina de campo.
+45. **Mapfre, atención primaria:** «Mapfre deriva a sus centros de atención primaria» no tiene fuente en esta lista. Se quita o se marca VERIFICAR.

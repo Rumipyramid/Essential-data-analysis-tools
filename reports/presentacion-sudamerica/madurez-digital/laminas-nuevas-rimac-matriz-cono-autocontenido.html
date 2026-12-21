@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Láminas nuevas · RIMAC, matriz y cono</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1620; --red:#F7052D; --navy:#2B3A8C; --gray:#6B7280; --line:#DCDFEA; --body:#2E3540;
+    --lav:#EEF0FA; --alt:#F7F8FE;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#E9EBF2;color:var(--ink);font-family:Figtree,sans-serif}
+  .slide{position:relative;width:1920px;height:1080px;background:#fff;overflow:hidden;margin-bottom:40px}
+  .eyebrow{position:absolute;left:128px;top:96px;font-size:17px;font-weight:700;letter-spacing:2.6px;color:var(--red)}
+  h1{position:absolute;left:128px;top:120px;font:700 56px/1.12 Poppins,sans-serif;letter-spacing:-1.3px;white-space:nowrap}
+  .sub{position:absolute;left:128px;top:200px;font-size:23px;line-height:1.35;color:var(--body)}
+  .src{position:absolute;left:128px;top:950px;width:1664px;font-size:13.5px;line-height:1.4;color:var(--gray)}
+  .foot{position:absolute;left:128px;top:1002px;display:flex;align-items:center;gap:20px;font-size:16px;color:var(--gray)}
+  .foot img{width:132px;height:auto}
+  .foot .sp{width:1px;height:28px;background:var(--line)}
+  .pg{position:absolute;right:128px;top:1006px;font-size:15px;color:var(--gray);font-weight:500}
+
+  /* ---------- RIMAC ---------- */
+  .kpis{position:absolute;left:128px;top:282px;width:1664px;display:grid;grid-template-columns:repeat(3,1fr);column-gap:48px}
+  .kpi{border-top:2px solid var(--ink);padding-top:16px}
+  .kpi b{display:block;font:700 54px/1 Poppins,sans-serif;letter-spacing:-1px}
+  .kpi span{display:block;margin-top:10px;font-size:18px;line-height:1.4;color:var(--body)}
+  .cols{position:absolute;left:128px;top:478px;width:1664px;display:grid;grid-template-columns:repeat(3,1fr);column-gap:48px}
+  .col{background:var(--alt);border-top:3px solid var(--red);padding:22px 26px 24px;height:396px}
+  .col h3{font-size:13px;font-weight:800;letter-spacing:1.8px;color:var(--red)}
+  .col h4{margin-top:8px;font:600 24px/1.25 Poppins,sans-serif}
+  .col .big{margin-top:18px;font:700 44px/1 Poppins,sans-serif;letter-spacing:-.8px}
+  .col .big small{display:block;margin-top:8px;font:500 18px/1.35 Figtree,sans-serif;letter-spacing:0;color:var(--body)}
+  .col ul{list-style:none;margin-top:18px}
+  .col li{font-size:17px;line-height:1.42;padding:10px 0;border-top:1px solid var(--line)}
+  .col li b{font-weight:800}
+
+  /* ---------- MATRIZ ---------- */
+  .mx{position:absolute;left:128px;top:262px;width:1664px}
+  .mr{display:grid;grid-template-columns:56px 560px repeat(5,1fr);align-items:center;min-height:48px;border-bottom:1px solid var(--line)}
+  .mr.h{background:var(--ink);color:#fff;font-size:15px;font-weight:700;min-height:46px;border:0}
+  .mr.h div{text-align:center}
+  .mr.h div:nth-child(2){text-align:left}
+  .mr.sec{min-height:28px;border:0;font-size:12px;font-weight:800;letter-spacing:1.6px;color:var(--gray);padding-top:6px}
+  .mr .n{padding-left:18px;font-size:15px;font-weight:800;color:var(--red)}
+  .mr .t{font-size:17.5px;font-weight:700}
+  .cell{align-self:stretch;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:12.5px;line-height:1.2;color:var(--gray)}
+  .dot{display:block;margin:0 auto 3px;width:16px;height:16px;border-radius:50%}
+  .dot.f{background:var(--red)}
+  .dot.o{border:2px solid var(--red);background:#fff}
+  .mr.reg .cell:nth-child(3){background:#FFF4F6}
+  .legend{position:absolute;left:128px;top:866px;display:flex;gap:34px;font-size:15px;color:var(--body);align-items:center}
+  .legend i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-2px}
+  .legend .f{background:var(--red)} .legend .o{border:2px solid var(--red)}
+  .read{position:absolute;left:128px;top:904px;width:1664px;font-size:17px;line-height:1.4;color:var(--ink)}
+  .read b{color:var(--red);font-weight:800;letter-spacing:1.4px;font-size:13px;margin-right:10px}
+
+  /* ---------- CONO ---------- */
+  .cone{position:absolute;left:0;top:250px}
+  .wl{position:absolute;font-size:13px;font-weight:800;letter-spacing:1.8px}
+  .chips{position:absolute;left:700px;top:574px;width:312px;display:flex;flex-direction:column;gap:8px}
+  .chip{background:#fff;border-radius:8px;padding:9px 14px;font:600 16px/1.2 Poppins,sans-serif;color:var(--ink);box-shadow:0 2px 0 rgba(11,22,32,.08)}
+  .q{position:absolute;font:700 150px/1 Poppins,sans-serif;color:#B8BDD6}
+  .close{position:absolute;left:128px;top:938px;width:1664px;font-size:21px;line-height:1.4;color:var(--ink)}
+  .close b{font-weight:800}
+</style>
+</head>
+<body>
+
+<!-- ===================== RIMAC ===================== -->
+<section class="slide" id="rimac">
+  <div class="eyebrow">RIMAC FRENTE AL BENCHMARK</div>
+  <h1>Siete de cada diez clientes de RIMAC no están en digital</h1>
+  <div class="sub">La app gusta a quien la usa. Los que faltan están en tres lugares: la familia, el día sin siniestro y la compra.</div>
+
+  <div class="kpis">
+    <div class="kpi"><b>28,9%</b><span>de los clientes está registrado en la app o la web: 705.407 de 2.440.910.</span></div>
+    <div class="kpi"><b>79,4%</b><span>de los registrados no entró en julio de 2026.</span></div>
+    <div class="kpi"><b>4,7 / 5</b><span>en App Store Perú, con 29.927 opiniones. Mapfre, 4,5; Pacífico, 3,0; La Positiva, 2,2.</span></div>
+  </div>
+
+  <div class="cols">
+    <div class="col">
+      <h3>LA FAMILIA</h3>
+      <h4>El dependiente casi no se registra</h4>
+      <div class="big">16,6% <small>de los dependientes, frente a 40,5% de los titulares</small></div>
+      <ul>
+        <li><b>528.596</b> dependientes sin registro.</li>
+        <li>Aun con un siniestro, solo <b>1 de cada 4</b> se registra.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>EL DÍA SIN SINIESTRO</h3>
+      <h4>Se entra cuando algo pasa</h4>
+      <div class="big">70,7% <small>se registró después de su siniestro</small></div>
+      <ul>
+        <li>Registrado: <b>28%</b> sin siniestro, frente a <b>61%</b> con siniestro.</li>
+        <li>Para buscar una clínica: <b>29.094</b> llamadas y 9.030 consultas digitales.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>LA COMPRA</h3>
+      <h4>El canal decide si el cliente nace digital</h4>
+      <div class="big">1,3% <small>convierte el vehicular en la web; el SOAT, 21,2%</small></div>
+      <ul>
+        <li>Bancos y retail traen <b>44%</b> de los registros; solo <b>21,2%</b> de esos clientes es digital.</li>
+        <li>Con la fuerza de ventas multiproducto, <b>80,7%</b>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="src">RIMAC (2026a), clientes gestionables, corte a julio de 2026 · Apple (2026), App Store Perú, consultada el 21 de diciembre de 2026</div>
+  <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">21 / 35</div>
+</section>
+
+<!-- ===================== MATRIZ ===================== -->
+<section class="slide" id="matriz">
+  <div class="eyebrow">LOS CLÚSTERES FRENTE A LOS KPI DE RIMAC</div>
+  <h1>Los casos miden venta y costo; casi ninguno, el registro</h1>
+  <div class="sub">Qué KPI mueve cada clúster, según las cifras que publican sus casos.</div>
+
+  <div class="mx">
+    <div class="mr h"><div></div><div>Clúster</div><div>Registro</div><div>Uso</div><div>Venta</div><div>Persistencia</div><div>Costo y siniestros</div></div>
+    <div class="mr sec"><div></div><div>PAÍSES SIMILARES A PERÚ</div></div>
+    <div class="mr reg"><div class="n">01</div><div class="t">Vender en ecosistemas de terceros</div><div class="cell"><i class="dot o"></i>queda en el socio</div><div class="cell"></div><div class="cell"><i class="dot f"></i>Seguros Mundial</div><div class="cell"></div><div class="cell"></div></div>
+    <div class="mr reg"><div class="n">02</div><div class="t">Recortar tiempos y costos operativos con IA</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>Quálitas, SURA</div></div>
+    <div class="mr reg"><div class="n">03</div><div class="t">Entrar en las nuevas dinámicas colectivas</div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>La Segunda</div><div class="cell"></div><div class="cell"></div></div>
+    <div class="mr reg"><div class="n">04</div><div class="t">Reducir el gasto en siniestros</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>Quálitas, Vitality</div></div>
+    <div class="mr reg"><div class="n">05</div><div class="t">Crear recurrencia que mueva otros KPIs</div><div class="cell"></div><div class="cell"><i class="dot f"></i>Sofía</div><div class="cell"><i class="dot f"></i>Koltin</div><div class="cell"><i class="dot f"></i>Aditya Birla</div><div class="cell"><i class="dot f"></i>Aditya Birla</div></div>
+    <div class="mr sec"><div></div><div>EL HORIZONTE</div></div>
+    <div class="mr reg"><div class="n">06</div><div class="t">Escalar la venta y el siniestro 100% digital</div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>Southbridge</div><div class="cell"></div><div class="cell"><i class="dot f"></i>Porto, Tokio Marine</div></div>
+    <div class="mr reg"><div class="n">07</div><div class="t">Equipar y potenciar corredores</div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>Bradesco, Río Uruguay</div><div class="cell"></div><div class="cell"></div></div>
+    <div class="mr reg"><div class="n">08</div><div class="t">Operaciones complejas con IA en el back</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>La Caja, Allianz</div></div>
+    <div class="mr reg"><div class="n">09</div><div class="t">Procesos + pagos ágiles y one click</div><div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot o"></i>Justos, sin cifra</div><div class="cell"></div></div>
+    <div class="mr reg"><div class="n">10</div><div class="t">Awareness y venta por IAs de suscripción</div><div class="cell"></div><div class="cell"></div><div class="cell"><i class="dot f"></i>Ping An, fuera</div><div class="cell"></div><div class="cell"></div></div>
+  </div>
+
+  <div class="legend"><span><i class="f"></i>Un caso del clúster publica una cifra en ese KPI</span><span><i class="o"></i>Efecto que se espera, sin cifra publicada</span></div>
+  <div class="read"><b>LECTURA NUESTRA</b>Para el registro y el uso no hay una receta probada que copiar: solo Sofía publica cuánto se usa su seguro. Eso se mide en casa.</div>
+  <div class="src">Cifras declaradas por las empresas; las fuentes de cada caso están en su lámina de clúster.</div>
+  <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">28 / 35</div>
+</section>
+
+<!-- ===================== CONO ===================== -->
+<section class="slide" id="cono">
+  <div class="eyebrow">SIGUIENTES PASOS</div>
+  <h1>La primera ola ya está en marcha; ¿qué viene después?</h1>
+  <div class="sub">Tres olas de trabajo. La primera la conocemos; las otras dos son las que tenemos que decidir.</div>
+
+  <svg class="cone" width="1920" height="680" viewBox="0 0 1920 680" aria-label="Cono con tres olas: la primera encendida, las dos siguientes con signo de interrogación">
+    <defs>
+      <clipPath id="cc"><path d="M128 360 L1792 60 L1792 660 Z"/></clipPath>
+      <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#F7052D"/><stop offset="1" stop-color="#FF4D6A"/></linearGradient>
+    </defs>
+    <g clip-path="url(#cc)">
+      <rect x="0" y="0" width="1920" height="660" fill="#F3F4FA"/>
+      <path d="M0 0 H1000 Q1060 360 1000 720 H0 Z" fill="url(#g1)"/>
+      <path d="M1000 0 H1420 Q1480 360 1420 720 H1000 Q1060 360 1000 0 Z" fill="#E4E7F5"/>
+      <path d="M1000 0 Q1060 360 1000 720" fill="none" stroke="#fff" stroke-width="6"/>
+      <path d="M1420 0 Q1480 360 1420 720" fill="none" stroke="#fff" stroke-width="6"/>
+    </g>
+    <path d="M128 360 L1792 60 L1792 660 Z" fill="none" stroke="#0B1620" stroke-width="2" stroke-opacity=".18"/>
+    <circle cx="128" cy="360" r="7" fill="#0B1620"/>
+    <text x="128" y="400" font-family="Figtree" font-weight="800" font-size="13" letter-spacing="1.8" fill="#0B1620">HOY</text>
+  </svg>
+
+  <div class="wl" style="left:700px;top:540px;color:#fff">OLA 1 · EN MARCHA</div>
+  <div class="chips">
+    <div class="chip">Registro de dependientes</div>
+    <div class="chip">Registro de clientes sin siniestro</div>
+    <div class="chip">Venta en la app y la web</div>
+  </div>
+
+  <div class="wl" style="left:1110px;top:456px;color:var(--navy)">OLA 2 · POR DECIDIR</div>
+  <div class="q" style="left:1170px;top:540px;color:#9AA1C6">?</div>
+  <div class="wl" style="left:1520px;top:400px;color:var(--gray)">OLA 3 · POR DECIDIR</div>
+  <div class="q" style="left:1580px;top:540px">?</div>
+
+  <div class="close"><b>Para conversar:</b> qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.</div>
+  <div class="foot"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMjMwIDMyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNDEuMzQ5MyAwQzQxLjA0OTcgMCA0MC40NTA0IDAuMjQzMzk4IDQwLjQ1MDQgMC4yNDMzOThDNDAuMzMwNiAwLjI0MzM5OCAxLjAxODc0IDE4LjM3MjcgMS4wMTg3NCAxOC4zNzI3QzAuMzU5NTQ5IDE4LjY3NjkgMCAxOS4xNjM1IDAgMTkuODMyN0MwIDIwLjY4NDQgMC42NTkxOTIgMjEuMzUzNiAxLjQ5ODE2IDIxLjM1MzZDMS42NTc5NyAyMS4zNTM2IDEuODE3NzYgMjEuMjk5NSAxLjk3NzU1IDIxLjI0NTVDMi4wNTc0NSAyMS4yMTg0IDIuMTM3MzUgMjEuMTkxNCAyLjIxNzI1IDIxLjE3MTFDMi4yNzcxOCAyMS4xNzExIDM3LjI3NDMgNS45NjE5NiAzNy4yNzQzIDUuOTYxOTZMMjcuMDI2OSAyNy45MjRDMjYuODQ3MSAyOC4zNDk4IDI2LjcyNzIgMjguNzc1NyAyNi43MjcyIDI5LjIwMTZDMjYuNzI3MiAzMC43MjI1IDI3Ljk4NTcgMzIgMjkuNDgzOSAzMkMyOS43ODM1IDMyIDMwLjA4MzEgMzEuOTM5MiAzMC4zODI3IDMxLjg3ODRDMzAuMzgyNyAzMS44Nzg0IDgxLjYxOTkgMTcuMjc3NiA4MS42Nzk5IDE3LjI3NzZDODQuMzc2NiAxNi42MDg0IDg2LjM1NDEgMTQuMTE0MSA4Ni4zNTQxIDExLjE5MzlDODYuMzU0MSA3LjY2NTM4IDgzLjUzNzYgNC44NjY5NCA4MC4xMjE4IDQuODY2OTRDNzkuMjIyOSA0Ljg2Njk0IDc4LjQ0MzkgNS4wNDk0MyA3Ny41NDUgNS40MTQ0NUM3Ny40ODUxIDUuNDc1MjkgMzYuMDE1OCAyMy4zNjEyIDM2LjAxNTggMjMuMzYxMkw0My4xNDcxIDIuODU5MzNDNDMuMjY3IDIuNTU1MTQgNDMuMzI2OSAyLjMxMTggNDMuMzI2OSAyLjAwNzYyQzQzLjMyNjkgMC45MTI1NiA0Mi40MjggMCA0MS4zNDkzIDBaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xNzUuNjQ1IDYuMjY1ODRWMjguODM2MkgxNzAuNDMxVjEyLjcxNDVMMTU5LjI4NSAyOC44MzYySDE1NC4xMzFMMTQ5LjQ1NyAxMi42NTM3TDE0Mi4wMjYgMjguODM2MkgxMzUuOTEzTDE0Ni44OCA1LjM1MzMzQzE0Ny42NTkgMy44MzI0MiAxNDguNDM4IDMuMTYzMjEgMTQ5LjkzNiAzLjE2MzIxQzE1MC45NTUgMy4xNjMyMSAxNTIuMDM0IDMuNzcxNTcgMTUyLjUxMyA1LjUzNTgzTDE1Ny4zMDcgMjMuMTE3NkwxNjkuNzcyIDUuMTA5OTNDMTcwLjg1MSAzLjU4OTAyIDE3MS43NDkgMy4xMDIzNyAxNzIuOTQ4IDMuMTYzMjFDMTc0LjI2NiAzLjE2MzIxIDE3NS41ODUgNC4wNzU3MyAxNzUuNTg1IDYuMjY1ODRIMTc1LjY0NVoiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMTMuMzgyIDcuNDgyMjFDMTE4Ljk1NSA3LjQ4MjIxIDEyMC41MTMgMTAuNzA2NiAxMjAuMjEzIDEzLjU2NTlIMTIwLjE1M0MxMTkuODU0IDE2LjM2NDQgMTE4LjE3NiAxOS4wNDEyIDExMy4zMjIgMjAuMzE4N0wxMTguODM1IDI4LjgzNTlIMTEyLjc4MkwxMDcuODY4IDIwLjgwNTRIMTA1LjA1MkwxMDMuMjU0IDI4LjgzNTlIOTcuNzQwN0wxMDIuNTk1IDcuNDgyMjFIMTEzLjM4MlpNMTA5Ljg0NiAxNy4yMTYxQzExMi41NDMgMTcuMjE2MSAxMTQuNDYgMTUuOTM4NSAxMTQuNyAxMy44NzAxSDExNC43NkMxMTQuOTQgMTEuODYyNSAxMTMuODAxIDEwLjc2NzQgMTExLjU4NCAxMC43Njc0SDEwNy4zODlMMTA1Ljg5MSAxNy4yMTYxSDEwOS44NDZaIiBmaWxsPSIjRjcwNTJEIi8+CjxwYXRoIGQ9Ik0xMzQuMzU1IDcuNDgyMjFIMTI4Ljc4MUwxMjMuODY3IDI4LjgzNTlIMTI5LjUwMUwxMzMuMDM2IDEzLjE0MDFMMTM0LjM1NSA3LjQ4MjIxWiIgZmlsbD0iI0Y3MDUyRCIvPgo8cGF0aCBkPSJNMjE5Ljc1IDI0Ljg4MjdDMjE1LjI1NiAyNC44MjE5IDIxMi42NzkgMjIuMTQ1MSAyMTMuMDM4IDE4LjY3NzRIMjEzLjA5OEMyMTMuNTc4IDE0LjA1MzkgMjE3LjU5MyAxMS4yNTU0IDIyMy4xNjYgMTEuMjU1NEMyMjQuNzg0IDExLjI1NTQgMjI2Ljk0MSAxMS4zNzcgMjI4Ljg1OSAxMS45MjQ2TDIyOS44MTggNy42MDUxNEMyMjguMiA3LjE3OTI5IDIyNS41MDMgNi44NzUxMyAyMjMuNzY1IDYuODc1MTNDMjE0LjE3NyA2Ljg3NTEzIDIwOC4wNjQgMTEuNTU5NSAyMDcuMzQ1IDE4LjU1NTdDMjA2LjY4NiAyNC43NjExIDIxMC44MjEgMjkuMjAyMSAyMTkuNjkgMjkuMjAyMUMyMjEuNDg4IDI5LjIwMjEgMjIyLjk4NiAyOS4wMTk2IDIyNS4yMDMgMjguNjU0NkwyMjYuMjgyIDIzLjk3MDJDMjI0LjE4NSAyNC41Nzg2IDIyMi40NDcgMjQuODgyNyAyMTkuNzUgMjQuODgyN1oiIGZpbGw9IiNGNzA1MkQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOTkuMDE1IDkuNjcyMjVDMTk4LjM1NiA3LjM2MDQ2IDE5Ny4wMzggNi43NTIxNCAxOTUuNjU5IDYuODczODJDMTk0LjgyIDYuOTM0NjUgMTkzLjkyMiA3LjM2MDUzIDE5Mi45NjMgOC42OTg5M0wxNzkuNjU5IDI4LjgzNThIMTg1LjExMkwxODcuOTg5IDI0LjMzMzlIMTk3Ljc1N0wxOTguNzc2IDI4LjgzNThIMjA0LjEwOUwxOTguOTU1IDkuNjcyMjVIMTk5LjAxNVpNMTkwLjMyNiAyMC44MDU0TDE5NS4zNiAxMi45NTc1TDE5Ni45NzggMjAuODA1NEgxOTAuMzI2WiIgZmlsbD0iI0Y3MDUyRCIvPgo8L3N2Zz4K" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
+  <div class="pg">33 / 35</div>
+</section>
+
+</body>
+</html>
