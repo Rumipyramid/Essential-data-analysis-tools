@@ -130,6 +130,8 @@ INDECOPI. (2026). *Resolución N.° 2727-2026/SPC-INDECOPI* [Sanción a Pacífic
 
 Índice24. (2026). [Cobertura de la meta de BBVA Seguros]. **[VERIFICAR: título, fecha y URL]**
 
+Inc42. (2025). *PhonePe in 2025: Escaping the UPI paradox to chase profits*. https://inc42.com/?p=540483 **[NUEVA: lámina 18 rehecha, «Cobrar en un clic donde ya está la plata». A septiembre de 2025, PhonePe vendió 1,85 crore (18,5 M) de pólizas de 29 aseguradoras; entró a seguros en septiembre de 2021. Cifra declarada por la empresa. VERIFICAR la fecha exacta]**
+
 Infobae. (2025, 26 de marzo). *Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones*. https://www.infobae.com/peru/2025/03/26/indecopi-abre-proceso-de-sancion-a-conocida-empresa-por-llamadas-spam-enfrentaria-multa-de-mas-de-s-2-millones/
 
 Infobae. (2026, 25 de junio). *BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800*. https://www.infobae.com/peru/2026/06/25/bbva-realizo-llamada-spam-a-cliente-sin-su-consentimiento-e-indecopi-lo-multo-con-s63800/
@@ -154,6 +156,8 @@ Interseguro. (2026). *Memoria anual 2025*. https://www.interseguro.pe/wp-content
 
 IT Sitio. (2026). *Sofía apuesta por la salud digital como inversión estratégica para las empresas*. https://www.itsitio.com/mx/software/sofia-apuesta-por-la-salud-digital-como-inversion-estrategica-para-las-empresas/
 
+iProUP. (2026). *Mercado Pago lanza seguros de hogar y comercio: a qué precios*. https://www.iproup.com/finanzas/73408-mercado-pago-lanza-seguros-de-hogar-y-comercio-a-que-precios **[NUEVA: lámina 18 rehecha, «Cobrar en un clic donde ya está la plata». Argentina, con Chubb: la póliza se emite en segundos y se paga cada mes desde la cuenta de Mercado Pago. VERIFICAR la fecha (noviembre de 2026, según el buscador)]**
+
 Justos. (2026, 25 de agosto). *Justos adota Pix Automático no seguro auto para evitar cancelamento por esquecimento* [Comunicado de prensa]. Legismap. https://legismap.com.br/conteudos/artigos-e-noticias/justos-adota-pix-automatico-no-seguro-auto-para-evitar-cancelamento-por-esquecimento-e-ampliar-parcelamento
 
 KCH FM. (2026, 25 de febrero). *Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7*. https://kchcomunicacion.com/?p=336186
@@ -175,6 +179,8 @@ Let's Money. (2026b). *Pix Automático: 1 ano, R$ 1 bilhão por mês*. https://w
 Let's Money. (2026c). [Pier y Aviva venden seguros dentro de ChatGPT]. https://www.letsmoney.com.br/ia/pier-integra-seguros-chatgpt-distribuicao/
 
 LoJack México. (2026). [Recuperación de vehículos robados, con datos de la AMIS]. **[VERIFICAR: título y URL; el 53% de recuperación con GPS no se pudo confirmar]**
+
+McIntyre, A., Shepard, M. y Wagner, M. (2021). Can automatic retention improve health insurance market outcomes? *AEA Papers and Proceedings, 111*, 560–566. https://doi.org/10.1257/pandp.20211083 **[NUEVA: lámina 18 rehecha, «Cobrar en un clic donde ya está la plata». También sostiene el «14% de los afiliados» de la conclusión 08, que no tenía fuente en esta lista. VERIFICAR el DOI]**
 
 Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) participation and savings behavior. *The Quarterly Journal of Economics, 116*(4), 1149–1187. https://doi.org/10.1162/003355301753265543
 
@@ -203,6 +209,8 @@ Morreel, S., Philips, H., De Graeve, D., Monsieurs, K. G., Kampen, J. K., Meysma
 Multibagg. (2026). [Presentación a inversionistas de Aditya Birla Health Insurance]. https://www.multibagg.ai/market-pulse/articles/aditya-birla-health-insurance-outcomes-ppt-cmvuu5klp002u2klze0uqbf7b **[NUEVA: lámina 14] Cifra de la empresa; quienes ganan el premio probablemente ya eran más constantes]**
 
 NEXT Insurance. (s. f.). *Business insurance* [Página de producto]. https://www.nextinsurance.com/business-insurance **[NUEVA: lámina «Entrar por el empleador, atender por la app»] Cotización y compra 100% en línea en unos 10 minutos; reclamos en línea o en la app. Es lo que declara la empresa; no publica qué parte de sus pólizas se compra en línea]**
+
+Nubank. (2024). *Nubank y Chubb alcanzan la marca de 2 millones de pólizas de seguros activas en Brasil* [Comunicado de prensa]. https://international.nubank.com.br/es/clientes/nubank-y-chubb-alcanzan-la-marca-de-2-millones-de-polizas-de-seguros-activas-en-brasil/ **[NUEVA: lámina 18 rehecha, «Cobrar en un clic donde ya está la plata». 2 M de pólizas activas, más de 1 M de Nu Vida. La contratación se confirma en la app con la clave de 4 dígitos (Nubank, s. f., página de Nu Vida). VERIFICAR el día: junio de 2024, según el buscador]**
 
 NPR. (2018, 23 de mayo). *Anthem policy discouraging «avoidable» emergency room visits faces criticism*. https://www.npr.org/2018/05/23/613649094/anthem-policy-discouraging-avoidable-emergency-room-visits-faces-criticism
 
@@ -255,6 +263,8 @@ Saurit Román, N. (2021, 17 de febrero). Mercado Libre, una amenaza que nos debe
 Seguros Bolívar. (2025). *Café Seguro* [Presentación]. https://sostenibilidad.segurosbolivar.com/wp-content/uploads/sites/3/2025/05/02210704/Presentacion-Cafe-Seguro-min.pdf
 
 Semana. (2026, 4 de agosto). *Seguros Mundial creció 21 % en seguros generales y abrió nueva sede administrativa en Bogotá*. https://www.semana.com/economia/capsulas/articulo/seguros-mundial-crecio-21-en-seguros-generales-y-abrio-nueva-sede-administrativa-en-bogota/202623/ **[Verificado: «más de 1,8 millones de pólizas mediante aliados tecnológicos»; Nequi, Rappi y Mercado Libre aparecen aparte, como aliados del SOAT]**
+
+Shepard, M. y Wagner, M. (2022). *Do ordeals work for selection markets? Evidence from health insurance auto-enrollment* (Working Paper 30781). National Bureau of Economic Research. https://www.nber.org/papers/w30781 **[NUEVA: lámina 18 rehecha, «Cobrar en un clic donde ya está la plata». En Massachusetts (Commonwealth Care), quitar la inscripción automática redujo la afiliación en 33%, sobre todo entre jóvenes, sanos y de menores ingresos. Es el dato del efecto por defecto medido en seguros que faltaba en la lámina original]**
 
 Startups.com.br. (2023, 12 de enero). *Insurtech Pier demite cerca de 39% da força de trabalho*. https://startups.com.br/negocios/insurtech-pier-demite-cerca-de-39-da-forca-de-trabalho/
 
@@ -399,6 +409,7 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 ### Lámina nueva y sus fuentes
 
 - **31 · Siguientes pasos (cono de olas):** sin fuentes; la ola 1 es la prioridad ya definida por el equipo.
+- **18 · Cobrar en un clic donde ya está la plata (nueva versión de «Procesos + pagos ágiles y one click»):** Let's Money (2026b); Justos (2026); Nubank (2024); Mercado Pago (2026); iProUP (2026); Inc42 (2025); Shepard y Wagner (2022); McIntyre et al. (2021); Madrian y Shea (2001); Vodanovic (2026). Sale Blumenstock et al. (2018) de esta lámina; sigue en la lista si otra lámina lo cita. Todavía no entra al prompt de Figma.
 - **Propuesta, sin número aún · «Entrar por el empleador, atender por la app» (clúster de canal, horizonte):** IESS, en InfoMoney (2026); AMIS, en Expansión (2026); SBS (s. f.); Madrian y Shea (2001); Alice (2025) y Exame (s. f.), Alice; Medicina S/A (2023), Sami; Forbes Chile (2025), Betterfly; NEXT Insurance (s. f.) y ERGO (2025), NEXT. Forbes Chile (2025) y Madrian y Shea (2001) ya estaban en la lista. Todavía no entra al prompt de Figma.
 - Las láminas «RIMAC frente al benchmark» y «Los clústeres frente a los KPI de RIMAC» se armaron como propuesta, pero no entran al deck. Sus archivos quedan en el repositorio. Por eso Apple (2026) se cita solo en las franjas «En la tienda» de Mapfre y Pacífico.
 
@@ -419,3 +430,4 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 
 49. **Lámina «Entrar por el empleador, atender por la app»:** la cifra de México que circulaba (10,11 M en pólizas colectivas y 4,45 M individuales) no aparece en Expansión (2026); el artículo da 9,73 M y 4,64 M al cierre de 2025, con datos de la AMIS, y esas son las que usa la lámina. En Brasil, el 71% es de vínculos, no de personas. Sofía (México) no entra porque ya está en la lámina 14. Las cifras de Alice, Sami y NEXT son declaradas por las empresas. Betterfly cuenta como evidencia en contra.
 50. **Lámina «Entrar por el empleador, atender por la app» (antes «Llegar a la familia por la puerta del empleador»):** se rehízo para que lo digital sea el eje: cada caso muestra qué hace la app o la web y su cifra de uso, de clientes nuevos o de compra. Sale el volumen de Alice y de Sami. La cifra de Madrian y Shea (2001) es de un plan de retiro, no de un seguro: se usa como evidencia del peso de lo que el empleador deja por defecto.
+51. **Lámina 18 · Procesos + pagos ágiles y one click:** sus dos casos (Pix Automático y Justos) son el mismo riel; la versión nueva los fusiona en una fila y suma Nubank, Mercado Pago y PhonePe. Además, la lámina original cita Let's Money (2026a), que es la nota de Pier; la del Pix es Let's Money (2026b). También nombra a MAG Seguros y Tokio Marine, que esa nota no menciona (ya se habían quitado de la conclusión 08). La frase «TAPP… opera desde 2027, e Indecopi exige consentimiento expreso» no se pudo verificar (ver 40); la versión nueva dice solo que TAPP «permitiría» el débito programado desde 2027.
