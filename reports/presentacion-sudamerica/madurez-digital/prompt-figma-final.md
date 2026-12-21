@@ -190,15 +190,18 @@ Cambia «INDECOPI abrió proceso de sanción a Pacífico Seguros (2025)» por: �
 a. CREA UNA LÁMINA DE LA POSITIVA. La agenda («Pacífico, Mapfre y La Positiva») y la portada de la sección 05 la prometen, y no existe. Hazla con el mismo formato que «Mapfre: la app es para la urgencia y el trámite» y «Pacífico: primero el consentimiento, después la IA»:
    - Ubicación: justo después de la lámina de Pacífico.
    - Eyebrow: «EN SUS APLICACIONES · COMPETENCIA EN PERÚ».
-   - Título: «La Positiva: la app es para consultar; el trámite va por WhatsApp y teléfono».
-   - Subtítulo: «Pólizas y pagos en la app; el choque leve por WhatsApp con fotos; la telemedicina se reserva por web o teléfono.»
+   - Título: «La Positiva: la app consulta, WhatsApp resuelve».
+   - Subtítulo: «Pólizas y pagos en la app; el choque leve, por WhatsApp con fotos; la telemedicina se reserva por web o teléfono.»
    - 4 capturas, con esta lectura bajo cada una (una línea, en este orden):
      1. «Muestra pólizas, pagos y el contacto de tu corredor: la app es para consultar.» Fuente: La Positiva Seguros (s. f.-b); Gestión (2025).
-     2. «El choque leve se reporta por WhatsApp con placa, ubicación y fotos, sin procurador.» Fuente: La Positiva Seguros (s. f.-a). Si no hay pantalla de la app para esto, usa una captura del flujo de WhatsApp.
+     2. «El choque leve se reporta por WhatsApp con placa y fotos, sin procurador.» Fuente: La Positiva Seguros (s. f.-a). Si no hay pantalla de la app para esto, usa una captura del flujo de WhatsApp.
      3. «Permite contratar el seguro vehicular con una inspección hecha desde el celular.» Fuente: Gestión (2025); Revista Economía (2025).
-     4. «Telemedicina ilimitada y sin copago, y medicinas a domicilio, que se reservan por web o por teléfono.» Fuente: Gestión (2026e).
-   - Debajo de las capturas, una franja «OTROS CANALES» en una línea: «WhatsApp para el choque leve · Línea Positiva (01) 211 0211 y web para la telemedicina · red de 10 consultorios con telemedicina en plan (Gestión, 2026d).»
-   - Pie: «La Positiva Seguros (2026, s. f.-a, s. f.-b) · Gestión (2025, 2026d, 2026e) · Revista Economía (2025) · Apps de La Positiva Seguros observadas en diciembre de 2026 · Capturas propias · Lectura: elaboración propia».
+     4. «Telemedicina sin copago y medicinas a domicilio, reservadas por web o teléfono.» Fuente: Gestión (2026e).
+   - Debajo de las capturas, una franja «OTROS CANALES» con tres bloques cortos, cada uno con una etiqueta de canal:
+     · WEB: «Renovó su venta en línea de seguros vehiculares y de viaje.» (Gestión, 2025; lo dice la empresa)
+     · CONSULTORIOS: «Planea una red de 10 consultorios con telemedicina: es un plan, todavía no un resultado.» (Gestión, 2026d)
+     · EN ENTREVISTA: «Una usuaria resolvió su choque con una llamada y un enlace de WhatsApp en menos de 10 minutos, y borró la app "por un tema de espacio".» (Mujer, 40)
+   - Pie: «La Positiva Seguros (2026, s. f.-a, s. f.-b) · Gestión (2025, 2026d, 2026e) · Revista Economía (2025) · RIMAC (2026c) · Apps de La Positiva Seguros observadas en diciembre de 2026 · Capturas propias · Lectura: elaboración propia».
    Reglas de esta lámina:
    - Las lecturas 3 y 4 salen de publirreportajes: lo dice la empresa, sin cifra de uso. No les agregues cifras.
    - No uses «agendar citas en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
@@ -206,9 +209,9 @@ a. CREA UNA LÁMINA DE LA POSITIVA. La agenda («Pacífico, Mapfre y La Positiva
    - Si al observar la app ves que alguna lectura no se cumple, cámbiala por lo que veas y déjame un comentario.
    Como antecedente ya citado en Referencias: «Proactivo (s. f.). La Positiva desarrolla seguros para la adaptación al cambio climático». No lo uses en esta lámina: es producto, no app.
    Si no tienes las capturas, deja los marcos con el texto «CAPTURA PENDIENTE». No inventes funcionalidades que no puedas ver o citar.
-a2. COMPLEMENTA LAS LÁMINAS DE MAPFRE Y PACÍFICO CON OTROS CANALES. El foco sigue siendo la app: no toques título, capturas ni lecturas. Agrega debajo de las capturas la misma franja «OTROS CANALES» de la lámina de La Positiva, en una línea, y suma las citas al pie:
-   - Mapfre: «La web Portal Clientes replica la app: videoconsulta, chat médico 24/7 y un autoevaluador con IA para el triaje · los descuentos se muestran en la app o en la web · en microfinanzas, «A Tu Lado» usa WhatsApp con IA para el asesor, no para el cliente.» Pie: Mapfre Perú (2026a, 2026b, 2026c) · Mapfre (2026). La cita actual «Mapfre Perú (2026)» pasa a «Mapfre Perú (2026a)».
-   - Pacífico: «Vera atiende en la web y en WhatsApp; el cliente se identifica con una clave que llega por SMS · la mitad de los choques leves se declara en menos de cinco minutos (cifra de la empresa) · las primas se pagan con Yape.» Pie: Pacífico Seguros (2026b, 2026c) · Revista Economía (2023). La cita actual «Pacífico Seguros (2026)» pasa a «Pacífico Seguros (2026a)».
+a2. COMPLEMENTA LAS LÁMINAS DE MAPFRE Y PACÍFICO CON OTROS CANALES. El foco sigue siendo la app: no toques título, capturas ni lecturas. Agrega debajo de las capturas la misma franja «OTROS CANALES» de la lámina de La Positiva, con tres bloques cortos con etiqueta de canal, y suma las citas al pie. Para que quepa, reduce un poco la altura de las capturas. Mapfre se queda con sus 3 capturas; Pacífico, con 4:
+   - Mapfre: WEB «Su web de clientes replica la app: videoconsulta, chat médico 24/7 y un autoevaluador con IA para el triaje.» (Mapfre Perú, 2026b) · WEB · APP «Los descuentos para clientes se muestran desde la app o desde la web de clientes.» (Mapfre Perú, 2026c) · WHATSAPP «En "A Tu Lado", su asistente de IA en WhatsApp ayuda al asesor de la microfinanciera, no al cliente.» (Mapfre, 2026). Pie: Mapfre Perú (2026a, 2026b, 2026c) · Mapfre (2026). La cita actual «Mapfre Perú (2026)» pasa a «Mapfre Perú (2026a)».
+   - Pacífico: WEB · WHATSAPP · SMS «Vera atiende en la web y en WhatsApp; el cliente se identifica con una clave que le llega por SMS o correo.» (Pacífico Seguros, 2026c) · POSVENTA «Vera completó más de 330 mil transacciones en 2025, y la mitad de los choques leves se declara en menos de 5 minutos.» (Pacífico Seguros, 2026b; cifras de la empresa) · YAPE «Las primas en soles se pagan desde "Yapear servicios", sin entrar a la app de Pacífico.» (Revista Economía, 2023). Pie: Pacífico Seguros (2026b, 2026c) · Revista Economía (2023). La cita actual «Pacífico Seguros (2026)» pasa a «Pacífico Seguros (2026a)».
    - En Pacífico, la lectura «asistente de IA poco resolutivo en ventas» se mantiene: la memoria dice que Vera completó más de 330 mil transacciones, pero son de posventa. No quites «en ventas».
    - No pongas cifras de Mapfre que no estén en estas fuentes. La meta de 250.000 clientes de «A Tu Lado» es una meta, no un resultado: no la uses.
 b. El subtítulo de la portada de la sección 05 pregunta «¿y dónde estamos nosotros?», pero RIMAC no aparece en la sección. Cambia el subtítulo a «¿Qué hacen aquí los competidores?» o déjame un comentario proponiendo una lámina de RIMAC.
