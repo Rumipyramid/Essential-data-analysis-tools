@@ -96,17 +96,11 @@ Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)]. **[VERIF
 
 Gan@Más. (2026). *Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero*. https://revistaganamas.com.pe/credicorp-redefine-su-estrategia-para-rentabilizar-la-escala-de-su-ecosistema-financiero/ **[REPUESTA: conclusión 04]**
 
-Gestión. (2025, 23 de junio). *Trusty, el nuevo integrante de La Positiva que llegó para cuidarte* [Publirreportaje]. https://gestion.pe/publirreportaje/trusty-el-nuevo-integrante-de-la-positiva-que-llego-para-cuidarte-noticia/ **[NUEVA: lámina de La Positiva. Contenido pagado por la empresa: inspección vehicular digital, autogestión en la app, Trusty en app, WhatsApp y web]**
-
 Gestión. (2026a, 22 de abril). *Lanzan seguros desde S/ 3 para protección en viajes*. https://gestion.pe/tu-dinero/viajes-lanzan-seguros-desde-s3-para-proteccion-que-peligros-cubren-noticia/ **[Verificado: los embebidos de Pacífico «no representan ni el 1% del portafolio» (María José Alfaro, gerente de embebidos). Es portafolio, no primas]**
 
 Gestión. (2026b, 31 de julio). *Personas podrán protegerse de terremotos y lluvias con seguros más fáciles*. https://gestion.pe/tu-dinero/fenomeno-el-nino-personas-podran-protegerse-de-terremotos-y-lluvias-con-seguros-mas-faciles-como-funcionan-noticia/
 
 Gestión. (2026c). *SBS alista plan para seguros baratos y ágiles*. https://gestion.pe/tu-dinero/sbs-alista-plan-para-seguros-baratos-y-agiles-que-peligros-acechan-a-peruanos-noticia/
-
-Gestión. (2026d, 25 de marzo). *La Positiva proyecta red de 10 consultorios con telemedicina: modelo híbrido avanza*. https://gestion.pe/economia/empresas/la-positiva-proyecta-red-de-10-consultorios-con-telemedicina-modelo-hibrido-avanza-noticia/ **[NUEVA: lámina de La Positiva. Es un plan, no un resultado]**
-
-Gestión. (2026e, 12 de noviembre). *La Positiva acerca a sus usuarios a una mejor salud con Médico 360° Teladoc Health* [Publirreportaje]. https://gestion.pe/publirreportaje/la-positiva-acerca-a-sus-usuarios-a-una-mejor-salud-con-medico-360-teladoc-health-noticia/ **[NUEVA: lámina de La Positiva. Contenido pagado: teleconsultas ilimitadas y sin copago, reserva por web o Línea Positiva, Farmadelivery hasta 90% de cobertura]**
 
 Grand View Research. (2026). *Insurance brokerage market report*. https://www.grandviewresearch.com/industry-analysis/insurance-brokerage-market-report
 
@@ -142,11 +136,9 @@ Justos. (2026, 25 de agosto). *Justos adota Pix Automático no seguro auto para 
 
 KCH FM. (2026, 25 de febrero). *Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7*. https://kchcomunicacion.com/?p=336186
 
-La Positiva Seguros. (2026). *App La Positiva* [Aplicación móvil, por observar en diciembre de 2026]. **[NUEVA: lámina de La Positiva. Faltan las capturas]**
+La Positiva Seguros. (2026). *La Positiva Seguros* (versión 7.7.3) [Aplicación móvil]. App Store Perú. https://apps.apple.com/pe/app/id1325454947 **[NUEVA: lámina 30. Verificado en la ficha, consultada el 21 de diciembre de 2026: 4 capturas, descripción de funciones y calificación de 2,2 sobre 5 con 103 opiniones. Las capturas son material de la empresa con datos de ejemplo]**
 
-La Positiva Seguros. (s. f.-a). *Atención de siniestros leves por WhatsApp*. https://www.lapositiva.com.pe/wps/portal/corporativo/home/atencion-cliente/siniestros-leves **[NUEVA · VERIFICAR: el sitio no carga desde este entorno; el contenido (WhatsApp 960 316 075, opción 2; placa, ubicación y fotos; sin procurador; solo sin heridos ni tercero) se leyó en el índice del buscador]**
-
-La Positiva Seguros. (s. f.-b). *La Positiva Seguros* [Ficha en App Store]. https://apps.apple.com/us/app/id1325454947 **[NUEVA · VERIFICAR: leída solo en el índice del buscador: ver y pagar pólizas, datos y contacto del corredor, direcciones]**
+La Positiva Seguros. (s. f.). *Atención de siniestros leves por WhatsApp*. https://www.lapositiva.com.pe/wps/portal/corporativo/home/atencion-cliente/siniestros-leves **[NUEVA · VERIFICAR: el sitio no carga desde este entorno; el contenido (WhatsApp 960 316 075, opción 2; placa, ubicación y fotos; sin procurador; solo sin heridos ni tercero) se leyó en el índice del buscador]**
 
 La República. (2026). *Seguros SURA integra IA para optimizar la atención de 13 millones de clientes*. https://www.larepublica.co/finanzas/seguros-sura-integra-ia-para-optimizar-la-atencion-de-13-millones-de-clientes-4522610 **[VERIFICAR: fecha. Fuente del asistente Otto; el deck no la cita aún]**
 
@@ -219,8 +211,6 @@ Quálitas. (2025). *Integrated annual report 2024*. https://qinversionistas.qual
 Revista Apólice. (2026, 1 de octubre). *Porto automatiza 70% dos sinistros de roubo e furto*. https://revistaapolice.com.br/2026/10/porto-automatiza-70-dos-sinistros-de-roubo-e-furto/
 
 Revista Economía. (2023, 18 de mayo). *Pacífico: ahora puedes pagar tus seguros por Yape*. https://www.revistaeconomia.com/pacifico-ahora-puedes-pagar-tus-seguros-por-yape/ **[NUEVA: complemento de la lámina de Pacífico. Verificado: primas en soles por «Yapear servicios»]**
-
-Revista Economía. (2025, 16 de junio). *La Positiva renueva su compromiso con la innovación con la llegada de Trusty*. https://www.revistaeconomia.com/la-positiva-renueva-su-compromiso-con-la-innovacion-con-la-llegada-de-trusty/ **[NUEVA: lámina de La Positiva. Parece nota de prensa de la empresa; repite lo de Gestión (2025)]**
 
 RIMAC. (2026a). *Benchmark de seguros digitales* [Matriz no publicada, corte del 11 de noviembre de 2026].
 
@@ -296,6 +286,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 
 - Soleymanian, Weinberg y Zhu (2019): estaba en el recuadro de evidencia de la lámina 14; salió al rehacerla con el espacio de imagen
 - Agraria.pe (2025): la citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió. Mapfre (2026) vuelve a la lista por la lámina de Mapfre
+- Gestión (2025, 23 de junio), Gestión (2026, 25 de marzo y 12 de noviembre) y Revista Economía (2025): sostenían la inspección vehicular desde el celular, Médico 360° y los 10 consultorios en la primera versión de la lámina de La Positiva. Al usar las capturas de App Store, esas lecturas salieron. Siguen en el documento madre
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Allianz Türkiye (2025)
 - APESEG (2021)
@@ -344,6 +335,6 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 25. **Lámina 30 · plurales:** «en salud entran solas» y «buscan una atención fluida» salían de una sola entrevistada. La versión rehecha habla de una de ellas y suma datos de RIMAC (2026b) para dar escala.
 26. **Lámina 30 · casos LATAM:** no tenían cita. Se citan Semana (2026), IT Sitio (2026), KCH FM (2026) y Quálitas (2025). Porto (Brasil) salió para reducir casos de Brasil.
 27. **Lámina 14 · versión final:** sale la nota «En RIMAC» y el recuadro de evidencia; Burgdorf et al. (2023) y Romanelli et al. (2023) pasan al bloque «Evidencia de terceros», como en la lámina 13. Los casos se ordenan primero los de la región y al final, en otro color, el de fuera (Aditya Birla).
-28. **Lámina de La Positiva:** dos de sus cuatro funcionalidades (inspección vehicular desde el celular y Médico 360°) vienen de publirreportajes: lo dice la empresa, sin cifra de uso. El siniestro leve por WhatsApp se lee en la página oficial solo a través del buscador, y lo confirma una entrevistada (RIMAC, 2026c, dato interno). No se usó «agendar en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
+28. **Lámina de La Positiva:** la primera versión decía «la app consulta, WhatsApp resuelve». La ficha de App Store muestra más: compra de todo el catálogo, pagos con débito automático y servicios de uso (chofer de reemplazo, talleres, Farma Delivery), y su descripción dice que atiende siniestros con seguimiento del procurador. El título se cambió a «la app gestiona, WhatsApp atiende»: se apoya en que el home pone los botones de WhatsApp y llamada para la urgencia, no en que la app no la tenga. La calificación de 2,2 sobre 5 es de App Store Perú; no incluye Google Play. No se usó «agendar en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
 29. **Láminas de Mapfre y Pacífico · otros canales:** no se halló ninguna fuente sobre SMS como canal de servicio en las tres; en Pacífico, el SMS solo envía la clave para usar Vera. El WhatsApp de atención de Mapfre (999 919 133) sale de un documento de 2021 y no se usó. «A Tu Lado» es WhatsApp para el asesor de la microfinanciera, no para el cliente.
 30. **Lámina de Pacífico · tensión:** la lámina dice que su asistente de IA es «poco resolutivo en ventas»; la memoria dice que Vera completó más de 330 mil transacciones. No se contradicen si Vera resuelve posventa y no venta; mantener «en ventas» en el texto.

@@ -74,12 +74,9 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Forbes Perú. (2022, 21 de abril). Interseguro proyecta crecimiento de doble dígito en 2022 y mayores ventas en su canal digital.
   Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)].  [VERIFICAR]
   Gan@Más. (2026). Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero.
-  Gestión. (2025, 23 de junio). Trusty, el nuevo integrante de La Positiva que llegó para cuidarte [Publirreportaje].
   Gestión. (2026a, 22 de abril). Lanzan seguros desde S/ 3 para protección en viajes.
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
-  Gestión. (2026d, 25 de marzo). La Positiva proyecta red de 10 consultorios con telemedicina: modelo híbrido avanza.
-  Gestión. (2026e, 12 de noviembre). La Positiva acerca a sus usuarios a una mejor salud con Médico 360° Teladoc Health [Publirreportaje].
   Grand View Research. (2026). Insurance brokerage market report.
   Impacto TIC. (2026, 28 de mayo). Transformación de Seguros Bolívar mediante la arquitectura de datos e IA.
   INDECOPI. (2025). Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento [Nota de prensa].
@@ -97,9 +94,8 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   IT Sitio. (2026). Sofía apuesta por la salud digital como inversión estratégica para las empresas.
   Justos. (2026, 25 de agosto). Justos adota Pix Automático no seguro auto para evitar cancelamento por esquecimento [Comunicado de prensa]. Legismap.
   KCH FM. (2026, 25 de febrero). Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7.
-  La Positiva Seguros. (2026). App La Positiva [Aplicación móvil, observada en diciembre de 2026].
-  La Positiva Seguros. (s. f.-a). Atención de siniestros leves por WhatsApp.  [VERIFICAR]
-  La Positiva Seguros. (s. f.-b). La Positiva Seguros [Ficha en App Store].  [VERIFICAR]
+  La Positiva Seguros. (2026). La Positiva Seguros (versión 7.7.3) [Aplicación móvil]. App Store Perú. Consultada en diciembre de 2026.
+  La Positiva Seguros. (s. f.). Atención de siniestros leves por WhatsApp.  [VERIFICAR]
   Latino Insurance y AMIS. (2026). [IA en siniestros de gastos médicos en México].  [VERIFICAR]
   Lemonade. (2026). Lemonade announces first quarter 2026 financial results.
   Let's Money. (2026a). [Facturación de R$ 200 millones y punto de equilibrio de Pier].
@@ -135,7 +131,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Quálitas. (2025). Integrated annual report 2024.
   Revista Apólice. (2026, 1 de octubre). Porto automatiza 70% dos sinistros de roubo e furto.
   Revista Economía. (2023, 18 de mayo). Pacífico: ahora puedes pagar tus seguros por Yape.
-  Revista Economía. (2025, 16 de junio). La Positiva renueva su compromiso con la innovación con la llegada de Trusty.
   RIMAC. (2026a). Benchmark de seguros digitales [Matriz no publicada, corte del 11 de noviembre de 2026].
   RIMAC. (2026b). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada].
   RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras [Datos no publicados].
@@ -190,25 +185,25 @@ Cambia «INDECOPI abrió proceso de sanción a Pacífico Seguros (2025)» por: �
 a. CREA UNA LÁMINA DE LA POSITIVA. La agenda («Pacífico, Mapfre y La Positiva») y la portada de la sección 05 la prometen, y no existe. Hazla con el mismo formato que «Mapfre: la app es para la urgencia y el trámite» y «Pacífico: primero el consentimiento, después la IA»:
    - Ubicación: justo después de la lámina de Pacífico.
    - Eyebrow: «EN SUS APLICACIONES · COMPETENCIA EN PERÚ».
-   - Título: «La Positiva: la app consulta, WhatsApp resuelve».
-   - Subtítulo: «Pólizas y pagos en la app; el choque leve, por WhatsApp con fotos; la telemedicina se reserva por web o teléfono.»
-   - 4 capturas, con esta lectura bajo cada una (una línea, en este orden):
-     1. «Muestra pólizas, pagos y el contacto de tu corredor: la app es para consultar.» Fuente: La Positiva Seguros (s. f.-b); Gestión (2025).
-     2. «El choque leve se reporta por WhatsApp con placa y fotos, sin procurador.» Fuente: La Positiva Seguros (s. f.-a). Si no hay pantalla de la app para esto, usa una captura del flujo de WhatsApp.
-     3. «Permite contratar el seguro vehicular con una inspección hecha desde el celular.» Fuente: Gestión (2025); Revista Economía (2025).
-     4. «Telemedicina sin copago y medicinas a domicilio, reservadas por web o teléfono.» Fuente: Gestión (2026e).
+   - Título: «La Positiva: la app gestiona, WhatsApp atiende».
+   - Subtítulo: «Pólizas y cuotas al centro, catálogo completo y servicios de uso; para la urgencia, botones de WhatsApp y llamada.»
+   - Logo de La Positiva arriba a la derecha, como en Mapfre y Pacífico.
+   - 4 capturas de su ficha en App Store Perú (versión 7.7.3), recortadas a la pantalla del teléfono, sin el fondo naranja ni los textos promocionales. Te paso los recortes en el HTML de referencia (img-competencia/lp1.jpg a lp4.jpg). Lectura bajo cada una, en este orden:
+     1. Home: «El home abre con pólizas y cuotas; WhatsApp y llamada, arriba a la derecha.»
+     2. Servicios: «Servicios de uso: chofer de reemplazo, talleres, atención médica y Farma Delivery.»
+     3. Compras: «Vende todo su catálogo en la app, del SOAT al seguro de inversión.»
+     4. Mis pagos: «Muestra las cuotas pendientes por póliza y cuáles están en débito automático.»
    - Debajo de las capturas, una franja «OTROS CANALES» con tres bloques cortos, cada uno con una etiqueta de canal:
-     · WEB: «Renovó su venta en línea de seguros vehiculares y de viaje.» (Gestión, 2025; lo dice la empresa)
-     · CONSULTORIOS: «Planea una red de 10 consultorios con telemedicina: es un plan, todavía no un resultado.» (Gestión, 2026d)
-     · EN ENTREVISTA: «Una usuaria resolvió su choque con una llamada y un enlace de WhatsApp en menos de 10 minutos, y borró la app "por un tema de espacio".» (Mujer, 40)
-   - Pie: «La Positiva Seguros (2026, s. f.-a, s. f.-b) · Gestión (2025, 2026d, 2026e) · Revista Economía (2025) · RIMAC (2026c) · Apps de La Positiva Seguros observadas en diciembre de 2026 · Capturas propias · Lectura: elaboración propia».
+     · WHATSAPP: «El choque leve se reporta por WhatsApp con placa, ubicación y fotos, sin procurador.» (La Positiva Seguros, s. f.)
+     · EN LA TIENDA: «La app tiene una calificación de 2,2 sobre 5 en App Store Perú, con 103 opiniones.» (La Positiva Seguros, 2026)
+     · EN ENTREVISTA (etiqueta en rojo): «Una usuaria resolvió su choque con una llamada y un enlace de WhatsApp en menos de 10 minutos, y borró la app "por un tema de espacio".» (Mujer, 40)
+   - Pie: «La Positiva Seguros (2026, s. f.) · RIMAC (2026c) · Capturas de la ficha de La Positiva Seguros en App Store Perú, consultada en diciembre de 2026 · Lectura: elaboración propia».
    Reglas de esta lámina:
-   - Las lecturas 3 y 4 salen de publirreportajes: lo dice la empresa, sin cifra de uso. No les agregues cifras.
+   - Las capturas son de la tienda: las publica la empresa con datos de ejemplo («July»). No digas «capturas propias».
+   - La ficha dice que en la app también se atienden siniestros con seguimiento del procurador. Las capturas no muestran esa opción en el home; por eso el título habla de dónde está la urgencia en el home, no de que la app no la tenga.
    - No uses «agendar citas en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
-   - Trusty, su mascota digital, aparece en la app, WhatsApp y la web, pero no es una funcionalidad. Puedes mencionarlo en el subtítulo solo si sobra espacio.
-   - Si al observar la app ves que alguna lectura no se cumple, cámbiala por lo que veas y déjame un comentario.
+   - Trusty no es una funcionalidad; no lo pongas.
    Como antecedente ya citado en Referencias: «Proactivo (s. f.). La Positiva desarrolla seguros para la adaptación al cambio climático». No lo uses en esta lámina: es producto, no app.
-   Si no tienes las capturas, deja los marcos con el texto «CAPTURA PENDIENTE». No inventes funcionalidades que no puedas ver o citar.
 a2. COMPLEMENTA LAS LÁMINAS DE MAPFRE Y PACÍFICO CON OTROS CANALES. El foco sigue siendo la app: no toques título, capturas ni lecturas. Agrega debajo de las capturas la misma franja «OTROS CANALES» de la lámina de La Positiva, con tres bloques cortos con etiqueta de canal, y suma las citas al pie. Para que quepa, reduce un poco la altura de las capturas. Mapfre se queda con sus 3 capturas; Pacífico, con 4:
    - Mapfre: WEB «Su web de clientes replica la app: videoconsulta, chat médico 24/7 y un autoevaluador con IA para el triaje.» (Mapfre Perú, 2026b) · WEB · APP «Los descuentos para clientes se muestran desde la app o desde la web de clientes.» (Mapfre Perú, 2026c) · WHATSAPP «En "A Tu Lado", su asistente de IA en WhatsApp ayuda al asesor de la microfinanciera, no al cliente.» (Mapfre, 2026). Pie: Mapfre Perú (2026a, 2026b, 2026c) · Mapfre (2026). La cita actual «Mapfre Perú (2026)» pasa a «Mapfre Perú (2026a)».
    - Pacífico: WEB · WHATSAPP · SMS «Vera atiende en la web y en WhatsApp; el cliente se identifica con una clave que le llega por SMS o correo.» (Pacífico Seguros, 2026c) · POSVENTA «Vera completó más de 330 mil transacciones en 2025, y la mitad de los choques leves se declara en menos de 5 minutos.» (Pacífico Seguros, 2026b; cifras de la empresa) · YAPE «Las primas en soles se pagan desde "Yapear servicios", sin entrar a la app de Pacífico.» (Revista Economía, 2023). Pie: Pacífico Seguros (2026b, 2026c) · Revista Economía (2023). La cita actual «Pacífico Seguros (2026)» pasa a «Pacífico Seguros (2026a)».
