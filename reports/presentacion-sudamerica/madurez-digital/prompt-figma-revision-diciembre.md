@@ -1,8 +1,9 @@
 # Prompt para Claude con Figma · revisión de diciembre de 2026
 
-Copia el bloque completo y adjunta la imagen de referencia de la lámina nueva:
+Copia el bloque completo y adjunta las dos imágenes de referencia:
 
-- `lamina-31-siguientes-pasos-cono.png` (la versión en HTML es `lamina-31-siguientes-pasos-cono.html`)
+- `lamina-31-siguientes-pasos-cono.png`: la lámina nueva del cono.
+- `lamina-04-idh-revisada.png`: la lámina 4 con el gráfico rehecho.
 
 ```text
 Contexto: estoy terminando en Figma el deck «Digitalización en seguros · Perú y LATAM» (benchmark de cómo capturan valor las aseguradoras en ecosistemas digitales de LATAM; CoE de Experiencia – Behavioral Design, RIMAC). Hoy tiene 32 láminas. Una revisión encontró errores y suma una sola lámina nueva: la del cono de olas. Aplica todo lo que sigue.
@@ -39,14 +40,16 @@ Va después de «Qué queda por investigar en campo» y antes de Referencias. Es
 - Sin pie de fuentes. Footer y numeración iguales al resto: «31 / 33».
 
 3) DATOS QUE HAY QUE CORREGIR
-a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (IDH):
-   · Actualiza el IDH a los datos de 2023 (PNUD, 2025) y vuelve a ubicar los puntos en el eje horizontal con estos valores: Ecuador 0,777 · Brasil 0,786 · Colombia 0,788 · México 0,789 · Perú 0,794 · Uruguay 0,862 · Chile 0,878. Perú queda a la derecha de su grupo, y Brasil dentro del rango del grupo.
-   · Tabla, fila «Penetración / IDH»: comparables «1,9%–3,1% PBI · IDH 0,78–0,79»; maduros «4,5%–9,0% PBI · IDH 0,88 (Chile)».
-   · Nota bajo el gráfico, reemplázala por: «Comparables: IDH 0,78–0,79 y baja penetración. Brasil tiene un IDH similar y más penetración, y Uruguay uno mayor con 2,4%: el desarrollo humano no explica solo la brecha.» Quita la frase sobre Bolivia, Paraguay y Argentina.
-   · Texto «Países con comportamiento similar»: «Comparten IDH 0,76–0,78» → «Comparten IDH 0,78–0,79».
-   · Texto «En el horizonte»: «IDH >0,83» → «IDH 0,878».
-   · Pie: «Swiss Re Sigma 2024 · PNUD (IDH) · Banco Mundial (Global Findex)» → «Swiss Re Institute (2024) · PNUD (2025) · Banco Mundial (2025)».
-   · Comentario VERIFICAR sobre las penetraciones: el documento madre usa otra medida (seguros voluntarios + SOAT: Perú 1,7%, Colombia 2,2%, México 2,6%). Indicar en el pie cuál se usa.
+a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (IDH). Imagen de referencia: lamina-04-idh-revisada.png. Rehaz el gráfico a escala con datos de 2023 para los dos ejes:
+   · Eje horizontal, IDH 2023 (PNUD, 2025), con marcas de 0,74 a 0,88. Eje vertical, penetración 2023 en % del PBI (Swiss Re Institute, 2024, tabla IX), con marcas de 2% a 4%. Rótulo del eje vertical: «↑ PENETRACIÓN, 2023».
+   · Puntos y etiquetas «País penetración · IDH»: Chile 4,0% · 0,878 · Brasil 3,9% · 0,786 · Colombia 3,7% · 0,788 · Uruguay 2,9% · 0,862 · México 2,5% · 0,789 · PERÚ 2,1% · 0,794 · Ecuador 1,9% · 0,777 · Argentina 1,5% · 0,865 (nuevo).
+   · Todos los puntos del mismo tamaño. Perú en rojo; Colombia, Ecuador y México en navy (#2B3A8C); Chile, Brasil, Uruguay y Argentina con relleno blanco y borde gris. Agrega una leyenda: Perú · Comparables · Horizonte. Quita el recuadro punteado de los comparables: Brasil y Colombia quedan casi en el mismo punto.
+   · Línea punteada vertical en IDH 0,84, entre los dos grupos.
+   · Nota bajo el gráfico: «Comparables: IDH 0,78–0,79 y penetración de 1,9% a 3,7%. Brasil tiene un IDH similar y más penetración; Argentina, uno mayor y la penetración más baja (1,5%): el desarrollo humano no explica solo la brecha.» Quita la frase sobre Bolivia, Paraguay y Argentina.
+   · Tabla, fila «Penetración / IDH»: comparables «1,9%–3,7% PBI · IDH 0,78–0,79»; maduros «4,0%–9,0% PBI · IDH 0,88 (Chile)». Deja un comentario VERIFICAR en «9,0%»: no sale de Swiss Re (2024); ahí, Europa avanzada tiene 7,1% y el mundo, 7,0%.
+   · Texto «Países con comportamiento similar»: «Comparten IDH 0,76–0,78 y penetración de 1,9%–3,1% del PBI» → «Comparten IDH 0,78–0,79 y penetración de 1,9%–3,7% del PBI».
+   · Texto «En el horizonte»: «Chile (4,5% del PBI en seguros; IDH >0,83) es lo que diferencia a Perú (1,9%)» → «Chile (4,0% del PBI en seguros; IDH 0,878) es lo que diferencia a Perú (2,1%)».
+   · Pie: «Swiss Re Institute (2024), penetración 2023 · PNUD (2025), IDH 2023 · Banco Mundial (2025)».
 b. «Vender en ecosistemas de terceros»: en el pie, «Gestión (2026a, 2026b)» → «Gestión (2026a)». En la síntesis, «En Perú, Yape Pacífico vende y gestiona por Yape» → «En Perú, Pacífico vende y gestiona dentro de Yape».
 c. «Recortar tiempos y costos operativos con IA»: «(Bain)» → «(Bain & Company, 2022)».
 d. «Reducir el gasto en siniestros»: «En Perú, Mapfre deriva a sus centros de atención primaria» no tiene fuente. Quita la frase, o déjala con un comentario VERIFICAR si tienes la fuente.

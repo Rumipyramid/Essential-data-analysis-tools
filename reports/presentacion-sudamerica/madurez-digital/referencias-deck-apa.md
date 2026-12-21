@@ -212,7 +212,7 @@ Prensa Aseguradora. (2026, 17 de noviembre). *Cartera digital Río Uruguay Segur
 
 Proactivo. (s. f.). *La Positiva desarrolla seguros para la adaptación al cambio climático*. https://proactivo.com.pe/la-positiva-desarrolla-seguros-para-la-adaptacion-al-cambio-climatico/ **[Pasa a citarse en la nueva lámina de La Positiva]**
 
-Programa de las Naciones Unidas para el Desarrollo. (2025). *Human Development Report 2025: A matter of choice: People and possibilities in the age of AI*. https://hdr.undp.org/content/human-development-report-2025 **[NUEVA: reemplaza al informe 2023/2024. IDH 2023: Ecuador 0,777; Brasil 0,786; Colombia 0,788; México 0,789; Perú 0,794; Uruguay 0,862; Chile 0,878]**
+Programa de las Naciones Unidas para el Desarrollo. (2025). *Human Development Report 2025: A matter of choice: People and possibilities in the age of AI*. https://hdr.undp.org/content/human-development-report-2025 **[NUEVA: reemplaza al informe 2023/2024. IDH 2023: Ecuador 0,777; Brasil 0,786; Colombia 0,788; México 0,789; Perú 0,794; Uruguay 0,862; Argentina 0,865; Chile 0,878]**
 
 Programa de las Naciones Unidas para el Desarrollo. (2026). *Diagnóstico de microseguros en el Perú*. https://www.undp.org/es/peru/publicaciones/diagnostico-de-microseguros-en-el-peru
 
@@ -248,7 +248,7 @@ Superintendencia de Banca, Seguros y AFP. (2026). *Resolución SBS N.° 02260-20
 
 Superintendencia de Banca, Seguros y AFP y CAF. (2026). *Encuesta de medición de capacidades financieras: Perú 2026*. https://www.sbs.gob.pe/Portals/0/ENCF-PERU-2026.pdf **[NUEVA: lámina 5. Ipsos, 1.200 adultos de 18+, cara a cara, 9 de junio al 2 de julio de 2026]**
 
-Swiss Re Institute. (2024). *World insurance: Strengthening global resilience with a new lease of life* (sigma 3/2024). https://www.swissre.com/dam/jcr:2d26776f-20e4-4228-8ee0-97cec2ddb3c4/sri-sigma3-2024-worldinsurance.pdf **[VERIFICAR: penetración de Perú 1,9; Chile 4,5; Colombia 3,1]**
+Swiss Re Institute. (2024). *World insurance: Strengthening global resilience with a new lease of life* (sigma 3/2024). https://www.swissre.com/dam/jcr:2d26776f-20e4-4228-8ee0-97cec2ddb3c4/sri-sigma3-2024-worldinsurance.pdf **[Verificado, tabla IX (penetración 2023): Chile 4,0; Brasil 3,9; Colombia 3,7; Uruguay 2,9; México 2,5; Perú 2,1; Ecuador 1,9; Argentina 1,5. Las cifras anteriores del deck no coincidían; ver discrepancia 46]**
 
 Thaler, R. H. (2018). Nudge, not sludge. *Science, 361*(6401), 431. https://doi.org/10.1126/science.aau9241
 
@@ -388,3 +388,4 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 43. **Edades de las entrevistadas:** el deck usaba 38 y 36 en una lámina, y 40 y 45 en otra. Se unifica en Mujer, 40 (choque y gripe con La Positiva) y Mujer, 45 (sorteos, seguro vehicular por el BCP). «Frank, 47» no figura en las notas de las dos entrevistas: VERIFICAR si hubo una tercera.
 44. **Conclusión 02:** pasa de 42% / 29% a 44% / 30% (1.297.008 y 883.374 de 2.948.586 registros), igual que la lámina de campo.
 45. **Mapfre, atención primaria:** «Mapfre deriva a sus centros de atención primaria» no tiene fuente en esta lista. Se quita o se marca VERIFICAR.
+46. **Lámina 4 · penetración:** el deck citaba «Swiss Re Sigma 2024», pero cinco de sus siete cifras no coinciden con esa edición. Swiss Re Institute (2024), tabla IX (año 2023), da: Chile 4,0% (no 4,5%), Colombia 3,7% (no 3,1%), Uruguay 2,9% (no 2,4%), Perú 2,1% (no 1,9%) y Ecuador 1,9% (no 2,1%). Brasil (3,9%) y México (2,5%) sí coinciden. Tampoco coinciden con la edición 2023 (año 2022). La lámina rehecha usa la tabla IX y suma a Argentina: 1,5% de penetración e IDH 0,865 (PNUD, 2025). El «9,0%» de los mercados maduros no sale de Swiss Re (2024): VERIFICAR.
