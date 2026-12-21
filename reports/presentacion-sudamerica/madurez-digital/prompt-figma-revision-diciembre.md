@@ -21,35 +21,12 @@ Se mantienen las 32 láminas actuales, con dos cambios:
 - «Señales del futuro digital en el Perú» sube y va antes de «Qué queda por investigar en campo». El cierre queda así: 27 y 28 Síntesis e insights · 29 Señales del futuro digital en el Perú · 30 Qué queda por investigar en campo · 31 NUEVA: Siguientes pasos (cono de olas) · 32 y 33 Referencias.
 - Renumera todos los pies de página a «N / 33».
 
-2) LÁMINA NUEVA 31 · SIGUIENTES PASOS (imagen de referencia: lamina-31-siguientes-pasos-cono.png)
-Va después de «Qué queda por investigar en campo» y antes de Referencias. Es la lámina que abre la conversación sobre la decisión. Réplicala fiel a la imagen.
-- Fondo blanco. Antetítulo rojo: SIGUIENTES PASOS
-- Título: La primera ola ya está en marcha; ¿qué viene después?
-- Subtítulo: Tres olas de trabajo. La primera la conocemos; las otras dos son las que tenemos que decidir.
-- Encabezados de ola, en una fila sobre el cono y alineados con cada banda. Cada uno tiene una línea superior de 3 px, un número pequeño, «Ola N» en Poppins Bold 28 px y una etiqueta tipo píldora:
-  · 01 · Ola 1 · píldora roja con texto blanco «EN MARCHA». Línea superior roja.
-  · 02 · Ola 2 · píldora lavanda (#EEF0FA) con texto navy «POR DECIDIR». Línea superior gris claro.
-  · 03 · Ola 3 · igual que la ola 2.
-- Cono horizontal: nace en un punto a la izquierda, a la altura del margen, rotulado «HOY» (punto negro con un halo rojo muy suave), y se abre hacia la derecha hasta el margen derecho. La boca termina en un arco. Dentro hay tres bandas separadas por frentes de ola curvos, convexos hacia la derecha, en blanco y gruesos (unos 7 px):
-  · Ola 1 (la más larga, desde el vértice hasta un poco más de la mitad del ancho): encendida, con degradado de rojo oscuro (#C8001F) a rojo RIMAC (#F7052D) y rojo claro (#FF4A67). Lleva tres ondas internas blancas muy tenues (16% de opacidad). Dentro, cerca de su frente, tres tarjetas blancas con esquinas de 10 px, sombra suave y un círculo rojo con check: «Registro de dependientes», «Registro de clientes sin siniestro», «Venta en la app y la web».
-  · Ola 2: apagada, lavanda (#DCE0F3 a #E7E9F6), con una onda interna punteada blanca y un «?» grande (Poppins Bold 150 px, #8C94C4) centrado.
-  · Ola 3: más apagada aún (#EEF0F9 a #F6F7FB), con una onda punteada y un «?» igual, en #BCC1DC.
-  · Las olas 2 y 3 llevan un contorno punteado gris muy claro (#C9CEE6): todavía no tienen forma definida.
-- No agregues nada más dentro de las olas 2 y 3.
-- Remate abajo a la izquierda, bajo el vértice: recuadro gris muy claro (#F3F4FA) con borde izquierdo rojo de 4 px, igual a los recuadros de remate del deck. Arriba, en rojo y mayúsculas pequeñas, «PARA CONVERSAR»; debajo: «Qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.»
-- Sin pie de fuentes. Footer y numeración iguales al resto: «31 / 33».
+2) LÁMINA NUEVA 31 · SIGUIENTES PASOS
+Créala de acuerdo con la imagen de referencia adjunta (lamina-31-siguientes-pasos-cono.png). Va después de «Qué queda por investigar en campo» y antes de Referencias. Copia la composición, los colores y los textos tal como están en la imagen, y usa los componentes del deck para el antetítulo, el título, el footer y la numeración («31 / 33»).
 
 3) DATOS QUE HAY QUE CORREGIR
-a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (IDH). Imagen de referencia: lamina-04-idh-revisada.png. Rehaz el gráfico a escala:
-   · Eje horizontal, IDH 2025 (PNUD, 2026b, tabla 1), con marcas de 0,74 a 0,90 y rótulo «IDH 2025 →». Eje vertical, penetración 2024 en % del PBI (primas / PIB; MAPFRE Economics, 2025), con marcas de 2% a 5% y rótulo «↑ PENETRACIÓN, 2024».
-   · Puntos y etiquetas «País penetración · IDH»: Chile 4,6% · 0,897 · Uruguay 3,6% · 0,859 · Brasil y Colombia 3,3% · 0,798 · Argentina 3,0% · 0,861 (nuevo) · México 2,7% · 0,802 · PERÚ 2,0% · 0,802 · Ecuador 1,8% · 0,784.
-   · Todos los puntos del mismo tamaño. Perú en rojo; Colombia, Ecuador y México en navy (#2B3A8C); Chile, Brasil, Uruguay y Argentina con relleno blanco y borde gris. Brasil y Colombia caen en el mismo punto: dibújalo como un círculo mitad navy y mitad blanco, con una sola etiqueta en dos líneas, «Brasil y Colombia / 3,3% · 0,798». Agrega una leyenda: Perú · Comparables · Horizonte. Quita el recuadro punteado de los comparables.
-   · Línea punteada vertical en IDH 0,85, entre los dos grupos.
-   · Nota bajo el gráfico: «Comparables: IDH 0,78–0,80 y penetración de 1,8% a 3,3%. Con el mismo IDH que Perú, México llega a 2,7%; con uno casi igual, Brasil y Colombia llegan a 3,3%: el desarrollo humano no explica solo la brecha.» Quita la frase sobre Bolivia, Paraguay y Argentina.
-   · Tabla, fila «Penetración / IDH»: comparables «1,8%–3,3% PBI · IDH 0,78–0,80»; maduros «4,6%–9,0% PBI · IDH 0,90 (Chile)». Deja un comentario VERIFICAR en «9,0%»: ninguna fuente de la lámina lo sostiene.
-   · Texto «Países con comportamiento similar»: «Comparten IDH 0,76–0,78 y penetración de 1,9%–3,1% del PBI» → «Comparten IDH 0,78–0,80 y penetración de 1,8%–3,3% del PBI».
-   · Texto «En el horizonte»: «Chile (4,5% del PBI en seguros; IDH >0,83) es lo que diferencia a Perú (1,9%)» → «Chile (4,6% del PBI en seguros; IDH 0,897) es lo que diferencia a Perú (2,0%)».
-   · Pie: «MAPFRE Economics (2025), penetración 2024 · PNUD (2026b), IDH 2025 · Banco Mundial (2025)». Sale Swiss Re.
+a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (lámina 4): rehazla de acuerdo con la imagen de referencia adjunta (lamina-04-idh-revisada.png). Copia el gráfico, la tabla, la nota, los textos y el pie tal como están en la imagen; reemplazan a los actuales. Usa los componentes del deck para el título, el footer y la numeración («04 / 33»).
+   · Deja un comentario VERIFICAR en el «9,0%» de la tabla (mercados maduros): ninguna fuente de la lámina lo sostiene.
    · Como ahora hay dos fuentes del PNUD de 2026, en «Entrar en las nuevas dinámicas colectivas» cambia «PNUD (2026)» por «PNUD (2026a)» en el pie (diagnóstico de microseguros).
 b. «Vender en ecosistemas de terceros»: en el pie, «Gestión (2026a, 2026b)» → «Gestión (2026a)». En la síntesis, «En Perú, Yape Pacífico vende y gestiona por Yape» → «En Perú, Pacífico vende y gestiona dentro de Yape».
 c. «Recortar tiempos y costos operativos con IA»: «(Bain)» → «(Bain & Company, 2022)».
