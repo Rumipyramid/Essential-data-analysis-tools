@@ -15,6 +15,7 @@ REGLAS
   · «Crear funcionalidades que generen frecuencia» y «Funcionalidades ad hoc para poblaciones específicas»: se fusionaron en una sola lámina, «Crear recurrencia que mueva otros KPIs», que se rehízo aparte y reemplaza a la primera. Conserva en el marco de la derecha la imagen de la lámina de frecuencia original. La segunda va a «Descartes» (ver punto 18).
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
   · «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» (30/36): se rehízo aparte, con las entrevistadas anonimizadas, datos de RIMAC por columna y casos LATAM citados; se reemplaza completa.
+  · «Señales del futuro digital en el Perú» (31/36): se rehízo aparte con el título «Los rieles llegan solos; la demanda hay que fabricarla», cinco frentes (riel, demanda y qué vigilar) y fuentes verificadas; se reemplaza completa. Si alguna otra lámina remite a «seis movimientos», cámbialo a «cinco frentes».
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
 - Respeta el sistema visual del deck (tipografías, colores, grilla, pie de fuentes, footer).
 - Antes de borrar una lámina, ocúltala o muévela a una página «Descartes» en Figma.
@@ -67,6 +68,9 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   El Peruano. (2026a). SBS anuncia que publicará en julio el reglamento del BaaS y a inicios del 2027 la norma del open finance.
   El Peruano. (2026b). [Nota sobre las AFOCAT].  [VERIFICAR]
   El Peruano. (2026c, 12 de octubre). Inteligencia artificial en Perú alcanza adopción de 17,3% y Microsoft ve potencial de crecimiento.
+  El Peruano. (2026d, 5 de octubre). Finanzas abiertas: SBS abre consulta pública sobre proyecto de reglamento.
+  El Peruano. (2026e, 5 de noviembre). ¿Quieres ahorrar más? Nueva norma permitirá ampliar la oferta de productos financieros.
+  El Peruano. (2026f, 30 de noviembre). Enfen ratifica que Niño costero mantendrá su intensidad extraordinaria hasta febrero de 2027.
   FID Seguros. (2026). Memoria anual integrada 2025.
   Fintech News Hong Kong. (s. f.). Digital insurance grown 20 times but traditional channels still dominant in China [Reseña del informe de KPMG y ZhongAn].
   Forbes Chile. (2025, 17 de marzo). Betterfly cierra en cinco países y despide a 30 empleados por plan de reestructuración.
@@ -84,6 +88,7 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Índice24. (2026). [Cobertura de la meta de BBVA Seguros].  [VERIFICAR]
   Infobae. (2025, 26 de marzo). Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones.
   Infobae. (2026, 25 de junio). BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800.
+  InfoMoney. (2024, 15 de octubre). Open Insurance registra 16,5 milhões de transações no último ano.
   Instituto Nacional de Estadística e Informática. (2025a). Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024 (Informe técnico).
   Instituto Nacional de Estadística e Informática. (2025b). [Empleo informal 2024: 70,9%].  [VERIFICAR]
   Instituto Nacional de Estadística e Informática. (2026). Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2026 (Informe técnico N.° 03).
@@ -171,7 +176,7 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026a) o Pacífico Seguros (2026a) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Soleymanian, Weinberg y Zhu (2019), Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Soleymanian, Weinberg y Zhu (2019), Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)

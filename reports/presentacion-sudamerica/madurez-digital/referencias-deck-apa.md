@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales». Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31.
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31.
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -82,6 +82,12 @@ El Peruano. (2026b). [Nota sobre las AFOCAT]. **[VERIFICAR: título, fecha y URL
 
 El Peruano. (2026c, 12 de octubre). *Inteligencia artificial en Perú alcanza adopción de 17,3% y Microsoft ve potencial de crecimiento*. https://elperuano.pe/noticia/306651-inteligencia-artificial-en-peru-alcanza-adopcion-de-173-y-microsoft-ve-potencial-de-crecimiento **[NUEVA: conclusión 06. Dato de Microsoft, población de 15 a 64 años, 2.º trimestre de 2026]**
 
+El Peruano. (2026d, 5 de octubre). *Finanzas abiertas: SBS abre consulta pública sobre proyecto de reglamento*. https://elperuano.pe/noticia/306155-finanzas-abiertas-sbs-abre-consulta-publica-sobre-proyecto-de-reglamento **[NUEVA: lámina 32. Verificado: Resolución SBS N.° 02433-2026; no dice cuándo empieza el intercambio de datos ni si entran las aseguradoras]**
+
+El Peruano. (2026e, 5 de noviembre). *¿Quieres ahorrar más? Nueva norma permitirá ampliar la oferta de productos financieros*. https://elperuano.pe/noticia/308396-quieres-ahorrar-mas-nueva-norma-permitira-ampliar-la-oferta-de-productos-financieros **[NUEVA: lámina 32. Verificado: Resolución N.° 2645-2026 permite a «compañías de seguros […] comercializar productos y/o servicios financieros de terceros»]**
+
+El Peruano. (2026f, 30 de noviembre). *Enfen ratifica que Niño costero mantendrá su intensidad extraordinaria hasta febrero de 2027*. https://elperuano.pe/noticia/310031-enfen-ratifica-que-nino-costero-mantendra-su-intensidad-extraordinaria-hasta-febrero-de-2027 **[NUEVA: lámina 32. Verificado: «magnitud extraordinaria hasta febrero», luego fuerte hasta mayo; se extendería hasta julio de 2027]**
+
 FID Seguros. (2026). *Memoria anual integrada 2025*. https://www.fidseguros.cl/content/uploads/2026/04/vf.subir-memoria-integrada-fid-2025-ver-02.04.26.pdf
 
 Fintech News Hong Kong. (s. f.). *Digital insurance grown 20 times but traditional channels still dominant in China* [Reseña del informe de KPMG y ZhongAn]. https://fintechnews.hk/9834/insurtech/insurtech-china-report-kpmg-zhongan/
@@ -115,6 +121,8 @@ INDECOPI. (2026). *Resolución N.° 2727-2026/SPC-INDECOPI* [Sanción a Pacífic
 Infobae. (2025, 26 de marzo). *Indecopi abre proceso de sanción a conocida empresa por llamadas spam: enfrentaría multa de más de S/ 2 millones*. https://www.infobae.com/peru/2025/03/26/indecopi-abre-proceso-de-sancion-a-conocida-empresa-por-llamadas-spam-enfrentaria-multa-de-mas-de-s-2-millones/
 
 Infobae. (2026, 25 de junio). *BBVA realizó llamada spam a cliente sin su consentimiento e Indecopi lo multó con S/ 63.800*. https://www.infobae.com/peru/2026/06/25/bbva-realizo-llamada-spam-a-cliente-sin-su-consentimiento-e-indecopi-lo-multo-con-s63800/
+
+InfoMoney. (2024, 15 de octubre). *Open Insurance registra 16,5 milhões de transações no último ano*. https://www.infomoney.com.br/?p=2632217 **[Vuelve: lámina 32. Verificado: «cerca de 3 mil compartilhamentos ativos e 74 empresas cadastradas», según la Susep]**
 
 Instituto Nacional de Estadística e Informática. (2025a). *Estadísticas de las tecnologías de información y comunicación en los hogares: octubre-noviembre-diciembre 2024* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico_tics_oct-nov-dic24.pdf
 
@@ -296,7 +304,6 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - El Peruano (2026a), *¿Choque o robo?*
 - Gestión (2026a), *Ganancias bajan*
 - Infomercado (2025)
-- InfoMoney (2024)
 - Infonegocios (2018)
 - MAPFRE Economics (2025)
 - McKinsey & Company (2025)
@@ -338,3 +345,7 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 28. **Lámina de La Positiva:** la primera versión decía «la app consulta, WhatsApp resuelve». La ficha de App Store muestra más: compra de todo el catálogo, pagos con débito automático y servicios de uso (chofer de reemplazo, talleres, Farma Delivery), y su descripción dice que atiende siniestros con seguimiento del procurador. El título se cambió a «la app gestiona, WhatsApp atiende»: se apoya en que el home pone los botones de WhatsApp y llamada para la urgencia, no en que la app no la tenga. La calificación de 2,2 sobre 5 es de App Store Perú; no incluye Google Play. No se usó «agendar en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
 29. **Láminas de Mapfre y Pacífico · otros canales:** no se halló ninguna fuente sobre SMS como canal de servicio en las tres; en Pacífico, el SMS solo envía la clave para usar Vera. El WhatsApp de atención de Mapfre (999 919 133) sale de un documento de 2021 y no se usó. «A Tu Lado» es WhatsApp para el asesor de la microfinanciera, no para el cliente.
 30. **Lámina de Pacífico · tensión:** la lámina dice que su asistente de IA es «poco resolutivo en ventas»; la memoria dice que Vera completó más de 330 mil transacciones. No se contradicen si Vera resuelve posventa y no venta; mantener «en ventas» en el texto.
+31. **Lámina 32 · Señales (versión original):** el pie citaba letras que ya no existen en la lista: Gestión (2026d) es el estudio de Aurum (retirado), El Peruano (2026b) es la nota de las AFOCAT y Perú Retail (2026a) pasó a Perú Retail (2026). La versión rediseñada usa las letras actuales.
+32. **Lámina 32 · finanzas abiertas:** la versión original decía que la norma llega en 2027. El reglamento está en consulta desde octubre de 2026 (El Peruano, 2026d) y la norma final se prevé para 2027 (El Peruano, 2026a); el primer intercambio de datos sería recién en 2028, según fuentes secundarias que no se pudieron verificar. Por eso la lámina no pone 2028.
+33. **Lámina 32 · TAPP:** el piloto de diciembre de 2026 empieza con la iniciación de pagos. Que el débito programado de recibos llegue «desde 2027» lo dice Vodanovic (2026); una presentación del BCRP lo pone en una fase posterior, sin fecha (no se pudo abrir desde aquí). La lámina dice «llegaría».
+34. **Lámina 32 · se quitó:** «dos licencias nuevas» y la norma de productos «más ágiles y menos costosos» (Gestión, 2026c): no se halló una norma publicada. Sigue en la lista porque otras láminas la citan.
