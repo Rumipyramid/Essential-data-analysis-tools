@@ -41,15 +41,15 @@ Va después de «Qué queda por investigar en campo» y antes de Referencias. Es
 
 3) DATOS QUE HAY QUE CORREGIR
 a. «¿Por qué comparar a Perú con Colombia, Ecuador y México?» (IDH). Imagen de referencia: lamina-04-idh-revisada.png. Rehaz el gráfico a escala:
-   · Eje horizontal, IDH 2025 (PNUD, 2026b, tabla 1), con marcas de 0,74 a 0,90 y rótulo «IDH 2025 →». Eje vertical, penetración 2023 en % del PBI (Swiss Re Institute, 2024, tabla IX), con marcas de 2% a 4% y rótulo «↑ PENETRACIÓN, 2023».
-   · Puntos y etiquetas «País penetración · IDH»: Chile 4,0% · 0,897 · Brasil 3,9% · 0,798 · Colombia 3,7% · 0,798 · Uruguay 2,9% · 0,859 · México 2,5% · 0,802 · PERÚ 2,1% · 0,802 · Ecuador 1,9% · 0,784 · Argentina 1,5% · 0,861 (nuevo). Perú y México comparten IDH, igual que Brasil y Colombia: se separan solo en el eje vertical.
-   · Todos los puntos del mismo tamaño. Perú en rojo; Colombia, Ecuador y México en navy (#2B3A8C); Chile, Brasil, Uruguay y Argentina con relleno blanco y borde gris. Agrega una leyenda: Perú · Comparables · Horizonte. Quita el recuadro punteado de los comparables: Brasil y Colombia quedan casi en el mismo punto.
+   · Eje horizontal, IDH 2025 (PNUD, 2026b, tabla 1), con marcas de 0,74 a 0,90 y rótulo «IDH 2025 →». Eje vertical, penetración 2024 en % del PBI (primas / PIB; MAPFRE Economics, 2025), con marcas de 2% a 5% y rótulo «↑ PENETRACIÓN, 2024».
+   · Puntos y etiquetas «País penetración · IDH»: Chile 4,6% · 0,897 · Uruguay 3,6% · 0,859 · Brasil y Colombia 3,3% · 0,798 · Argentina 3,0% · 0,861 (nuevo) · México 2,7% · 0,802 · PERÚ 2,0% · 0,802 · Ecuador 1,8% · 0,784.
+   · Todos los puntos del mismo tamaño. Perú en rojo; Colombia, Ecuador y México en navy (#2B3A8C); Chile, Brasil, Uruguay y Argentina con relleno blanco y borde gris. Brasil y Colombia caen en el mismo punto: dibújalo como un círculo mitad navy y mitad blanco, con una sola etiqueta en dos líneas, «Brasil y Colombia / 3,3% · 0,798». Agrega una leyenda: Perú · Comparables · Horizonte. Quita el recuadro punteado de los comparables.
    · Línea punteada vertical en IDH 0,85, entre los dos grupos.
-   · Nota bajo el gráfico: «Comparables: IDH 0,78–0,80 y penetración de 1,9% a 3,7%. Brasil tiene el IDH de Colombia y más penetración; Argentina, un IDH mayor y la penetración más baja (1,5%): el desarrollo humano no explica solo la brecha.» Quita la frase sobre Bolivia, Paraguay y Argentina.
-   · Tabla, fila «Penetración / IDH»: comparables «1,9%–3,7% PBI · IDH 0,78–0,80»; maduros «4,0%–9,0% PBI · IDH 0,90 (Chile)». Deja un comentario VERIFICAR en «9,0%»: no sale de Swiss Re (2024); ahí, Europa avanzada tiene 7,1% y el mundo, 7,0%.
-   · Texto «Países con comportamiento similar»: «Comparten IDH 0,76–0,78 y penetración de 1,9%–3,1% del PBI» → «Comparten IDH 0,78–0,80 y penetración de 1,9%–3,7% del PBI».
-   · Texto «En el horizonte»: «Chile (4,5% del PBI en seguros; IDH >0,83) es lo que diferencia a Perú (1,9%)» → «Chile (4,0% del PBI en seguros; IDH 0,897) es lo que diferencia a Perú (2,1%)».
-   · Pie: «Swiss Re Institute (2024), penetración 2023 · PNUD (2026b), IDH 2025 · Banco Mundial (2025)».
+   · Nota bajo el gráfico: «Comparables: IDH 0,78–0,80 y penetración de 1,8% a 3,3%. Con el mismo IDH que Perú, México llega a 2,7%; con uno casi igual, Brasil y Colombia llegan a 3,3%: el desarrollo humano no explica solo la brecha.» Quita la frase sobre Bolivia, Paraguay y Argentina.
+   · Tabla, fila «Penetración / IDH»: comparables «1,8%–3,3% PBI · IDH 0,78–0,80»; maduros «4,6%–9,0% PBI · IDH 0,90 (Chile)». Deja un comentario VERIFICAR en «9,0%»: ninguna fuente de la lámina lo sostiene.
+   · Texto «Países con comportamiento similar»: «Comparten IDH 0,76–0,78 y penetración de 1,9%–3,1% del PBI» → «Comparten IDH 0,78–0,80 y penetración de 1,8%–3,3% del PBI».
+   · Texto «En el horizonte»: «Chile (4,5% del PBI en seguros; IDH >0,83) es lo que diferencia a Perú (1,9%)» → «Chile (4,6% del PBI en seguros; IDH 0,897) es lo que diferencia a Perú (2,0%)».
+   · Pie: «MAPFRE Economics (2025), penetración 2024 · PNUD (2026b), IDH 2025 · Banco Mundial (2025)». Sale Swiss Re.
    · Como ahora hay dos fuentes del PNUD de 2026, en «Entrar en las nuevas dinámicas colectivas» cambia «PNUD (2026)» por «PNUD (2026a)» en el pie (diagnóstico de microseguros).
 b. «Vender en ecosistemas de terceros»: en el pie, «Gestión (2026a, 2026b)» → «Gestión (2026a)». En la síntesis, «En Perú, Yape Pacífico vende y gestiona por Yape» → «En Perú, Pacífico vende y gestiona dentro de Yape».
 c. «Recortar tiempos y costos operativos con IA»: «(Bain)» → «(Bain & Company, 2022)».

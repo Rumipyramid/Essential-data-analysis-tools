@@ -170,6 +170,8 @@ Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) 
 
 Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), *The service encounter* (pp. 113–123). Lexington Books.
 
+MAPFRE Economics. (2025). *El mercado asegurador latinoamericano en 2024*. Fundación MAPFRE. https://www.mapfre.com/media/2025/12/Mapfre-Economics_Mercado-Latam-2024_05.11.2025-REDUCIDO.cleaned.pdf **[NUEVA: lámina 4. Verificado, penetración 2024 (primas / PIB): Chile 4,6; Uruguay 3,6; Brasil 3,3; Colombia 3,3; Argentina 3,0; México 2,7; Perú 2,0; Ecuador 1,8. La «penetración ajustada», sin primas ligadas a la seguridad social, da Perú 1,7, Colombia 2,2 y México 2,6: es la medida del documento madre]**
+
 Mapfre. (2026, 23 de abril). *Mapfre promotes protection for small entrepreneurs in Peru with new microinsurance products*. https://www.mapfre.com/en/communicate/sustainability-communicate/entrepreneurs-peru-microinsurance/ **[Vuelve: complemento de la lámina de Mapfre. «A Tu Lado»: asistente de IA en WhatsApp para el asesor de la microfinanciera; meta de 250.000 clientes, no resultado]**
 
 Mapfre Perú. (2026a). *App Mapfre Perú* [Aplicación móvil, observada en diciembre de 2026].
@@ -290,7 +292,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 | Back to Basics FFVV (fuente interna) | RIMAC (2026d) | Mismo formato que las demás fuentes internas |
 | Apps observadas de Mapfre y Pacífico | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Antes no figuraban en la lista; llevan letra porque entran otros documentos de 2026 de ambas |
 | Mapfre Perú (2026) · Pacífico Seguros (2026) | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Ídem |
-| Swiss Re Sigma 2024 · PNUD (IDH) | Swiss Re Institute (2024) · PNUD (2026b) | Ídem |
+| Swiss Re Sigma 2024 · PNUD (IDH) | MAPFRE Economics (2025) · PNUD (2026b) | Ídem |
 | PNUD (2026), microseguros | PNUD (2026a) | Entra el informe de desarrollo humano 2026 |
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
@@ -304,6 +306,8 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Revista Economía (2023): sostenía el pago por Yape en la lámina de Pacífico; ese bloque ya no está
 - Mapfre (2025): la citaba «Equipar y potenciar corredores», pero «A Tu Lado» es de Mapfre (2026, 23 de abril)
 - Let's Money (2026c) como fuente de Walmart: la nota es sobre Pier y ChatGPT; sigue en la lista si otra lámina la cita por Pier
+- Swiss Re Institute (2024): solo la citaba la lámina 4, que ahora usa MAPFRE Economics (2025) para la penetración 2024
+- Programa de las Naciones Unidas para el Desarrollo (2025): la lámina 4 pasó al IDH 2025 (PNUD, 2026b)
 - Allianz Türkiye (2025)
 - APESEG (2021)
 - CAF y SBS (2022/2023), Credicorp (2024), Moneda 170 y 197: los citaba la lámina 6 original, que se reemplaza. El «41% carece de capacidades financieras» era de la edición 2022; la edición 2026 recalcula 2022 con otra metodología (25% limitadas) y es la que usa la nueva lámina 5
@@ -313,7 +317,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Gestión (2026a), *Ganancias bajan*
 - Infomercado (2025)
 - Infonegocios (2018)
-- MAPFRE Economics (2025)
+- MAPFRE Economics (2025): vuelve a la lista por la lámina 4 (penetración 2024)
 - McKinsey & Company (2025)
 - OIT, ILOSTAT (2026)
 - Perú Retail (2026b)
@@ -393,3 +397,4 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 45. **Mapfre, atención primaria:** «Mapfre deriva a sus centros de atención primaria» no tiene fuente en esta lista. Se quita o se marca VERIFICAR.
 46. **Lámina 4 · penetración:** el deck citaba «Swiss Re Sigma 2024», pero cinco de sus siete cifras no coinciden con esa edición. Swiss Re Institute (2024), tabla IX (año 2023), da: Chile 4,0% (no 4,5%), Colombia 3,7% (no 3,1%), Uruguay 2,9% (no 2,4%), Perú 2,1% (no 1,9%) y Ecuador 1,9% (no 2,1%). Brasil (3,9%) y México (2,5%) sí coinciden. Tampoco coinciden con la edición 2023 (año 2022). La lámina rehecha usa la tabla IX y suma a Argentina: 1,5% de penetración e IDH 0,865 (PNUD, 2025). El «9,0%» de los mercados maduros no sale de Swiss Re (2024): VERIFICAR.
 47. **Lámina 4 · IDH 2025:** a pedido del equipo, el eje del IDH pasa al informe 2026 (datos de 2025; PNUD, 2026b). Perú (0,802) sigue apenas arriba de Brasil (0,798): Brasil tiene más ingreso por persona (USD 19.226 frente a 15.395, PPA 2021), y Perú más esperanza de vida (78,1 frente a 76,2 años) y más años de estudio (9,7 frente a 8,7). Los ejes quedan en años distintos: IDH 2025 y penetración 2023 (Swiss Re, 2024). PNUD (2025) sale de la lámina 4; queda en la lista si se usa en otro lugar.
+48. **Lámina 4 · penetración 2024:** para acercar los años de los dos ejes, la penetración pasa a 2024 con MAPFRE Economics (2025), que usa datos de los supervisores de cada país. Swiss Re publica la penetración de 2024 solo en sigma explorer, que no se pudo abrir desde aquí; su informe de 2026 no trae la tabla por país. Swiss Re y MAPFRE miden distinto: Argentina da 1,5% (Swiss Re, 2023) y 3,0% (MAPFRE, 2024). Con MAPFRE, Brasil y Colombia coinciden (3,3%), Argentina deja de ser la más baja y Perú queda en 2,0%. Swiss Re Institute (2024) sale de la lámina 4.
