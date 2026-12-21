@@ -74,9 +74,12 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Forbes Perú. (2022, 21 de abril). Interseguro proyecta crecimiento de doble dígito en 2022 y mayores ventas en su canal digital.
   Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)].  [VERIFICAR]
   Gan@Más. (2026). Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero.
+  Gestión. (2025, 23 de junio). Trusty, el nuevo integrante de La Positiva que llegó para cuidarte [Publirreportaje].
   Gestión. (2026a, 22 de abril). Lanzan seguros desde S/ 3 para protección en viajes.
   Gestión. (2026b, 31 de julio). Personas podrán protegerse de terremotos y lluvias con seguros más fáciles.
   Gestión. (2026c). SBS alista plan para seguros baratos y ágiles.
+  Gestión. (2026d, 25 de marzo). La Positiva proyecta red de 10 consultorios con telemedicina: modelo híbrido avanza.
+  Gestión. (2026e, 12 de noviembre). La Positiva acerca a sus usuarios a una mejor salud con Médico 360° Teladoc Health [Publirreportaje].
   Grand View Research. (2026). Insurance brokerage market report.
   Impacto TIC. (2026, 28 de mayo). Transformación de Seguros Bolívar mediante la arquitectura de datos e IA.
   INDECOPI. (2025). Indecopi exhorta a las empresas a cumplir con nueva ley que prohíbe llamadas spam y anuncia drásticas acciones por incumplimiento [Nota de prensa].
@@ -94,6 +97,9 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   IT Sitio. (2026). Sofía apuesta por la salud digital como inversión estratégica para las empresas.
   Justos. (2026, 25 de agosto). Justos adota Pix Automático no seguro auto para evitar cancelamento por esquecimento [Comunicado de prensa]. Legismap.
   KCH FM. (2026, 25 de febrero). Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7.
+  La Positiva Seguros. (2026). App La Positiva [Aplicación móvil, observada en diciembre de 2026].
+  La Positiva Seguros. (s. f.-a). Atención de siniestros leves por WhatsApp.  [VERIFICAR]
+  La Positiva Seguros. (s. f.-b). La Positiva Seguros [Ficha en App Store].  [VERIFICAR]
   Latino Insurance y AMIS. (2026). [IA en siniestros de gastos médicos en México].  [VERIFICAR]
   Lemonade. (2026). Lemonade announces first quarter 2026 financial results.
   Let's Money. (2026a). [Facturación de R$ 200 millones y punto de equilibrio de Pier].
@@ -102,7 +108,10 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   LoJack México. (2026). [Recuperación de vehículos robados, con datos de la AMIS].  [VERIFICAR]
   Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) participation and savings behavior. The Quarterly Journal of Economics, 116(4), 1149–1187.
   Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), The service encounter (pp. 113–123). Lexington Books.
-  Mapfre Perú. (2026). App Mapfre Perú [Aplicación móvil, observada en diciembre de 2026].
+  Mapfre. (2026, 23 de abril). Mapfre promotes protection for small entrepreneurs in Peru with new microinsurance products.
+  Mapfre Perú. (2026a). App Mapfre Perú [Aplicación móvil, observada en diciembre de 2026].
+  Mapfre Perú. (2026b). Sumar Salud: descripción de beneficios [Tabla de beneficios del plan].
+  Mapfre Perú. (2026c). Conoce tus beneficios [Catálogo de descuentos para clientes].
   Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. Brazil Journal.
   Mercado Pago. (2026, 13 de julio). Mercado Pago expande oferta de seguros com IA e chega a 11 milhões de clientes no Brasil. Legismap.
   Mobarak, A. M. y Rosenzweig, M. R. (2013). Informal risk sharing, index insurance, and risk taking in developing countries. American Economic Review, 103(3), 375–380.
@@ -112,7 +121,9 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   OCTO Telematics. (s. f.). Customer story: SURA.
   Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025 [Resultados reseñados por Gestión, 20 de mayo de 2026].
   Orozco, S. y Morales, N. (2022). Social finance brief: Segurísimo. Organización Internacional del Trabajo.
-  Pacífico Seguros. (2026). App Pacífico [Aplicación móvil, observada en diciembre de 2026].
+  Pacífico Seguros. (2026a). App Pacífico [Aplicación móvil, observada en diciembre de 2026].
+  Pacífico Seguros. (2026b). Memoria 2025.
+  Pacífico Seguros. (2026c). Términos y condiciones del uso de la asistente virtual Vera.
   Perú Retail. (2026, 3 de julio). BCRP lanzará TAPP: cómo funcionará la nueva plataforma de pagos inmediatos.
   Perú21. (2026). [Nota sobre las AFOCAT].  [VERIFICAR]
   Ping An. (2026). Results report for the first quarter of 2026.
@@ -123,6 +134,8 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   Programa de las Naciones Unidas para el Desarrollo. (2026). Diagnóstico de microseguros en el Perú.
   Quálitas. (2025). Integrated annual report 2024.
   Revista Apólice. (2026, 1 de octubre). Porto automatiza 70% dos sinistros de roubo e furto.
+  Revista Economía. (2023, 18 de mayo). Pacífico: ahora puedes pagar tus seguros por Yape.
+  Revista Economía. (2025, 16 de junio). La Positiva renueva su compromiso con la innovación con la llegada de Trusty.
   RIMAC. (2026a). Benchmark de seguros digitales [Matriz no publicada, corte del 11 de noviembre de 2026].
   RIMAC. (2026b). Cliente digital RIMAC: radiografía del cliente digital y funcionalidades asociadas [Presentación interna no publicada].
   RIMAC. (2026c). Entrevistas en profundidad a dos usuarias de aplicaciones de aseguradoras [Datos no publicados].
@@ -160,10 +173,10 @@ b. Ajusta las citas en los pies de cada lámina para que coincidan con la lista 
   - ICMIF (2018) → Venanzi (2018).
   - Back to Basics FFVV (fuente interna) → RIMAC (2026d).
   - Swiss Re Sigma 2024 · PNUD (IDH) → Swiss Re Institute (2024) · PNUD (2024).
-  - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026) o Pacífico Seguros (2026) al inicio de esos pies.
+  - «Apps de Mapfre Perú / de Pacífico Seguros observadas» → agrega la cita Mapfre Perú (2026a) o Pacífico Seguros (2026a) al inicio de esos pies.
   - INDECOPI (2025, 2026): INDECOPI (2026) es la resolución de la multa a Pacífico (punto 4).
   - Ley 32323: cítala como Congreso de la República del Perú (2025) donde aparezca (punto 14).
-c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Soleymanian, Weinberg y Zhu (2019), Agraria.pe (2025), Mapfre (2026), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
+c. Quedan fuera de «Referencias» porque ninguna lámina las cita: Gestión (2026, 1 de julio; estudio de Aurum sobre IA), Soleymanian, Weinberg y Zhu (2019), Agraria.pe (2025), Allianz Türkiye (2025), APESEG (2021), Banco Mundial (2026) WGI, CAF y SBS (2022), Credicorp (2024), Moneda 170 y 197 (BCRP), Descubre.vc (2025), El Peruano «¿Choque o robo?», Gestión «Ganancias bajan», InfoMoney (2024), Infomercado (2025), Infonegocios (2018), MAPFRE Economics (2025), McKinsey (2025), OIT ILOSTAT (2026), Perú Retail «IFS», RPP (2026). Si la fila de Pacífico en «Vender en ecosistemas de terceros» (17 M de usuarios de Yape, >1 M de clientes) se armó con RPP o Descubre.vc, repón esa referencia y cítala en el pie.
 d. Si al crear la lámina de La Positiva (punto 7a) usas fuentes nuevas, agrégalas a la lista en APA. Proactivo (s. f.) ya está.
 
 4) PACÍFICO YA FUE MULTADO (lámina «Lo que nos limita», columna Consentimiento)
@@ -177,19 +190,27 @@ Cambia «INDECOPI abrió proceso de sanción a Pacífico Seguros (2025)» por: �
 a. CREA UNA LÁMINA DE LA POSITIVA. La agenda («Pacífico, Mapfre y La Positiva») y la portada de la sección 05 la prometen, y no existe. Hazla con el mismo formato que «Mapfre: la app es para la urgencia y el trámite» y «Pacífico: primero el consentimiento, después la IA»:
    - Ubicación: justo después de la lámina de Pacífico.
    - Eyebrow: «EN SUS APLICACIONES · COMPETENCIA EN PERÚ».
-   - Título que diga el hallazgo, en el formato «La Positiva: [qué hace su app]».
-   - Subtítulo de una línea.
-   - 3 o 4 capturas de su app con una lectura de una línea bajo cada una.
-   - Pie: «Apps de La Positiva Seguros observadas en diciembre de 2026 · Capturas propias · Lectura: elaboración propia».
-   Para armar la lectura, observa en la app y en fuentes públicas:
-   - qué pone como acción principal en el home (urgencia, compra, consulta);
-   - qué productos vende directo en la app;
-   - si pide el consentimiento (CUA) antes o después de mostrar valor;
-   - si tiene asistente, chat o WhatsApp y si resuelve o deriva;
-   - qué le da razones para volver sin siniestro;
-   - si vende a través de terceros: bancos, cajas, cooperativas, retail.
-   Como antecedente ya citado en Referencias: «Proactivo (s. f.). La Positiva desarrolla seguros para la adaptación al cambio climático». Si aplica, úsalo como ángulo de producto (agro y climáticos), conectado con los paramétricos que la SBS reglamentó en 2026.
-   Si no tienes las capturas, deja los marcos con el texto «CAPTURA PENDIENTE» y avanza con el título y las lecturas basadas en fuentes públicas citadas. No inventes funcionalidades que no puedas ver o citar.
+   - Título: «La Positiva: la app es para consultar; el trámite va por WhatsApp y teléfono».
+   - Subtítulo: «Pólizas y pagos en la app; el choque leve por WhatsApp con fotos; la telemedicina se reserva por web o teléfono.»
+   - 4 capturas, con esta lectura bajo cada una (una línea, en este orden):
+     1. «Muestra pólizas, pagos y el contacto de tu corredor: la app es para consultar.» Fuente: La Positiva Seguros (s. f.-b); Gestión (2025).
+     2. «El choque leve se reporta por WhatsApp con placa, ubicación y fotos, sin procurador.» Fuente: La Positiva Seguros (s. f.-a). Si no hay pantalla de la app para esto, usa una captura del flujo de WhatsApp.
+     3. «Permite contratar el seguro vehicular con una inspección hecha desde el celular.» Fuente: Gestión (2025); Revista Economía (2025).
+     4. «Telemedicina ilimitada y sin copago, y medicinas a domicilio, que se reservan por web o por teléfono.» Fuente: Gestión (2026e).
+   - Debajo de las capturas, una franja «OTROS CANALES» en una línea: «WhatsApp para el choque leve · Línea Positiva (01) 211 0211 y web para la telemedicina · red de 10 consultorios con telemedicina en plan (Gestión, 2026d).»
+   - Pie: «La Positiva Seguros (2026, s. f.-a, s. f.-b) · Gestión (2025, 2026d, 2026e) · Revista Economía (2025) · Apps de La Positiva Seguros observadas en diciembre de 2026 · Capturas propias · Lectura: elaboración propia».
+   Reglas de esta lámina:
+   - Las lecturas 3 y 4 salen de publirreportajes: lo dice la empresa, sin cifra de uso. No les agregues cifras.
+   - No uses «agendar citas en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
+   - Trusty, su mascota digital, aparece en la app, WhatsApp y la web, pero no es una funcionalidad. Puedes mencionarlo en el subtítulo solo si sobra espacio.
+   - Si al observar la app ves que alguna lectura no se cumple, cámbiala por lo que veas y déjame un comentario.
+   Como antecedente ya citado en Referencias: «Proactivo (s. f.). La Positiva desarrolla seguros para la adaptación al cambio climático». No lo uses en esta lámina: es producto, no app.
+   Si no tienes las capturas, deja los marcos con el texto «CAPTURA PENDIENTE». No inventes funcionalidades que no puedas ver o citar.
+a2. COMPLEMENTA LAS LÁMINAS DE MAPFRE Y PACÍFICO CON OTROS CANALES. El foco sigue siendo la app: no toques título, capturas ni lecturas. Agrega debajo de las capturas la misma franja «OTROS CANALES» de la lámina de La Positiva, en una línea, y suma las citas al pie:
+   - Mapfre: «La web Portal Clientes replica la app: videoconsulta, chat médico 24/7 y un autoevaluador con IA para el triaje · los descuentos se muestran en la app o en la web · en microfinanzas, «A Tu Lado» usa WhatsApp con IA para el asesor, no para el cliente.» Pie: Mapfre Perú (2026a, 2026b, 2026c) · Mapfre (2026). La cita actual «Mapfre Perú (2026)» pasa a «Mapfre Perú (2026a)».
+   - Pacífico: «Vera atiende en la web y en WhatsApp; el cliente se identifica con una clave que llega por SMS · la mitad de los choques leves se declara en menos de cinco minutos (cifra de la empresa) · las primas se pagan con Yape.» Pie: Pacífico Seguros (2026b, 2026c) · Revista Economía (2023). La cita actual «Pacífico Seguros (2026)» pasa a «Pacífico Seguros (2026a)».
+   - En Pacífico, la lectura «asistente de IA poco resolutivo en ventas» se mantiene: la memoria dice que Vera completó más de 330 mil transacciones, pero son de posventa. No quites «en ventas».
+   - No pongas cifras de Mapfre que no estén en estas fuentes. La meta de 250.000 clientes de «A Tu Lado» es una meta, no un resultado: no la uses.
 b. El subtítulo de la portada de la sección 05 pregunta «¿y dónde estamos nosotros?», pero RIMAC no aparece en la sección. Cambia el subtítulo a «¿Qué hacen aquí los competidores?» o déjame un comentario proponiendo una lámina de RIMAC.
 c. Los grupos de países no coinciden. La agenda dice «El horizonte: Brasil, Chile, Uruguay y Turquía»; la lámina «¿Por qué comparar a Perú con Colombia, Ecuador y México?» dice «En el horizonte: Chile, Brasil, Argentina»; y Argentina aparece en los dos grupos (Sancor y La Segunda en «parecidos»; La Segunda, Río Uruguay y La Caja en «horizonte»). Unifica con una sola definición y aplícala en agenda, portadas y láminas índice:
    - Parecidos a Perú: Colombia, Ecuador, México.

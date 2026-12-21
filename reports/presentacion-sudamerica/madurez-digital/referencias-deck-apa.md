@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha.
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y la lámina nueva de La Positiva con los complementos de canales digitales para las de Mapfre y Pacífico.
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -96,11 +96,17 @@ Forbes Perú. (2025). [Nota sobre Interseguro citada en RIMAC (2026b)]. **[VERIF
 
 Gan@Más. (2026). *Credicorp redefine su estrategia para rentabilizar la escala de su ecosistema financiero*. https://revistaganamas.com.pe/credicorp-redefine-su-estrategia-para-rentabilizar-la-escala-de-su-ecosistema-financiero/ **[REPUESTA: conclusión 04]**
 
+Gestión. (2025, 23 de junio). *Trusty, el nuevo integrante de La Positiva que llegó para cuidarte* [Publirreportaje]. https://gestion.pe/publirreportaje/trusty-el-nuevo-integrante-de-la-positiva-que-llego-para-cuidarte-noticia/ **[NUEVA: lámina de La Positiva. Contenido pagado por la empresa: inspección vehicular digital, autogestión en la app, Trusty en app, WhatsApp y web]**
+
 Gestión. (2026a, 22 de abril). *Lanzan seguros desde S/ 3 para protección en viajes*. https://gestion.pe/tu-dinero/viajes-lanzan-seguros-desde-s3-para-proteccion-que-peligros-cubren-noticia/ **[Verificado: los embebidos de Pacífico «no representan ni el 1% del portafolio» (María José Alfaro, gerente de embebidos). Es portafolio, no primas]**
 
 Gestión. (2026b, 31 de julio). *Personas podrán protegerse de terremotos y lluvias con seguros más fáciles*. https://gestion.pe/tu-dinero/fenomeno-el-nino-personas-podran-protegerse-de-terremotos-y-lluvias-con-seguros-mas-faciles-como-funcionan-noticia/
 
 Gestión. (2026c). *SBS alista plan para seguros baratos y ágiles*. https://gestion.pe/tu-dinero/sbs-alista-plan-para-seguros-baratos-y-agiles-que-peligros-acechan-a-peruanos-noticia/
+
+Gestión. (2026d, 25 de marzo). *La Positiva proyecta red de 10 consultorios con telemedicina: modelo híbrido avanza*. https://gestion.pe/economia/empresas/la-positiva-proyecta-red-de-10-consultorios-con-telemedicina-modelo-hibrido-avanza-noticia/ **[NUEVA: lámina de La Positiva. Es un plan, no un resultado]**
+
+Gestión. (2026e, 12 de noviembre). *La Positiva acerca a sus usuarios a una mejor salud con Médico 360° Teladoc Health* [Publirreportaje]. https://gestion.pe/publirreportaje/la-positiva-acerca-a-sus-usuarios-a-una-mejor-salud-con-medico-360-teladoc-health-noticia/ **[NUEVA: lámina de La Positiva. Contenido pagado: teleconsultas ilimitadas y sin copago, reserva por web o Línea Positiva, Farmadelivery hasta 90% de cobertura]**
 
 Grand View Research. (2026). *Insurance brokerage market report*. https://www.grandviewresearch.com/industry-analysis/insurance-brokerage-market-report
 
@@ -136,6 +142,12 @@ Justos. (2026, 25 de agosto). *Justos adota Pix Automático no seguro auto para 
 
 KCH FM. (2026, 25 de febrero). *Seguros Alianza repotencia su canal de WhatsApp Business con «Ali», su asistente virtual 24/7*. https://kchcomunicacion.com/?p=336186
 
+La Positiva Seguros. (2026). *App La Positiva* [Aplicación móvil, por observar en diciembre de 2026]. **[NUEVA: lámina de La Positiva. Faltan las capturas]**
+
+La Positiva Seguros. (s. f.-a). *Atención de siniestros leves por WhatsApp*. https://www.lapositiva.com.pe/wps/portal/corporativo/home/atencion-cliente/siniestros-leves **[NUEVA · VERIFICAR: el sitio no carga desde este entorno; el contenido (WhatsApp 960 316 075, opción 2; placa, ubicación y fotos; sin procurador; solo sin heridos ni tercero) se leyó en el índice del buscador]**
+
+La Positiva Seguros. (s. f.-b). *La Positiva Seguros* [Ficha en App Store]. https://apps.apple.com/us/app/id1325454947 **[NUEVA · VERIFICAR: leída solo en el índice del buscador: ver y pagar pólizas, datos y contacto del corredor, direcciones]**
+
 La República. (2026). *Seguros SURA integra IA para optimizar la atención de 13 millones de clientes*. https://www.larepublica.co/finanzas/seguros-sura-integra-ia-para-optimizar-la-atencion-de-13-millones-de-clientes-4522610 **[VERIFICAR: fecha. Fuente del asistente Otto; el deck no la cita aún]**
 
 Latino Insurance y AMIS. (2026). [IA en siniestros de gastos médicos en México]. **[VERIFICAR: si no aparece, citar El Cronista (2026) y Forbes México (2026)]**
@@ -154,7 +166,13 @@ Madrian, B. C. y Shea, D. F. (2001). The power of suggestion: Inertia in 401(k) 
 
 Maister, D. H. (1985). The psychology of waiting lines. En J. A. Czepiel, M. R. Solomon y C. F. Surprenant (Eds.), *The service encounter* (pp. 113–123). Lexington Books.
 
-Mapfre Perú. (2026). *App Mapfre Perú* [Aplicación móvil, observada en diciembre de 2026].
+Mapfre. (2026, 23 de abril). *Mapfre promotes protection for small entrepreneurs in Peru with new microinsurance products*. https://www.mapfre.com/en/communicate/sustainability-communicate/entrepreneurs-peru-microinsurance/ **[Vuelve: complemento de la lámina de Mapfre. «A Tu Lado»: asistente de IA en WhatsApp para el asesor de la microfinanciera; meta de 250.000 clientes, no resultado]**
+
+Mapfre Perú. (2026a). *App Mapfre Perú* [Aplicación móvil, observada en diciembre de 2026].
+
+Mapfre Perú. (2026b). *Sumar Salud: descripción de beneficios* [Tabla de beneficios del plan]. https://www.mapfre.com.pe/media/SUMAR-SALUD_2026.pdf **[NUEVA: complemento de la lámina de Mapfre. Verificado: videoconsulta, chat médico 24/7 y «autoevaluador médico» con IA para el triaje, en el Portal Clientes web y la App MAPFRE. Es un plan; no dice cuánto se usa]**
+
+Mapfre Perú. (2026c). *Conoce tus beneficios* [Catálogo de descuentos para clientes]. https://www.mapfre.com.pe/media/Beneficios-Clientes-2026-1.pdf **[NUEVA: complemento de la lámina de Mapfre. Verificado: el descuento se muestra «en el app MAPFRE o Portal del cliente»]**
 
 Marchi, R., Dogliani, G. y Craddock, C. (2026, 21 de julio). No mercado de seguros, o corretor escolhe quem o ajuda a crescer. *Brazil Journal*. https://braziljournal.com/on-business/no-mercado-de-seguros-o-corretor-escolhe-quem-o-ajuda-a-crescer/
 
@@ -174,7 +192,11 @@ Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (202
 
 Orozco, S. y Morales, N. (2022). *Social finance brief: Segurísimo*. Organización Internacional del Trabajo. https://www.ilo.org/publications/social-finance-brief-segurisimo
 
-Pacífico Seguros. (2026). *App Pacífico* [Aplicación móvil, observada en diciembre de 2026].
+Pacífico Seguros. (2026a). *App Pacífico* [Aplicación móvil, observada en diciembre de 2026].
+
+Pacífico Seguros. (2026b). *Memoria 2025*. https://www.pacifico.com.pe/documents/28730/195143110/Memoria+2025.pdf/683b04b6-7896-8764-54b6-dfa803a7692e **[NUEVA: complemento de la lámina de Pacífico. Cifras de la empresa: 7,5 millones de transacciones en la app (+45%), más de 80% de la posventa autogestionada, la mitad de los siniestros leves de auto declarados en menos de cinco minutos, Vera con más de 330 mil transacciones y NPS 13% mejor]**
+
+Pacífico Seguros. (2026c). *Términos y condiciones del uso de la asistente virtual Vera*. https://www.pacifico.com.pe/documents/28730/209427323/tyc+vera.pdf/1821cc3b-281c-2f65-cbc4-244e17a795e9 **[NUEVA: complemento de la lámina de Pacífico. Verificado: Vera atiende en la web y en WhatsApp; el cliente se autentica con una clave que llega por SMS o correo; también se usa sin autenticarse]**
 
 Perú Retail. (2026, 3 de julio). *BCRP lanzará TAPP: cómo funcionará la nueva plataforma de pagos inmediatos*. https://www.peru-retail.com/bcrp-lanzara-tapp-como-funcionara-la-nueva-plataforma-de-pagos-inmediatos/
 
@@ -195,6 +217,10 @@ Programa de las Naciones Unidas para el Desarrollo. (2026). *Diagnóstico de mic
 Quálitas. (2025). *Integrated annual report 2024*. https://qinversionistas.qualitas.com.mx/uploads/informes/2024/anual/en/IA_Qualitas_2024_FINAL_ING.pdf
 
 Revista Apólice. (2026, 1 de octubre). *Porto automatiza 70% dos sinistros de roubo e furto*. https://revistaapolice.com.br/2026/10/porto-automatiza-70-dos-sinistros-de-roubo-e-furto/
+
+Revista Economía. (2023, 18 de mayo). *Pacífico: ahora puedes pagar tus seguros por Yape*. https://www.revistaeconomia.com/pacifico-ahora-puedes-pagar-tus-seguros-por-yape/ **[NUEVA: complemento de la lámina de Pacífico. Verificado: primas en soles por «Yapear servicios»]**
+
+Revista Economía. (2025, 16 de junio). *La Positiva renueva su compromiso con la innovación con la llegada de Trusty*. https://www.revistaeconomia.com/la-positiva-renueva-su-compromiso-con-la-innovacion-con-la-llegada-de-trusty/ **[NUEVA: lámina de La Positiva. Parece nota de prensa de la empresa; repite lo de Gestión (2025)]**
 
 RIMAC. (2026a). *Benchmark de seguros digitales* [Matriz no publicada, corte del 11 de noviembre de 2026].
 
@@ -262,13 +288,14 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 | AMA (2024-2025) | American Medical Association (2025) | Año de la encuesta citada |
 | ICMIF (2018) | Venanzi (2018) | Autor de la presentación |
 | Back to Basics FFVV (fuente interna) | RIMAC (2026d) | Mismo formato que las demás fuentes internas |
-| Apps observadas de Mapfre y Pacífico | Mapfre Perú (2026) · Pacífico Seguros (2026) | Antes no figuraban en la lista |
+| Apps observadas de Mapfre y Pacífico | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Antes no figuraban en la lista; llevan letra porque entran otros documentos de 2026 de ambas |
+| Mapfre Perú (2026) · Pacífico Seguros (2026) | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Ídem |
 | Swiss Re Sigma 2024 · PNUD (IDH) | Swiss Re Institute (2024) · PNUD (2024) | Ídem |
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
 
 - Soleymanian, Weinberg y Zhu (2019): estaba en el recuadro de evidencia de la lámina 14; salió al rehacerla con el espacio de imagen
-- Agraria.pe (2025) y Mapfre (2026): las citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió
+- Agraria.pe (2025): la citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió. Mapfre (2026) vuelve a la lista por la lámina de Mapfre
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
 - Allianz Türkiye (2025)
 - APESEG (2021)
@@ -317,3 +344,6 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 25. **Lámina 30 · plurales:** «en salud entran solas» y «buscan una atención fluida» salían de una sola entrevistada. La versión rehecha habla de una de ellas y suma datos de RIMAC (2026b) para dar escala.
 26. **Lámina 30 · casos LATAM:** no tenían cita. Se citan Semana (2026), IT Sitio (2026), KCH FM (2026) y Quálitas (2025). Porto (Brasil) salió para reducir casos de Brasil.
 27. **Lámina 14 · versión final:** sale la nota «En RIMAC» y el recuadro de evidencia; Burgdorf et al. (2023) y Romanelli et al. (2023) pasan al bloque «Evidencia de terceros», como en la lámina 13. Los casos se ordenan primero los de la región y al final, en otro color, el de fuera (Aditya Birla).
+28. **Lámina de La Positiva:** dos de sus cuatro funcionalidades (inspección vehicular desde el celular y Médico 360°) vienen de publirreportajes: lo dice la empresa, sin cifra de uso. El siniestro leve por WhatsApp se lee en la página oficial solo a través del buscador, y lo confirma una entrevistada (RIMAC, 2026c, dato interno). No se usó «agendar en la app Zona Positiva» ni «IA contra el fraude»: no se pudieron verificar.
+29. **Láminas de Mapfre y Pacífico · otros canales:** no se halló ninguna fuente sobre SMS como canal de servicio en las tres; en Pacífico, el SMS solo envía la clave para usar Vera. El WhatsApp de atención de Mapfre (999 919 133) sale de un documento de 2021 y no se usó. «A Tu Lado» es WhatsApp para el asesor de la microfinanciera, no para el cliente.
+30. **Lámina de Pacífico · tensión:** la lámina dice que su asistente de IA es «poco resolutivo en ventas»; la memoria dice que Vera completó más de 330 mil transacciones. No se contradicen si Vera resuelve posventa y no venta; mantener «en ventas» en el texto.
