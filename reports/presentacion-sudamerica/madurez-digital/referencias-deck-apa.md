@@ -214,7 +214,9 @@ Proactivo. (s. f.). *La Positiva desarrolla seguros para la adaptación al cambi
 
 Programa de las Naciones Unidas para el Desarrollo. (2025). *Human Development Report 2025: A matter of choice: People and possibilities in the age of AI*. https://hdr.undp.org/content/human-development-report-2025 **[NUEVA: reemplaza al informe 2023/2024. IDH 2023: Ecuador 0,777; Brasil 0,786; Colombia 0,788; México 0,789; Perú 0,794; Uruguay 0,862; Argentina 0,865; Chile 0,878]**
 
-Programa de las Naciones Unidas para el Desarrollo. (2026). *Diagnóstico de microseguros en el Perú*. https://www.undp.org/es/peru/publicaciones/diagnostico-de-microseguros-en-el-peru
+Programa de las Naciones Unidas para el Desarrollo. (2026a). *Diagnóstico de microseguros en el Perú*. https://www.undp.org/es/peru/publicaciones/diagnostico-de-microseguros-en-el-peru
+
+Programa de las Naciones Unidas para el Desarrollo. (2026b). *Human Development Report 2026: Statistical annex, Table 1. Human Development Index and its components*. https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf **[NUEVA: lámina 4. Verificado, IDH 2025: Chile 0,897; Argentina 0,861; Uruguay 0,859; México 0,802; Perú 0,802; Brasil 0,798; Colombia 0,798; Ecuador 0,784. Usa PPA de 2021; no se compara con los valores del informe 2025. VERIFICAR el título completo del informe]**
 
 Quálitas. (2025). *Integrated annual report 2024*. https://qinversionistas.qualitas.com.mx/uploads/informes/2024/anual/en/IA_Qualitas_2024_FINAL_ING.pdf
 
@@ -288,7 +290,8 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 | Back to Basics FFVV (fuente interna) | RIMAC (2026d) | Mismo formato que las demás fuentes internas |
 | Apps observadas de Mapfre y Pacífico | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Antes no figuraban en la lista; llevan letra porque entran otros documentos de 2026 de ambas |
 | Mapfre Perú (2026) · Pacífico Seguros (2026) | Mapfre Perú (2026a) · Pacífico Seguros (2026a) | Ídem |
-| Swiss Re Sigma 2024 · PNUD (IDH) | Swiss Re Institute (2024) · PNUD (2024) | Ídem |
+| Swiss Re Sigma 2024 · PNUD (IDH) | Swiss Re Institute (2024) · PNUD (2026b) | Ídem |
+| PNUD (2026), microseguros | PNUD (2026a) | Entra el informe de desarrollo humano 2026 |
 
 ## Retiradas: estaban en la lámina «Referencias», pero ninguna lámina las cita
 
@@ -389,3 +392,4 @@ Se quita «USO INTERNO» de todas las láminas y referencias.
 44. **Conclusión 02:** pasa de 42% / 29% a 44% / 30% (1.297.008 y 883.374 de 2.948.586 registros), igual que la lámina de campo.
 45. **Mapfre, atención primaria:** «Mapfre deriva a sus centros de atención primaria» no tiene fuente en esta lista. Se quita o se marca VERIFICAR.
 46. **Lámina 4 · penetración:** el deck citaba «Swiss Re Sigma 2024», pero cinco de sus siete cifras no coinciden con esa edición. Swiss Re Institute (2024), tabla IX (año 2023), da: Chile 4,0% (no 4,5%), Colombia 3,7% (no 3,1%), Uruguay 2,9% (no 2,4%), Perú 2,1% (no 1,9%) y Ecuador 1,9% (no 2,1%). Brasil (3,9%) y México (2,5%) sí coinciden. Tampoco coinciden con la edición 2023 (año 2022). La lámina rehecha usa la tabla IX y suma a Argentina: 1,5% de penetración e IDH 0,865 (PNUD, 2025). El «9,0%» de los mercados maduros no sale de Swiss Re (2024): VERIFICAR.
+47. **Lámina 4 · IDH 2025:** a pedido del equipo, el eje del IDH pasa al informe 2026 (datos de 2025; PNUD, 2026b). Perú (0,802) sigue apenas arriba de Brasil (0,798): Brasil tiene más ingreso por persona (USD 19.226 frente a 15.395, PPA 2021), y Perú más esperanza de vida (78,1 frente a 76,2 años) y más años de estudio (9,7 frente a 8,7). Los ejes quedan en años distintos: IDH 2025 y penetración 2023 (Swiss Re, 2024). PNUD (2025) sale de la lámina 4; queda en la lista si se usa en otro lugar.
