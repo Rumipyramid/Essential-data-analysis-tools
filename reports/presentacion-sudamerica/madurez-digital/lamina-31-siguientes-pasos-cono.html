@@ -30,17 +30,26 @@
   .pill.on{background:var(--red);color:#fff}
   .pill.off{background:var(--lav);color:var(--navy)}
 
-  /* Cono */
   .cone{position:absolute;left:0;top:0}
-  .cards{position:absolute;left:712px;top:571px;display:flex;flex-direction:column;gap:9px}
-  .card{display:flex;align-items:center;gap:12px;background:#fff;border-radius:10px;padding:10px 18px 10px 14px;
+
+  /* Ola 1: grupos por KPI */
+  .grp{position:absolute;display:flex;flex-direction:column;gap:8px}
+  .kpi{font-size:13px;font-weight:800;letter-spacing:1.8px;color:#fff;margin-bottom:2px}
+  .kpi span{opacity:.75;font-weight:700}
+  .card{display:flex;align-items:center;gap:11px;background:#fff;border-radius:10px;padding:9px 16px 9px 12px;
         font:600 17px/1.2 Poppins,sans-serif;color:var(--ink);box-shadow:0 6px 18px rgba(120,0,20,.18);white-space:nowrap}
   .card i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--red);position:relative}
   .card i::after{content:"";position:absolute;left:6px;top:4px;width:5px;height:9px;border:solid #fff;border-width:0 2.4px 2.4px 0;transform:rotate(45deg)}
-  .q{position:absolute;font:700 150px/1 Poppins,sans-serif;transform:translate(-50%,-50%)}
+
+  /* Olas 2 y 3: KPI posibles, en gris */
+  .opt{position:absolute;display:flex;flex-direction:column;gap:8px}
+  .opt .kpi{color:#6B7280}
+  .chip{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px dashed #AEB4CC;border-radius:10px;
+        padding:8px 14px;background:rgba(255,255,255,.55);font:600 17px/1.2 Poppins,sans-serif;color:#6B7280;white-space:nowrap}
+  .chip small{font:700 11.5px/1 Figtree,sans-serif;letter-spacing:1.2px;color:#8C92A8}
 
   /* Remate */
-  .talk{position:absolute;left:128px;top:806px;width:560px;background:#F3F4FA;border-left:4px solid var(--red);
+  .talk{position:absolute;left:128px;top:820px;width:600px;background:#F3F4FA;border-left:4px solid var(--red);
         padding:16px 22px 17px;font-size:20px;line-height:1.4;color:var(--ink)}
   .talk b{display:block;font-size:13px;font-weight:800;letter-spacing:1.8px;color:var(--red);margin-bottom:4px}
 
@@ -54,75 +63,80 @@
 <section class="slide">
   <div class="eyebrow">SIGUIENTES PASOS</div>
   <h1>La primera ola ya está en marcha; ¿qué viene después?</h1>
-  <div class="sub">Tres olas de trabajo. La primera la conocemos; las otras dos son las que tenemos que decidir.</div>
+  <div class="sub">Tres olas, agrupadas por el KPI al que apuntan. La primera ya tiene proyectos; las otras dos están por decidir.</div>
 
   <!-- Encabezados alineados con cada ola -->
-  <div class="wh on"  style="left:712px;width:376px"><div class="n">01</div><div class="row"><span class="t">Ola 1</span><span class="pill on">EN MARCHA</span></div></div>
-  <div class="wh off" style="left:1124px;width:344px"><div class="n">02</div><div class="row"><span class="t">Ola 2</span><span class="pill off">POR DECIDIR</span></div></div>
-  <div class="wh off" style="left:1504px;width:288px"><div class="n">03</div><div class="row"><span class="t">Ola 3</span><span class="pill off">POR DECIDIR</span></div></div>
+  <div class="wh on"  style="left:600px;width:500px"><div class="n">01</div><div class="row"><span class="t">Ola 1</span><span class="pill on">EN MARCHA</span></div></div>
+  <div class="wh off" style="left:1140px;width:330px"><div class="n">02</div><div class="row"><span class="t">Ola 2</span><span class="pill off">POR DECIDIR</span></div></div>
+  <div class="wh off" style="left:1510px;width:282px"><div class="n">03</div><div class="row"><span class="t">Ola 3</span><span class="pill off">POR DECIDIR</span></div></div>
 
   <svg class="cone" width="1920" height="1080" viewBox="0 0 1920 1080" role="img"
-       aria-label="Cono que nace hoy y se abre en tres olas: la primera encendida, con tres frentes de trabajo; la segunda y la tercera, con un signo de interrogación">
+       aria-label="Cono que nace hoy y se abre en tres olas. La primera, encendida, agrupa los proyectos en marcha por KPI: registro (dependientes y clientes sin siniestro) y venta (SOAT y Vida Endosable). La segunda y la tercera, en gris, muestran los KPI que se podrían activar.">
     <defs>
-      <!-- Silueta del cono: vértice en HOY, boca en arco -->
-      <clipPath id="cone"><path d="M128 640 L1760 392 Q1812 640 1760 888 Z"/></clipPath>
-      <linearGradient id="w1" x1="128" x2="1110" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <!-- Silueta del cono: vértice en HOY (128,650), boca en arco -->
+      <clipPath id="cone"><path d="M128 650 L1760 380 Q1816 650 1760 920 Z"/></clipPath>
+      <linearGradient id="w1" x1="128" x2="1130" y1="0" y2="0" gradientUnits="userSpaceOnUse">
         <stop offset="0" stop-color="#C8001F"/><stop offset=".55" stop-color="#F7052D"/><stop offset="1" stop-color="#FF4A67"/>
       </linearGradient>
-      <linearGradient id="w2" x1="1090" x2="1480" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <linearGradient id="w2" x1="1110" x2="1490" y1="0" y2="0" gradientUnits="userSpaceOnUse">
         <stop offset="0" stop-color="#DCE0F3"/><stop offset="1" stop-color="#E7E9F6"/>
       </linearGradient>
-      <linearGradient id="w3" x1="1470" x2="1800" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <linearGradient id="w3" x1="1480" x2="1800" y1="0" y2="0" gradientUnits="userSpaceOnUse">
         <stop offset="0" stop-color="#EEF0F9"/><stop offset="1" stop-color="#F6F7FB"/>
       </linearGradient>
     </defs>
 
     <g clip-path="url(#cone)">
-      <!-- Ola 3 (fondo) -->
       <rect x="0" y="300" width="1920" height="700" fill="url(#w3)"/>
-      <!-- Ola 2 -->
-      <path d="M0 300 H1460 Q1520 640 1460 980 H0 Z" fill="url(#w2)"/>
-      <!-- Ola 1 -->
-      <path d="M0 300 H1080 Q1140 640 1080 980 H0 Z" fill="url(#w1)"/>
-
+      <path d="M0 300 H1470 Q1530 650 1470 1000 H0 Z" fill="url(#w2)"/>
+      <path d="M0 300 H1100 Q1160 650 1100 1000 H0 Z" fill="url(#w1)"/>
       <!-- Ondas internas de la ola 1 -->
       <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2">
-        <path d="M420 300 Q480 640 420 980"/>
-        <path d="M640 300 Q700 640 640 980"/>
-        <path d="M860 300 Q920 640 860 980" stroke-opacity=".12"/>
+        <path d="M340 300 Q400 650 340 1000"/>
+        <path d="M540 300 Q600 650 540 1000"/>
       </g>
-      <!-- Ondas punteadas: lo que aún no se define -->
-      <g fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round">
-        <path d="M1270 300 Q1330 640 1270 980" stroke-opacity=".9"/>
-        <path d="M1640 300 Q1700 640 1640 980" stroke-opacity=".9"/>
-      </g>
-
+      <!-- Divisoria entre los dos KPI de la ola 1 -->
+      <path d="M834 300 Q894 650 834 1000" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
       <!-- Frentes de ola -->
-      <path d="M1080 300 Q1140 640 1080 980" fill="none" stroke="#fff" stroke-width="7"/>
-      <path d="M1460 300 Q1520 640 1460 980" fill="none" stroke="#fff" stroke-width="7"/>
+      <path d="M1100 300 Q1160 650 1100 1000" fill="none" stroke="#fff" stroke-width="7"/>
+      <path d="M1470 300 Q1530 650 1470 1000" fill="none" stroke="#fff" stroke-width="7"/>
     </g>
 
-    <!-- Contorno muy tenue de las olas por decidir -->
-    <path d="M1105 491 L1760 392 Q1812 640 1760 888 L1105 789" fill="none" stroke="#C9CEE6" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <!-- Contorno tenue de las olas por decidir -->
+    <path d="M1126 485 L1760 380 Q1816 650 1760 920 L1126 815" fill="none" stroke="#C9CEE6" stroke-width="1.5" stroke-dasharray="6 6"/>
 
     <!-- Vértice: HOY -->
-    <circle cx="128" cy="640" r="16" fill="#F7052D" fill-opacity=".14"/>
-    <circle cx="128" cy="640" r="7" fill="#0B1620"/>
-    <text x="128" y="690" font-family="Figtree, sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#0B1620">HOY</text>
+    <circle cx="128" cy="650" r="16" fill="#F7052D" fill-opacity=".14"/>
+    <circle cx="128" cy="650" r="7" fill="#0B1620"/>
+    <text x="128" y="700" font-family="Figtree, sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#0B1620">HOY</text>
   </svg>
 
-  <!-- Ola 1: lo que ya se trabaja -->
-  <div class="cards">
-    <div class="card"><i></i>Registro de dependientes</div>
-    <div class="card"><i></i>Registro de clientes sin siniestro</div>
-    <div class="card"><i></i>Venta en la app y la web</div>
+  <!-- Ola 1: proyectos en marcha, por KPI -->
+  <div class="grp" style="left:600px;top:592px">
+    <div class="kpi"><span>KPI ·</span> REGISTRO</div>
+    <div class="card"><i></i>Dependientes</div>
+    <div class="card"><i></i>Clientes sin siniestro</div>
+  </div>
+  <div class="grp" style="left:880px;top:592px">
+    <div class="kpi"><span>KPI ·</span> VENTA</div>
+    <div class="card"><i></i>SOAT</div>
+    <div class="card"><i></i>Vida Endosable</div>
   </div>
 
-  <!-- Olas 2 y 3: por decidir -->
-  <div class="q" style="left:1296px;top:648px;color:#8C94C4">?</div>
-  <div class="q" style="left:1636px;top:648px;color:#BCC1DC">?</div>
+  <!-- Olas 2 y 3: KPI que se pueden activar con el ecosistema digital -->
+  <div class="opt" style="left:1160px;top:548px;width:280px">
+    <div class="kpi"><span>KPI</span> POSIBLES</div>
+    <div class="chip">Venta <small>CONTINÚA</small></div>
+    <div class="chip">Uso</div>
+    <div class="chip">Persistencia</div>
+  </div>
+  <div class="opt" style="left:1520px;top:574px;width:224px">
+    <div class="kpi"><span>KPI</span> POSIBLES</div>
+    <div class="chip">Venta <small>CONTINÚA</small></div>
+    <div class="chip">Costo y siniestros</div>
+  </div>
 
-  <div class="talk"><b>PARA CONVERSAR</b>Qué entra en la ola 2, con qué evidencia y con qué KPI lo medimos.</div>
+  <div class="talk"><b>PARA CONVERSAR</b>Qué KPI activamos en la ola 2, con qué evidencia y con qué proyectos.</div>
 
   <div class="foot"><img src="logo-rimac.svg" alt="RIMAC"><i class="sp"></i>CoE de Experiencia - Behavioral Design</div>
   <div class="pg">31 / 33</div>
