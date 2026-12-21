@@ -16,7 +16,7 @@ AAPC. (2025). *Taking a stand against AI denials*. https://www.aapc.com/blog/939
 
 ABC Economía. (2026). *Aseguradora Solidaria y sus más de 300 APIs*. https://abceconomia.co/?p=52699
 
-Alice. (2025). *Manual do corretor Alice* [Abril de 2025]. https://alice.com.br/blog/wp-content/uploads/2024/03/manual-do-corretor-alice-abril-2025-1.pdf **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Plan para empresas desde tres vidas. VERIFICAR el mínimo de vidas en la edición vigente]**
+Alice. (2025). *Manual do corretor Alice* [Abril de 2025]. https://alice.com.br/blog/wp-content/uploads/2024/03/manual-do-corretor-alice-abril-2025-1.pdf **[NUEVA: lámina «Llegar a la familia por la puerta del empleador»] Plan para empresas desde tres vidas; en la lámina, «desde tres personas aseguradas». VERIFICAR el mínimo de vidas en la edición vigente y si los dependientes cuentan]**
 
 Allianz Türkiye. (2026, 14 de agosto). *Allianz Türkiye yapay zekâyı iş modelinin merkezine taşıyor* [Comunicado de prensa]. https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/bizden-haberler/allianz-turkiye-yapay-zekayi-is-modelinin-merkezine-tasiyor.html
 
