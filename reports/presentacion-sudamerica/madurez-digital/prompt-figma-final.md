@@ -16,6 +16,7 @@ REGLAS
   · Las tres láminas sobre lo que escuchamos en las entrevistas: las tituladas «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» y «Resuelven fuera de la app».
   · «Lo digital ya funciona, pero fuera de la app: en el banco y en WhatsApp» (30/36): se rehízo aparte, con las entrevistadas anonimizadas, datos de RIMAC por columna y casos LATAM citados; se reemplaza completa.
   · «Señales del futuro digital en el Perú» (31/36): se rehízo aparte con el título «Los rieles llegan solos; la demanda hay que fabricarla», cinco frentes (riel, demanda y qué vigilar) en versión minimalista, sin recuadro de cierre y con las fuentes solo en el pie; se reemplaza completa. Si alguna otra lámina remite a «seis movimientos», cámbialo a «cinco frentes».
+  · «Qué queda por investigar en campo» (35/36): se rehízo aparte con el título «Sabemos dónde se pierde al cliente; falta saber por qué» y ocho preguntas nuevas, cada una con hipótesis, lo que ya sabemos y qué decide; se reemplaza completa.
 - No inventes datos. Cada cifra lleva (autor, año). Si un dato que te pido no lo puedes verificar, déjalo marcado con un comentario en Figma «VERIFICAR» en vez de inventar.
 - Respeta el sistema visual del deck (tipografías, colores, grilla, pie de fuentes, footer).
 - Antes de borrar una lámina, ocúltala o muévela a una página «Descartes» en Figma.
@@ -121,7 +122,6 @@ a. Reemplaza todo el contenido de «Referencias» por esta lista, en orden alfab
   NPR. (2018, 23 de mayo). Anthem policy discouraging «avoidable» emergency room visits faces criticism.
   OCTO Telematics. (s. f.). Customer story: SURA.
   Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025 [Resultados reseñados por Gestión, 20 de mayo de 2026].
-  Orozco, S. y Morales, N. (2022). Social finance brief: Segurísimo. Organización Internacional del Trabajo.
   Pacífico Seguros. (2026a). App Pacífico [Aplicación móvil, observada en diciembre de 2026].
   Pacífico Seguros. (2026b). Memoria 2025.
   Pacífico Seguros. (2026c). Términos y condiciones del uso de la asistente virtual Vera.

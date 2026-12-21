@@ -1,6 +1,6 @@
 # Referencias del deck «Digitalización en seguros · Perú y LATAM» (APA 7)
 
-Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31.
+Lista actualizada al 20 de diciembre de 2026. Cruza las fuentes que cita el pie de cada lámina con la lámina «Referencias» del PDF final (37 páginas), más las láminas 5, 6 y 7 rehechas, las dos láminas de Conclusiones (ocho conclusiones) y la lámina 14 rehecha, que fusiona los clústeres de frecuencia y de poblaciones específicas en «Crear recurrencia que mueva otros KPIs». También la lámina 30, «Lo digital ya funciona, pero fuera de la app», rehecha, y las láminas 28 (Mapfre), 29 (Pacífico) y 30 (La Positiva, nueva) con la franja «Otros canales», y la lámina 32, «Señales del futuro digital en el Perú», rediseñada. Con la lámina de La Positiva, «Lo digital ya funciona, pero fuera de la app» pasa a ser la 31. Por último, la lámina «Qué queda por investigar en campo» (36) se rehízo con ocho preguntas ancladas en datos del benchmark y de RIMAC.
 
 - **[VERIFICAR]**: la fuente existe y se cita en el deck, pero falta confirmar un dato bibliográfico (fecha, título o URL).
 - **[NUEVA]**: entra por un cambio pedido en el prompt (La Positiva, Ley 32323, multa a Pacífico, láminas 6 y 7).
@@ -44,7 +44,7 @@ Blumenstock, J., Callen, M. y Ghani, T. (2018). Why do defaults affect behavior?
 
 BNP Paribas Cardif Perú. (2026). *Memoria anual 2025*. https://bnpparibascardif.com/peru/wp-content/uploads/sites/20/2026/04/Memoria-Anual-2025.pdf
 
-Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. *Journal of the American Geriatrics Society, 71*(4), 1177–1187. https://pubmed.ncbi.nlm.nih.gov/36573382/ **[NUEVA: lámina 14] Muestra nacional de EE. UU. (NHATS 2017): 10% usa el portal solo, 3% lo comparte, 14% depende solo del cuidador, 74% no lo usa]**
+Burgdorf, J. G., Fabius, C. D. y Wolff, J. L. (2023). Use of provider-sponsored patient portals among older adults and their family caregivers. *Journal of the American Geriatrics Society, 71*(4), 1177–1187. https://pubmed.ncbi.nlm.nih.gov/36573382/ **[NUEVA: láminas 14 y 36] Muestra nacional de EE. UU. (NHATS 2017): 10% usa el portal solo, 3% lo comparte, 14% depende solo del cuidador, 74% no lo usa]**
 
 Capgemini y LIMRA. (2026, 10 de septiembre). *World Life Insurance Report 2027* [Comunicado de prensa]. https://www.capgemini.com/news/press-releases/life-insurers-under-pressure-42-of-consumers-are-confused-and-unconvinced-by-policies/
 
@@ -190,8 +190,6 @@ OCTO Telematics. (s. f.). *Customer story: SURA*. https://www.octotelematics.com
 
 Organismo Supervisor de Inversión Privada en Telecomunicaciones [Osiptel]. (2026). *Encuesta Residencial de Servicios de Telecomunicaciones (ERESTEL) 2025* [Resultados reseñados por Gestión, 20 de mayo de 2026]. https://gestion.pe/economia/empresas/ia-mas-usados-chatgpt-es-la-ia-mas-usada-en-peru-le-sigue-gemini-noticia/ **[NUEVA: conclusión 06. En la lámina se cita «Osiptel (2026)»; falta el informe original de Osiptel]**
 
-Orozco, S. y Morales, N. (2022). *Social finance brief: Segurísimo*. Organización Internacional del Trabajo. https://www.ilo.org/publications/social-finance-brief-segurisimo
-
 Pacífico Seguros. (2026a). *App Pacífico* [Aplicación móvil, observada en diciembre de 2026].
 
 Pacífico Seguros. (2026b). *Memoria 2025*. https://www.pacifico.com.pe/documents/28730/195143110/Memoria+2025.pdf/683b04b6-7896-8764-54b6-dfa803a7692e **[NUEVA: complemento de la lámina de Pacífico. Cifras de la empresa: 7,5 millones de transacciones en la app (+45%), más de 80% de la posventa autogestionada, la mitad de los siniestros leves de auto declarados en menos de cinco minutos, Vera con más de 330 mil transacciones y NPS 13% mejor]**
@@ -296,6 +294,7 @@ Al salir referencias de la lista, cambian algunas letras. Hay que ajustarlas en 
 - Agraria.pe (2025): la citaba la versión de dos láminas (14 y 15); al fusionarlas en una, la nota «En el Perú» salió. Mapfre (2026) vuelve a la lista por la lámina de Mapfre
 - Gestión (2025, 23 de junio), Gestión (2026, 25 de marzo y 12 de noviembre) y Revista Economía (2025): sostenían la inspección vehicular desde el celular, Médico 360° y los 10 consultorios en la primera versión de la lámina de La Positiva. Al usar las capturas de App Store, esas lecturas salieron. Siguen en el documento madre
 - Gestión (2026d), estudio de Aurum (82% de compradores en línea usó IA para decidir una compra): salió de la conclusión sobre IA en la revisión de fuentes; la muestra de compradores en línea no es representativa
+- Orozco y Morales (2022), Segurísimo (OIT): sostenía la pregunta sobre creencias («el seguro llama la desgracia», Colombia) en «Qué queda por investigar en campo». Al rehacer la lámina, esa pregunta salió
 - Allianz Türkiye (2025)
 - APESEG (2021)
 - CAF y SBS (2022/2023), Credicorp (2024), Moneda 170 y 197: los citaba la lámina 6 original, que se reemplaza. El «41% carece de capacidades financieras» era de la edición 2022; la edición 2026 recalcula 2022 con otra metodología (25% limitadas) y es la que usa la nueva lámina 5
@@ -349,3 +348,5 @@ Si alguna cifra de la lámina de Pacífico y Yape (17 M de usuarios, >1 M de cli
 32. **Lámina 32 · finanzas abiertas:** la versión original decía que la norma llega en 2027. El reglamento está en consulta desde octubre de 2026 (El Peruano, 2026d) y la norma final se prevé para 2027 (El Peruano, 2026a); el primer intercambio de datos sería recién en 2028, según fuentes secundarias que no se pudieron verificar. Por eso la lámina no pone 2028.
 33. **Lámina 32 · TAPP:** el piloto de diciembre de 2026 empieza con la iniciación de pagos. Que el débito programado de recibos llegue «desde 2027» lo dice Vodanovic (2026); una presentación del BCRP lo pone en una fase posterior, sin fecha (no se pudo abrir desde aquí). La lámina dice «llegaría».
 34. **Lámina 32 · se quitó:** «dos licencias nuevas» y la norma de productos «más ágiles y menos costosos» (Gestión, 2026c): no se halló una norma publicada. Sigue en la lista porque otras láminas la citan.
+35. **Lámina 36 · Qué queda por investigar en campo:** se rehízo con ocho preguntas, cada una con una hipótesis, un dato que ya tenemos y lo que decide. Salen cuatro preguntas de la versión anterior: la última emergencia de salud, los grupos donde ya paga una cuota, las creencias que frenan el seguro y por qué pagar con la billetera no lleva a asegurarse. Con ellas dejan de citarse en esa lámina Banco Mundial (2025), SBS (2023), Gestión (2026b), RIMAC (2026a) y Orozco y Morales (2022); las cuatro primeras siguen porque otras láminas las citan.
+36. **Lámina 36 · «42% de los registros»:** la cifra de bancos y retail viene de la presentación al CEO (RIMAC, 2026b). Con la tabla de canales de la radiografía, 1.297.008 de 2.948.586 registros da 44,0%; la diferencia puede venir de otro corte o de otro total. Se mantiene 42% por coherencia con la conclusión 02; confirmar con el equipo de datos. «1 de cada 4» redondea 24,0% (EPS) y 25,5% (AMI) de dependientes registrados con siniestro. «51% compararía con IA» es una encuesta en 18 países, no en el Perú (Capgemini y LIMRA, 2026).
